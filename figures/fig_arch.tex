@@ -1,27 +1,34 @@
 % input by a LaTeX document; edited by hand
 \begin{tikzpicture}[font=\footnotesize,
-  box/.style={draw, rounded corners=2pt, align=center, minimum width=29mm, minimum height=13mm, inner sep=3pt, fill=white},
-  ut/.style={-Stealth, thick, dashed}, tr/.style={-Stealth, very thick, accent}, al/.style={-Stealth, thick},
-  flow/.style={font=\footnotesize, align=center}, zone/.style={rounded corners=4pt, inner sep=7pt},
-  zl/.style={font=\footnotesize\bfseries, inner sep=2pt}]
-\node[box, dashed] (c) {Case controller};
-\node[box, draw=accent, below=14mm of c] (m) {Power meters\\(rack or per unit)};
-\node[box, right=17mm of c] (n) {Monitoring node\\\textbf{device rules} D1--D5};
-\node[box, below=14mm of n] (g) {Store gateway\\\textbf{store rules} S1--S5,\\observer, residuals};
-\node[box, right=21mm of g] (cl) {Cloud\\\textbf{fleet rules} F1--F3,\\heartbeat check};
-\node[box] (op) at (cl |- n) {Operator};
-\node[box, draw=accent, below=9mm of g] (log) {Command and session log,\\configured schedule};
-\draw[ut] (c) -- node[flow, above, text=black]{telemetry} (n);
-\draw[ut] (c.south east) -- node[flow, pos=.40, below left=-1pt and -1pt, text=black]{telemetry} (g.north west);
-\draw[tr] (m) -- node[flow, below, text=accent]{metered\\power} (g);
-\draw[tr] (log) -- (g);
-\draw[al] (n) -- node[flow, right]{alarms} (g);
-\draw[al] (g) -- node[flow, above]{alarms, log,\\heartbeat} (cl);
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=13mm, inner sep=3pt, fill=white},
+  src/.style={box, minimum width=26mm}, mon/.style={box, minimum width=40mm}, far/.style={box, minimum width=26mm},
+  ut/.style={-Stealth, thick, dashed}, tr/.style={-Stealth, thick, accent}, al/.style={-Stealth, thick},
+  flow/.style={font=\footnotesize, align=center, inner sep=3pt},
+  att/.style={circle, fill=black, text=white, font=\scriptsize\bfseries, inner sep=0pt, minimum size=4mm}]
+\node[src, dashed] (c) at (-.15,0) {Case controllers};
+\node[src, draw=accent] (m) at (-.15,-3.2) {Power meters\\(rack or unit)};
+\node[mon] (n) at (5.05,0) {Monitoring node\\\textbf{Device tier:} rules D1--D5};
+\node[mon] (g) at (5.05,-3.2) {Store gateway\\\textbf{Store tier:} rules S1--S5,\\observer, energy residuals};
+\node[mon, draw=accent, minimum height=10mm, anchor=north] (log) at (g.south) {Command and session log,\\configured schedule};
+\node[far] (cl) at (10.45,-3.2) {Cloud\\\textbf{Fleet tier:}\\rules F1--F3};
+\node[far] (op) at (10.45,0) {Operator};
+\node[far, minimum height=8mm] (r) at (10.45,-4.85) {Remote access};
+\draw[ut] (c) -- node[flow, above]{telemetry} (n);
+\draw[ut] ([xshift=-7mm]c.south east) -- node[flow, pos=.52, below left=0pt and 0pt]{telemetry} ([yshift=-1mm]g.north west);
+\draw[al] ([xshift=9mm]g.north west) -- node[flow, pos=.42, above right=0pt and 0pt]{commands} ([yshift=2mm]c.south east);
+\draw[tr] (m) -- node[flow, below]{power} (g);
+\draw[al] (r.west) -- node[flow, below]{commands} (r.west -| log.east);
+\draw[al] ([xshift=9mm]n.south) -- node[flow, right]{alarms} ([xshift=9mm]g.north);
+\draw[al] (g) -- node[flow, below]{alarms, log,\\heartbeat} (cl);
 \draw[al] (cl) -- node[flow, right]{remote\\alarm} (op);
 \draw[al] (n) -- node[flow, above]{local alarm} (op);
+\node[att] at (c.north west) {F};
+\node[att] at ([xshift=5mm]c.north west) {E};
+\node[att] at (r.north east) {C};
+\node[att] at (g.north east) {E};
+\node[att] at ($(g.east)!.5!(cl.west)+(0,.32)$) {E};
 \begin{scope}[on background layer]
-\node[zone, fit=(c)] (z1) {};
-\node[zone, fill=black!5, fit=(n)(g)(log)(m)(z1.south west|-m.west), inner sep=7pt] (z2) {};
-\node[zl, anchor=south west, inner sep=6pt] at (z2.south west) {Store};
+\node[rounded corners=4pt, fill=black!5, inner sep=8pt, fit=(c)(m)(n)(g)(log)] (z) {};
+\node[font=\footnotesize\bfseries, anchor=south west, inner sep=7pt] at (z.south west) {Store};
 \end{scope}
 \end{tikzpicture}

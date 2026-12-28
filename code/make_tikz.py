@@ -20,19 +20,29 @@ def timeline():
     ev = [("fleet rule F1", f(lambda x: x == "F1")), ("store rule S1", f(lambda x: x == "S1")), ("observer", f(lambda x: x in ("O-PUNSAT", "O-UNSAT"))),
           ("device rule D4", f(lambda x: x == "D4")), ("product passes the limit", (r["harm"][s] - t0) / 60), ("high-temperature alarm", f(lambda x: x == "T1"))]
     assert [round(x, 1) for _, x in ev] == [0.0, 0.0, 2.5, 6.0, 20.5, 44.8], ev
-    L = [HEAD.format("results/figure_timeline_data.json, eval_runs.json") + r"\begin{tikzpicture}", r"\begin{axis}[width=0.97\linewidth, height=68mm, xmin=-60, xmax=60, ymin=0, ymax=20, font=\footnotesize,",
-         r"  xlabel={time after the attack command (min)}, ylabel={temperature ($^\circ$C)}, axis lines=left, axis line style={-}, tick align=outside,",
-         r"  xtick={-60,-40,...,60}, ytick={0,5,...,20}, legend columns=3, legend cell align=left,",
-         r"  legend style={draw=none, fill=none, at={(0.5,1.02)}, anchor=south, /tikz/every even column/.append style={column sep=8pt}}]",
+    passed, dl = ev[4][1], json.loads((RES / "reach_tth.json").read_text())["dc3"]["ttv_lower_bound_min"]
+    rows = [("Fleet rule F1", ev[0][1]), ("Store rule S1", ev[1][1]), ("Observer", ev[2][1]), ("Device rule D4", ev[3][1]), ("High-temperature alarm", ev[5][1])]
+    common = r"scale only axis, clip=false, width=0.59\linewidth, xmin=-60, xmax=60, font=\footnotesize, tick align=outside, xtick={-60,-40,...,60}, axis line style={-},"
+    L = [HEAD.format("results/figure_timeline_data.json, eval_runs.json, reach_tth.json") + r"\begin{tikzpicture}",
+         r"\begin{axis}[name=top, %s height=40mm, ymin=0, ymax=15, axis lines=left, ylabel={temperature ($^\circ$C)}, xticklabels={}, ytick={0,5,10,15}," % common,
+         r"  legend columns=3, legend cell align=left, legend style={draw=none, fill=none, at={(0.5,1.10)}, anchor=south, /tikz/every even column/.append style={column sep=8pt}}]",
+         r"\fill[black!10] (axis cs:0,0) rectangle (axis cs:%.1f,15);" % dl,
          r"\addplot[black!55, thick] coordinates {%s}; \addlegendentry{air}" % P(d["t"], d["air"]),
          r"\addplot[accent, very thick] coordinates {%s}; \addlegendentry{product}" % P(d["t"], d["food"]),
          r"\addplot[black, dashed] coordinates {%s}; \addlegendentry{product, observer estimate}" % P(d["te"], d["fe"]),
-         r"\draw[densely dotted] (axis cs:-60,7) -- (axis cs:60,7);", r"\node[anchor=south west, inner sep=2pt] at (axis cs:-60,7) {limit 7\,$^\circ$C};"]
-    for k, (n, x) in enumerate(ev):
-        y = 19.2 - 1.55 * k; lim = "passes" in n
-        if k != 1: L.append(r"\draw[%s] (axis cs:%.2f,0) -- (axis cs:%.2f,%.2f);" % ("accent, dashed" if lim else "black!45", x, x, y if k else 20))
-        L.append(r"\draw[black!45, thin] (axis cs:-3,%.2f) -- (axis cs:%.2f,%.2f); \fill (axis cs:%.2f,%.2f) circle[radius=1.1pt];" % (y, x, y, x, y))
-        L.append(r"\node[anchor=east, inner sep=2pt] at (axis cs:-3,%.2f) {%s, %.1f\,min};" % (y, n, x))
+         r"\draw[densely dotted] (axis cs:-60,7) -- (axis cs:60,7);", r"\node[anchor=south west, inner sep=2pt] at (axis cs:-60,7) {limit 7\,$^\circ$C};",
+         r"\draw (axis cs:0,0) -- (axis cs:0,15);", r"\node[anchor=north east, inner sep=2pt] at (axis cs:0,15) {attack};",
+         r"\node[anchor=north west, inner sep=2pt] at (axis cs:%.1f,15) {deadline, %.1f\,min};" % (dl, dl),
+         r"\draw[accent, dashed] (axis cs:%.2f,0) -- (axis cs:%.2f,12.6);" % (passed, passed),
+         r"\node[anchor=south west, align=left, inner sep=3pt, text=accent] at (axis cs:%.2f,0) {product passes\\the limit, %.1f\,min};" % (passed, passed),
+         r"\end{axis}",
+         r"\begin{axis}[at={(top.south west)}, anchor=north west, yshift=-3mm, %s height=26mm, ymin=0.4, ymax=5.6, y dir=reverse, axis lines=left, xlabel={time after the attack command (min)}," % common,
+         r"  ytick={1,...,5}, yticklabels={%s}, y tick style={draw=none}]" % ",".join(n for n, _ in rows),
+         r"\fill[black!10] (axis cs:0,0.4) rectangle (axis cs:%.1f,5.6);" % dl, r"\draw (axis cs:0,0.4) -- (axis cs:0,5.6);",
+         r"\draw[accent, dashed] (axis cs:%.2f,0.4) -- (axis cs:%.2f,5.6);" % (passed, passed)]
+    for k, (n, x) in enumerate(rows, 1):
+        if k > 1: L.append(r"\draw[black!15] (axis cs:-60,%.1f) -- (axis cs:60,%.1f);" % (k - .5, k - .5))
+        L.append(r"\fill (axis cs:%.2f,%d) circle[radius=1.7pt]; \node[anchor=west, inner sep=2pt] at (axis cs:61.5,%d) {%.1f\,min};" % (x, k, k, x))
     L += [r"\end{axis}", r"\end{tikzpicture}"]
     (FIG / "fig_timeline.tex").write_text("\n".join(L) + "\n")
 
@@ -40,14 +50,19 @@ def timeline():
 def heatmap():
     runs = json.loads((RES / "eval_runs.json").read_text())
     cols = [("device", "Device"), ("store", "Store"), ("fleet", "Fleet"), ("full", r"All\\tiers"), ("T1", r"High\\temp."), ("TD", r"Long\\defrost")]
-    W, H = 1.20, 0.40; X = lambda j: j * W + (0.12 if j > 3 else 0)
-    L = [HEAD.format("results/eval_runs.json") + r"\begin{tikzpicture}[x=1cm, y=1cm, font=\footnotesize]"]
-    for j, (_, t) in enumerate(cols): L.append(r"\node[anchor=south, align=center, text depth=0.4ex, inner ysep=1pt, font=\footnotesize\bfseries] at (%.2f,0.24) {%s};" % (X(j), t))
+    W, H, X0 = 1.10, 0.40, 7.20; X = lambda j: X0 + j * W + (0.15 if j > 2 else 0) + (0.15 if j > 3 else 0); right = X(5) + W / 2
+    head = r"\node[anchor=south, align=center, text depth=0.4ex, inner ysep=1pt] at (%.2f,0.27) {%s};"
+    L = [HEAD.format("results/eval_runs.json") + r"\begin{tikzpicture}[x=1cm, y=1cm, font=\footnotesize]",
+         r"\node[anchor=south west, inner xsep=0pt, text depth=0.4ex, inner ysep=1pt, font=\footnotesize\bfseries] at (0,0.27) {Attack};", head % (X0 - 1.0, "Viol.")]
+    for j, (_, t) in enumerate(cols): L.append(head % (X(j), t))
+    for a, b, t in ((0, 3, "Monitors"), (4, 5, "Conventional")):
+        L.append(r"\draw (%.2f,1.20) -- (%.2f,1.20); \node[anchor=south, inner sep=2pt, font=\footnotesize\bfseries] at (%.2f,1.20) {%s};" % (X(a) - W / 2 + .05, X(b) + W / 2 - .05, (X(a) + X(b)) / 2, t))
     y, tot = 0.0, 0
     for g, rows in M.GROUPS:
+        L.append(r"\fill[black!8] (0,%.2f) rectangle (%.2f,%.2f); \node[anchor=west, inner xsep=0pt, text height=1.45ex, text depth=0.35ex, font=\footnotesize\bfseries] at (0,%.2f) {%s};" % (y - H / 2, right, y + H / 2, y, g)); y -= H
         for c, d in rows:
             if not M.S[c]["full"]["harmed_stores"]: continue
-            L.append(r"\node[anchor=east] at (%.2f,%.2f) {%s (%s)};" % (-W / 2 - 0.05, y, d, c))
+            L.append(r"\node[anchor=west, inner xsep=0pt, text height=1.45ex, text depth=0.35ex] at (0,%.2f) {%s (%s)};" % (y, d, c)); ns = set()
             for j, (k, _) in enumerate(cols):
                 ok = n = 0
                 for r in runs:
@@ -55,10 +70,9 @@ def heatmap():
                     for s, t0 in r["start"].items():
                         if s not in r["harm"]: continue
                         n += 1; f = E.first(r["alarms"], t0, s, T.STACKS[k]); ok += f is not None and max(f[0], r["hs"].get(s, t0)) < r["harm"][s]
-                tot += ok if k == "full" else 0; p = ok / n; q = round(75 * p)
-                L.append(r"\node[fill=accent!%d, text=%s, minimum width=%.2fcm, minimum height=%.2fcm, inner sep=0pt] at (%.2f,%.2f) {%d/%d};" % (q, "white" if q > 50 else "black", W - .04, H - .04, X(j), y, ok, n))
-            y -= H
-        y -= 0.10
+                tot += ok if k == "full" else 0; q = round(45 * ok / n); ns.add(n)
+                L.append(r"\node[%stext=%s, minimum width=%.2fcm, minimum height=%.2fcm, inner sep=0pt, text height=1.45ex, text depth=0.35ex] at (%.2f,%.2f) {%d};" % ("fill=accent!%d, " % q if ok else "", "black" if ok else "black!50", W - .04, H - .04, X(j), y, ok))
+            assert len(ns) == 1; L.append(r"\node[text height=1.45ex, text depth=0.35ex] at (%.2f,%.2f) {%d};" % (X0 - 1.0, y, ns.pop())); y -= H
     assert tot == M.D["stacks"]["full"]["timely"]
     L.append(r"\end{tikzpicture}"); (FIG / "fig_heatmap.tex").write_text("\n".join(L) + "\n")
 
@@ -130,11 +144,11 @@ def apples():
     for m, col, mk, lab in M:
         L.append(r"\addplot[only marks, mark=%s, mark size=1.8pt, %s] coordinates {%s}; \addlegendentry{%s}" % (mk, col, " ".join("(%d,%.3f)" % (i + 1, v["rmse"][m]) for i, v in enumerate(b["sensors"].values())), lab))
     L += [r"\end{axis}", r"\end{tikzpicture}"]; (FIG / "fig_apples.tex").write_text("\n".join(L) + "\n")
-    rows = [("constant", "Mean fruit temperature"), ("air", "Return air"), ("ma", "Moving average of return air"), ("ma+b", "Moving average with an offset"), ("model", r"Eq.~(\ref{eq:apples})")]
+    rows = [("constant", "Mean fruit temperature"), ("air", "Return air"), ("ma", "Moving average of return air"), ("ma+b", "Moving average with offset"), ("model", r"Product equation, Eq.~(\ref{eq:apples})")]
     T = ["% generated by code/make_tikz.py apples() from results/apples_baselines.json; do not edit by hand", r"\begin{table}[tbp]\centering",
-         r"\caption{Errors of five predictors of the fruit temperature in the cold room ($^\circ$C).}", r"\label{tab:apples}", r"\linespread{1}\footnotesize\setlength{\tabcolsep}{4pt}", r"\begin{tabular}{@{}l r r r r@{}}", r"\toprule",
-         r" & \multicolumn{2}{c}{\textbf{RMSE, 23 days}} & \textbf{Largest} & \textbf{RMSE without} \\", r"\textbf{Predictor} & \textbf{median} & \textbf{largest} & \textbf{underestimate} & \textbf{cooling, median} \\", r"\midrule"]
-    for m, n in rows: v = b["summary"][m]; T.append(n + " & " + " & ".join("%.2f" % v[k] for k in ("median_rmse", "max_rmse", "max_under", "median_off")) + r" \\")
+         r"\caption{Errors of five predictors of the fruit temperature in the cold room ($^\circ$C), as median and largest value over the sensors.}", r"\label{tab:apples}", r"\linespread{1}\footnotesize\setlength{\tabcolsep}{3.2pt}", r"\begin{tabular}{@{}l r r r r@{}}", r"\toprule",
+         r" & \multicolumn{2}{c}{\textbf{RMSE, 23 days}} & \textbf{RMSE, cooling off} & \textbf{Underestimate} \\", r"\cmidrule(lr){2-3}\cmidrule(lr){4-4}\cmidrule(l){5-5}", r"\textbf{Predictor} & Median & Largest & Median & Largest \\", r"\midrule"]
+    for m, n in rows: v = b["summary"][m]; T.append(n + " & " + " & ".join("%.2f" % v[k] for k in ("median_rmse", "max_rmse", "median_off", "max_under")) + r" \\")
     (RES / "tables" / "tab_apples.tex").write_text("\n".join(T + [r"\bottomrule", r"\end{tabular}", r"\end{table}"]) + "\n")
 
 
