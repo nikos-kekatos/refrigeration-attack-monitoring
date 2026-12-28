@@ -1,0 +1,2 @@
+# F1 (fleet): forced-defrost commands reach at least 3 distinct stores within 10 min.
+(n <- CNT s; ONCE[0,600] (EXISTS u, x, src. modecmd(s, u, "defrost", x, src))) AND n >= 3

@@ -1,0 +1,2 @@
+# F3 (fleet): one source address sends commands to at least 3 distinct stores within 1 h.
+(n <- CNT s; src ONCE[0,3600] ((EXISTS u, m, x. modecmd(s, u, m, x, src)) OR (EXISTS u, k, v, x. setcmd(s, u, k, v, x, src)))) AND n >= 3

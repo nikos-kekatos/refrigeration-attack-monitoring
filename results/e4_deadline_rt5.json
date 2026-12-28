@@ -1,0 +1,305 @@
+{
+ "_note": "rt5 E4 (robustness study): an online deadline from the observer's state that is a bound (2026-11-16).",
+ "margin_justification_tuning_errors": {
+  "n_pairs": 5088,
+  "sensor_sigma_C": 0.05,
+  "air_true_minus_reported": {
+   "mean": 0.0031,
+   "sd": 0.3439,
+   "max": 2.375,
+   "min": -3.816,
+   "max_over_sigma": 47.5
+  },
+  "food_true_minus_estimate": {
+   "mean": -0.0078,
+   "sd": 0.1196,
+   "max": 0.615,
+   "min": -0.721
+  },
+  "obs_age_s_max": 360
+ },
+ "margin_unit_C": {
+  "m_a": 2.375,
+  "m_f": 0.615
+ },
+ "tuning_grid": {
+  "0.0": {
+   "n_finite_both": 2607,
+   "obs_above_true": 908,
+   "max_excess_min": 1.3
+  },
+  "0.05": {
+   "n_finite_both": 2607,
+   "obs_above_true": 1,
+   "max_excess_min": 0.2
+  },
+  "0.1": {
+   "n_finite_both": 2607,
+   "obs_above_true": 0,
+   "max_excess_min": null
+  }
+ },
+ "chosen_c": 0.1,
+ "chosen_margin_C": {
+  "air": 0.2375,
+  "food": 0.0615
+ },
+ "eval_c0.0": {
+  "unit_rows": 5766,
+  "n_finite_both": 3124,
+  "obs_above_true": 1059,
+  "obs_above_true_max_min": 1.5,
+  "obs_minus_true_median": 0.0,
+  "compliance": {
+   "main": {
+    "full": {
+     "store_attacks": 560,
+     "detected": 462,
+     "within_true": 435,
+     "within_obs": 435,
+     "obs_deadline_above_true": 150
+    },
+    "observer": {
+     "store_attacks": 560,
+     "detected": 426,
+     "within_true": 319,
+     "within_obs": 319,
+     "obs_deadline_above_true": 146
+    },
+    "T1": {
+     "store_attacks": 560,
+     "detected": 300,
+     "within_true": 51,
+     "within_obs": 51,
+     "obs_deadline_above_true": 91
+    },
+    "TD": {
+     "store_attacks": 560,
+     "detected": 170,
+     "within_true": 145,
+     "within_obs": 145,
+     "obs_deadline_above_true": 52
+    },
+    "device": {
+     "store_attacks": 560,
+     "detected": 335,
+     "within_true": 311,
+     "within_obs": 312,
+     "obs_deadline_above_true": 120
+    },
+    "command-only": {
+     "store_attacks": 560,
+     "detected": 332,
+     "within_true": 308,
+     "within_obs": 308,
+     "obs_deadline_above_true": 97
+    }
+   },
+   "valve": {
+    "full": {
+     "store_attacks": 120,
+     "detected": 68,
+     "within_true": 18,
+     "within_obs": 18,
+     "obs_deadline_above_true": 30
+    },
+    "observer": {
+     "store_attacks": 120,
+     "detected": 68,
+     "within_true": 18,
+     "within_obs": 18,
+     "obs_deadline_above_true": 30
+    },
+    "T1": {
+     "store_attacks": 120
+    },
+    "TD": {
+     "store_attacks": 120
+    },
+    "device": {
+     "store_attacks": 120
+    },
+    "command-only": {
+     "store_attacks": 120
+    }
+   },
+   "a3ps": {
+    "full": {
+     "store_attacks": 40,
+     "detected": 40,
+     "within_true": 40,
+     "within_obs": 40,
+     "obs_deadline_above_true": 18
+    },
+    "observer": {
+     "store_attacks": 40,
+     "detected": 40,
+     "within_true": 40,
+     "within_obs": 40,
+     "obs_deadline_above_true": 18
+    },
+    "T1": {
+     "store_attacks": 40
+    },
+    "TD": {
+     "store_attacks": 40
+    },
+    "device": {
+     "store_attacks": 40
+    },
+    "command-only": {
+     "store_attacks": 40
+    }
+   },
+   "a3ps1": {
+    "full": {
+     "store_attacks": 40
+    },
+    "observer": {
+     "store_attacks": 40
+    },
+    "T1": {
+     "store_attacks": 40
+    },
+    "TD": {
+     "store_attacks": 40
+    },
+    "device": {
+     "store_attacks": 40
+    },
+    "command-only": {
+     "store_attacks": 40
+    }
+   }
+  }
+ },
+ "eval_c0.1": {
+  "unit_rows": 5766,
+  "n_finite_both": 3124,
+  "obs_above_true": 0,
+  "obs_above_true_max_min": -0.6,
+  "obs_minus_true_median": -1.3999999999999915,
+  "compliance": {
+   "main": {
+    "full": {
+     "store_attacks": 560,
+     "detected": 462,
+     "within_true": 435,
+     "within_obs": 435,
+     "obs_deadline_above_true": 0
+    },
+    "observer": {
+     "store_attacks": 560,
+     "detected": 426,
+     "within_true": 319,
+     "within_obs": 319,
+     "obs_deadline_above_true": 0
+    },
+    "T1": {
+     "store_attacks": 560,
+     "detected": 300,
+     "within_true": 51,
+     "within_obs": 48,
+     "obs_deadline_above_true": 0
+    },
+    "TD": {
+     "store_attacks": 560,
+     "detected": 170,
+     "within_true": 145,
+     "within_obs": 144,
+     "obs_deadline_above_true": 0
+    },
+    "device": {
+     "store_attacks": 560,
+     "detected": 335,
+     "within_true": 311,
+     "within_obs": 311,
+     "obs_deadline_above_true": 0
+    },
+    "command-only": {
+     "store_attacks": 560,
+     "detected": 332,
+     "within_true": 308,
+     "within_obs": 308,
+     "obs_deadline_above_true": 0
+    }
+   },
+   "valve": {
+    "full": {
+     "store_attacks": 120,
+     "detected": 68,
+     "within_true": 18,
+     "within_obs": 18,
+     "obs_deadline_above_true": 0
+    },
+    "observer": {
+     "store_attacks": 120,
+     "detected": 68,
+     "within_true": 18,
+     "within_obs": 18,
+     "obs_deadline_above_true": 0
+    },
+    "T1": {
+     "store_attacks": 120
+    },
+    "TD": {
+     "store_attacks": 120
+    },
+    "device": {
+     "store_attacks": 120
+    },
+    "command-only": {
+     "store_attacks": 120
+    }
+   },
+   "a3ps": {
+    "full": {
+     "store_attacks": 40,
+     "detected": 40,
+     "within_true": 40,
+     "within_obs": 40,
+     "obs_deadline_above_true": 0
+    },
+    "observer": {
+     "store_attacks": 40,
+     "detected": 40,
+     "within_true": 40,
+     "within_obs": 40,
+     "obs_deadline_above_true": 0
+    },
+    "T1": {
+     "store_attacks": 40
+    },
+    "TD": {
+     "store_attacks": 40
+    },
+    "device": {
+     "store_attacks": 40
+    },
+    "command-only": {
+     "store_attacks": 40
+    }
+   },
+   "a3ps1": {
+    "full": {
+     "store_attacks": 40
+    },
+    "observer": {
+     "store_attacks": 40
+    },
+    "T1": {
+     "store_attacks": 40
+    },
+    "TD": {
+     "store_attacks": 40
+    },
+    "device": {
+     "store_attacks": 40
+    },
+    "command-only": {
+     "store_attacks": 40
+    }
+   }
+  }
+ }
+}

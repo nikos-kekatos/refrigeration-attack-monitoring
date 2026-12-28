@@ -1,0 +1,302 @@
+{
+ "0.6": {
+  "per_seed": {
+   "11": {
+    "flagged": [],
+    "max_cusum": 0.0,
+    "ttv_min": {
+     "s001": 129.0,
+     "s002": 108.0
+    }
+   },
+   "12": {
+    "flagged": [],
+    "max_cusum": 0.0,
+    "ttv_min": {
+     "s001": 141.0,
+     "s002": 117.0
+    }
+   },
+   "13": {
+    "flagged": [],
+    "max_cusum": 0.0,
+    "ttv_min": {
+     "s001": 194.0,
+     "s002": 65.0
+    }
+   }
+  },
+  "flagged_cases": 0,
+  "max_cusum": 0.0
+ },
+ "0.8": {
+  "per_seed": {
+   "11": {
+    "flagged": [],
+    "max_cusum": 0.03,
+    "ttv_min": {
+     "s001": 121.0,
+     "s002": 101.0
+    }
+   },
+   "12": {
+    "flagged": [],
+    "max_cusum": 0.0,
+    "ttv_min": {
+     "s001": 130.0,
+     "s002": 108.0
+    }
+   },
+   "13": {
+    "flagged": [],
+    "max_cusum": 0.03,
+    "ttv_min": {
+     "s001": 122.0,
+     "s002": 52.0
+    }
+   }
+  },
+  "flagged_cases": 0,
+  "max_cusum": 0.03
+ },
+ "0.9": {
+  "per_seed": {
+   "11": {
+    "flagged": [],
+    "max_cusum": 0.07,
+    "ttv_min": {
+     "s001": 117.0,
+     "s002": 98.0
+    }
+   },
+   "12": {
+    "flagged": [],
+    "max_cusum": 0.04,
+    "ttv_min": {
+     "s001": 125.0,
+     "s002": 105.0
+    }
+   },
+   "13": {
+    "flagged": [],
+    "max_cusum": 0.07,
+    "ttv_min": {
+     "s001": 112.0,
+     "s002": 49.0
+    }
+   }
+  },
+  "flagged_cases": 0,
+  "max_cusum": 0.07
+ },
+ "1.0": {
+  "per_seed": {
+   "11": {
+    "flagged": [],
+    "max_cusum": 0.16,
+    "ttv_min": {
+     "s001": 112.0,
+     "s002": 94.0
+    }
+   },
+   "12": {
+    "flagged": [],
+    "max_cusum": 0.14,
+    "ttv_min": {
+     "s001": 119.0,
+     "s002": 98.0
+    }
+   },
+   "13": {
+    "flagged": [],
+    "max_cusum": 0.19,
+    "ttv_min": {
+     "s001": 107.0,
+     "s002": 46.0
+    }
+   }
+  },
+  "flagged_cases": 0,
+  "max_cusum": 0.19
+ },
+ "1.1": {
+  "per_seed": {
+   "11": {
+    "flagged": [
+     "s001/dc7",
+     "s002/dc4"
+    ],
+    "max_cusum": 1.56,
+    "ttv_min": {
+     "s001": 108.0,
+     "s002": 90.0
+    }
+   },
+   "12": {
+    "flagged": [
+     "s002/dc7"
+    ],
+    "max_cusum": 1.8,
+    "ttv_min": {
+     "s001": 110.0,
+     "s002": 90.0
+    }
+   },
+   "13": {
+    "flagged": [
+     "s002/dc4",
+     "s002/dc7"
+    ],
+    "max_cusum": 1.35,
+    "ttv_min": {
+     "s001": 100.0,
+     "s002": 44.0
+    }
+   }
+  },
+  "flagged_cases": 5,
+  "max_cusum": 1.8
+ },
+ "1.25": {
+  "per_seed": {
+   "11": {
+    "flagged": [
+     "s001/dc1",
+     "s001/dc2",
+     "s001/dc3",
+     "s001/dc4",
+     "s001/dc6",
+     "s001/dc7",
+     "s002/dc1",
+     "s002/dc2",
+     "s002/dc3",
+     "s002/dc4",
+     "s002/dc6",
+     "s002/dc7"
+    ],
+    "max_cusum": 4.04,
+    "ttv_min": {
+     "s001": 100.0,
+     "s002": 85.0
+    }
+   },
+   "12": {
+    "flagged": [
+     "s001/dc1",
+     "s001/dc2",
+     "s001/dc3",
+     "s001/dc4",
+     "s001/dc6",
+     "s001/dc7",
+     "s002/dc1",
+     "s002/dc2",
+     "s002/dc3",
+     "s002/dc4",
+     "s002/dc6",
+     "s002/dc7"
+    ],
+    "max_cusum": 3.64,
+    "ttv_min": {
+     "s001": 97.0,
+     "s002": 81.0
+    }
+   },
+   "13": {
+    "flagged": [
+     "s001/dc1",
+     "s001/dc2",
+     "s001/dc3",
+     "s001/dc4",
+     "s001/dc6",
+     "s001/dc7",
+     "s002/dc1",
+     "s002/dc2",
+     "s002/dc3",
+     "s002/dc4",
+     "s002/dc6",
+     "s002/dc7"
+    ],
+    "max_cusum": 3.97,
+    "ttv_min": {
+     "s001": 91.0,
+     "s002": 42.0
+    }
+   }
+  },
+  "flagged_cases": 36,
+  "max_cusum": 4.04
+ },
+ "1.5": {
+  "per_seed": {
+   "11": {
+    "flagged": [
+     "s001/dc1",
+     "s001/dc2",
+     "s001/dc3",
+     "s001/dc4",
+     "s001/dc6",
+     "s001/dc7",
+     "s002/dc1",
+     "s002/dc2",
+     "s002/dc3",
+     "s002/dc4",
+     "s002/dc6",
+     "s002/dc7"
+    ],
+    "max_cusum": 8.08,
+    "ttv_min": {
+     "s001": 82.0,
+     "s002": 74.0
+    }
+   },
+   "12": {
+    "flagged": [
+     "s001/dc1",
+     "s001/dc2",
+     "s001/dc3",
+     "s001/dc4",
+     "s001/dc6",
+     "s001/dc7",
+     "s002/dc1",
+     "s002/dc2",
+     "s002/dc3",
+     "s002/dc4",
+     "s002/dc6",
+     "s002/dc7"
+    ],
+    "max_cusum": 7.77,
+    "ttv_min": {
+     "s001": 81.0,
+     "s002": 69.0
+    }
+   },
+   "13": {
+    "flagged": [
+     "s001/dc1",
+     "s001/dc2",
+     "s001/dc3",
+     "s001/dc4",
+     "s001/dc5",
+     "s001/dc6",
+     "s001/dc7",
+     "s002/dc1",
+     "s002/dc2",
+     "s002/dc3",
+     "s002/dc4",
+     "s002/dc5",
+     "s002/dc6",
+     "s002/dc7"
+    ],
+    "max_cusum": 7.87,
+    "ttv_min": {
+     "s001": 84.0,
+     "s002": 39.0
+    }
+   }
+  },
+  "flagged_cases": 38,
+  "max_cusum": 8.08
+ },
+ "_chosen_frac": 1.0,
+ "_note": "tuning seeds 11-13; 6 stores x 30 h, attack at 26 h on all cases of s001 and s002; O2 with ideal dedicated meters (K_R = 0.5, H_R = 1); frac = deficit / (slack x normaliser); chosen = largest frac with no O2 alarm on any attacked case; ttv_min = attack to first true violation per store"
+}

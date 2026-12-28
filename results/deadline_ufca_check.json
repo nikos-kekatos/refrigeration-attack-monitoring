@@ -1,0 +1,94 @@
+{
+ "changes_within_deadline": {
+  "A1": {
+   "device": [
+    2,
+    0,
+    60
+   ],
+   "observer": [
+    56,
+    55,
+    60
+   ]
+  },
+  "A1r": {
+   "observer": [
+    56,
+    55,
+    60
+   ]
+  },
+  "A3": {
+   "device": [
+    9,
+    6,
+    20
+   ],
+   "full": [
+    9,
+    6,
+    20
+   ],
+   "full (dedicated)": [
+    9,
+    6,
+    20
+   ]
+  },
+  "A3n": {
+   "device": [
+    9,
+    5,
+    20
+   ],
+   "full": [
+    9,
+    5,
+    20
+   ],
+   "full (dedicated)": [
+    9,
+    5,
+    20
+   ]
+  },
+  "A3m": {
+   "device": [
+    9,
+    5,
+    20
+   ]
+  },
+  "A3r": {
+   "observer": [
+    4,
+    0,
+    20
+   ],
+   "full": [
+    4,
+    0,
+    20
+   ],
+   "full (dedicated)": [
+    17,
+    0,
+    20
+   ]
+  },
+  "A5": {
+   "device": [
+    2,
+    0,
+    60
+   ],
+   "TD": [
+    1,
+    0,
+    60
+   ]
+  }
+ },
+ "note": "eval_runs.json re-summarised with reach_tth_ufca.json w0.2 bounds (U_f, C_a +/-20 %), C_f nominal; (old, new, store attacks)"
+}

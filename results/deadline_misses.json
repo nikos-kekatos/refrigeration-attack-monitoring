@@ -1,0 +1,90 @@
+{
+ "total": {
+  "met": 361,
+  "missed, no violation": 68,
+  "missed, before violation": 75,
+  "missed, after violation": 26,
+  "missed, no alarm": 30
+ },
+ "n": 560,
+ "scenarios": {
+  "A1": {
+   "met": 60
+  },
+  "A1r": {
+   "met": 60
+  },
+  "A1s": {
+   "met": 10
+  },
+  "A2a": {
+   "missed, no violation": 58,
+   "missed, before violation": 1,
+   "missed, after violation": 1
+  },
+  "A2b": {
+   "met": 60
+  },
+  "A2c3": {
+   "met": 7,
+   "missed, before violation": 3
+  },
+  "A2c6": {
+   "met": 9,
+   "missed, before violation": 1
+  },
+  "A2cK": {
+   "met": 9,
+   "missed, before violation": 1
+  },
+  "A3": {
+   "missed, before violation": 11,
+   "met": 9
+  },
+  "A3n": {
+   "missed, before violation": 11,
+   "met": 9
+  },
+  "A3n1": {
+   "missed, no alarm": 3,
+   "missed, after violation": 4,
+   "missed, before violation": 8,
+   "met": 5
+  },
+  "A3m": {
+   "met": 20
+  },
+  "A3r": {
+   "missed, before violation": 16,
+   "met": 4
+  },
+  "A3p": {
+   "missed, before violation": 15,
+   "met": 5
+  },
+  "A3pR": {
+   "missed, no alarm": 7,
+   "missed, before violation": 8,
+   "met": 4,
+   "missed, after violation": 1
+  },
+  "A4c": {
+   "met": 20
+  },
+  "A4g": {
+   "missed, no alarm": 20
+  },
+  "A4w": {
+   "missed, after violation": 20
+  },
+  "A5": {
+   "met": 60
+  },
+  "A6": {
+   "met": 10
+  },
+  "A6s": {
+   "missed, no violation": 10
+  }
+ }
+}

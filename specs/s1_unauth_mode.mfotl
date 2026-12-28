@@ -1,0 +1,2 @@
+# S1b (store gateway): mode command (defrost/run) outside an open maintenance session.
+modecmd(s, u, m, x, src) AND NOT ((NOT sclose(s, x)) SINCE (EXISTS usr. sopen(s, x, usr)))

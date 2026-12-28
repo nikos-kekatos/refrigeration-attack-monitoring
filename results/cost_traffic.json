@@ -1,0 +1,25 @@
+{
+ "meter_bytes_per_store_hour": 336598,
+ "normal": {
+  "events": 1555218,
+  "telemetry_events": 712800,
+  "device_to_gateway_bytes_per_store_hour": 882404,
+  "gateway_to_fleet_bytes_per_store_hour": 2170,
+  "reduction_factor": 406.6,
+  "alarms": 0
+ },
+ "cost": {
+  "rtlola_s_per_unit_day": 0.289,
+  "monpoly_s_per_store_day_all_9_formulas": 0.1,
+  "observer_us_per_event": 1.59,
+  "note": "RTLola includes CSV export and process start per unit; MonPoly includes log export; single run"
+ },
+ "A1": {
+  "events": 1555350,
+  "telemetry_events": 712800,
+  "device_to_gateway_bytes_per_store_hour": 883477,
+  "gateway_to_fleet_bytes_per_store_hour": 5733,
+  "reduction_factor": 154.1,
+  "alarms": 15962
+ }
+}

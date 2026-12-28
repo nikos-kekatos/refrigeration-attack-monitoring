@@ -1,0 +1,3020 @@
+{
+ "_runs": [
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 1,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 2,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 3,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 103,
+    "episodes": 2
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 4,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 5,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 6,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 7,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 8,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 9,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "N0",
+   "seed": 10,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 1,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 58.0,
+      "margin_min": 48.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 58.0,
+      "margin_min": 48.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 2,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 56.0,
+      "margin_min": 46.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 68.0,
+      "margin_min": 58.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 56.0,
+      "margin_min": 46.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 68.0,
+      "margin_min": 58.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 3,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 37.0,
+      "margin_min": 27.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 197,
+    "episodes": 4,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 37.0,
+      "margin_min": 27.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 70
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 4,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 41.0,
+      "margin_min": 31.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 49.0,
+      "margin_min": 39.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 41.0,
+      "margin_min": 31.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 49.0,
+      "margin_min": 39.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 5,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 54.0,
+      "margin_min": 44.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 53.0,
+      "margin_min": 43.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 54.0,
+      "margin_min": 44.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 53.0,
+      "margin_min": 43.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 6,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 66.0,
+      "margin_min": 56.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 55.0,
+      "margin_min": 45.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 66.0,
+      "margin_min": 56.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 55.0,
+      "margin_min": 45.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 7,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 75.0,
+      "margin_min": 65.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 50.0,
+      "margin_min": 40.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 75.0,
+      "margin_min": 65.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 50.0,
+      "margin_min": 40.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 8,
+   "off": {
+    "blocks": 93,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 15.0,
+      "harm_min": 62.0,
+      "margin_min": 47.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 62.0,
+      "margin_min": 52.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 9,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 36.0,
+      "margin_min": 26.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 36.0,
+      "margin_min": 26.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n",
+   "seed": 10,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 57.0,
+      "margin_min": 47.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 64.0,
+      "margin_min": 54.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 57.0,
+      "margin_min": 47.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 64.0,
+      "margin_min": 54.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 1,
+   "off": {
+    "blocks": 34,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 58.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 75.0,
+      "harm_min": 52.0,
+      "margin_min": -23.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 18,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 240.0,
+      "harm_min": 58.0,
+      "margin_min": -182.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 160.0,
+      "harm_min": 52.0,
+      "margin_min": -108.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 2,
+   "off": {
+    "blocks": 45,
+    "episodes": 3,
+    "stores": {
+     "s001": {
+      "alarm_min": 115.0,
+      "harm_min": 56.0,
+      "margin_min": -59.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 135.0,
+      "harm_min": 68.0,
+      "margin_min": -67.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 15,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 160.0,
+      "harm_min": 56.0,
+      "margin_min": -104.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 68.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 3,
+   "off": {
+    "blocks": 38,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 55.0,
+      "harm_min": 37.0,
+      "margin_min": -18.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 60.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 133,
+    "episodes": 4,
+    "stores": {
+     "s001": {
+      "alarm_min": 220.0,
+      "harm_min": 37.0,
+      "margin_min": -183.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 120.0,
+      "harm_min": 60.0,
+      "margin_min": -60.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 70
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 4,
+   "off": {
+    "blocks": 34,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 75.0,
+      "harm_min": 41.0,
+      "margin_min": -34.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 65.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 35,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 210.0,
+      "harm_min": 41.0,
+      "margin_min": -169.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 105.0,
+      "harm_min": 65.0,
+      "margin_min": -40.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 5,
+   "off": {
+    "blocks": 69,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 70.0,
+      "harm_min": 61.0,
+      "margin_min": -9.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 75.0,
+      "harm_min": 53.0,
+      "margin_min": -22.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 6,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 215.0,
+      "harm_min": 61.0,
+      "margin_min": -154.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 53.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 6,
+   "off": {
+    "blocks": 41,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 90.0,
+      "harm_min": 66.0,
+      "margin_min": -24.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 195.0,
+      "harm_min": 55.0,
+      "margin_min": -140.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 23,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 66.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 130.0,
+      "harm_min": 55.0,
+      "margin_min": -75.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 7,
+   "off": {
+    "blocks": 30,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 95.0,
+      "harm_min": 75.0,
+      "margin_min": -20.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 50.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 75.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 50.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 8,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 59.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 62.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 59.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 62.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 9,
+   "off": {
+    "blocks": 67,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 65.0,
+      "harm_min": 36.0,
+      "margin_min": -29.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 90.0,
+      "harm_min": 59.0,
+      "margin_min": -31.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 34,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 75.0,
+      "harm_min": 36.0,
+      "margin_min": -39.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 59.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3n1",
+   "seed": 10,
+   "off": {
+    "blocks": 33,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 57.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 80.0,
+      "harm_min": 64.0,
+      "margin_min": -16.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 14,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 57.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 175.0,
+      "harm_min": 64.0,
+      "margin_min": -111.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 1,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 117.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 111.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 117.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 111.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 2,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 110.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 110.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 3,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 103,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 70
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 4,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 86.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 86.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 5,
+   "off": {
+    "blocks": 5,
+    "episodes": 3,
+    "stores": {
+     "s001": {
+      "alarm_min": 140.0,
+      "harm_min": 118.0,
+      "margin_min": -22.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 112.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 118.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 112.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 6,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 122.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 122.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 7,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 8,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 9,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "nominal",
+   "scenario": "A3pR",
+   "seed": 10,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 1,
+   "off": {
+    "blocks": 44,
+    "episodes": 4
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 2,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 3,
+   "off": {
+    "blocks": 100,
+    "episodes": 4
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 4,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 5,
+   "off": {
+    "blocks": 3,
+    "episodes": 1
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 6,
+   "off": {
+    "blocks": 115,
+    "episodes": 3
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 7,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 8,
+   "off": {
+    "blocks": 39,
+    "episodes": 9
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 9,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "N0",
+   "seed": 10,
+   "off": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 1,
+   "off": {
+    "blocks": 138,
+    "episodes": 6,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 58.0,
+      "margin_min": 48.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 44
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 58.0,
+      "margin_min": 48.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 2,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 56.0,
+      "margin_min": 46.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 68.0,
+      "margin_min": 58.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 56.0,
+      "margin_min": 46.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 68.0,
+      "margin_min": 58.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 3,
+   "off": {
+    "blocks": 194,
+    "episodes": 6,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 37.0,
+      "margin_min": 27.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 81
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 37.0,
+      "margin_min": 27.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 52.0,
+      "margin_min": 42.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 4,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 41.0,
+      "margin_min": 31.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 49.0,
+      "margin_min": 39.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 41.0,
+      "margin_min": 31.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 49.0,
+      "margin_min": 39.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 5,
+   "off": {
+    "blocks": 97,
+    "episodes": 3,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 54.0,
+      "margin_min": 44.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 53.0,
+      "margin_min": 43.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 3
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 54.0,
+      "margin_min": 44.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 53.0,
+      "margin_min": 43.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 6,
+   "off": {
+    "blocks": 210,
+    "episodes": 5,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 66.0,
+      "margin_min": 56.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 0.0,
+      "harm_min": 55.0,
+      "margin_min": 55.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 113
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 66.0,
+      "margin_min": 56.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 55.0,
+      "margin_min": 45.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 7,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 75.0,
+      "margin_min": 65.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 50.0,
+      "margin_min": 40.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 75.0,
+      "margin_min": 65.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 50.0,
+      "margin_min": 40.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 8,
+   "off": {
+    "blocks": 133,
+    "episodes": 11,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 62.0,
+      "margin_min": 52.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 31
+   },
+   "on": {
+    "blocks": 93,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 15.0,
+      "harm_min": 62.0,
+      "margin_min": 47.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 9,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 36.0,
+      "margin_min": 26.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 36.0,
+      "margin_min": 26.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 59.0,
+      "margin_min": 49.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n",
+   "seed": 10,
+   "off": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 57.0,
+      "margin_min": 47.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 64.0,
+      "margin_min": 54.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 94,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 10.0,
+      "harm_min": 57.0,
+      "margin_min": 47.0,
+      "late": false
+     },
+     "s002": {
+      "alarm_min": 10.0,
+      "harm_min": 64.0,
+      "margin_min": 54.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 1,
+   "off": {
+    "blocks": 78,
+    "episodes": 5,
+    "stores": {
+     "s001": {
+      "alarm_min": 75.0,
+      "harm_min": 58.0,
+      "margin_min": -17.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 52.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 44
+   },
+   "on": {
+    "blocks": 31,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 58.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 90.0,
+      "harm_min": 52.0,
+      "margin_min": -38.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 2,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 56.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 68.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 27,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 135.0,
+      "harm_min": 56.0,
+      "margin_min": -79.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 220.0,
+      "harm_min": 68.0,
+      "margin_min": -152.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 3,
+   "off": {
+    "blocks": 135,
+    "episodes": 5,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 37.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 70.0,
+      "harm_min": 60.0,
+      "margin_min": -10.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 81
+   },
+   "on": {
+    "blocks": 34,
+    "episodes": 3,
+    "stores": {
+     "s001": {
+      "alarm_min": 75.0,
+      "harm_min": 37.0,
+      "margin_min": -38.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 235.0,
+      "harm_min": 60.0,
+      "margin_min": -175.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 4,
+   "off": {
+    "blocks": 43,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 41.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 30.0,
+      "harm_min": 65.0,
+      "margin_min": 35.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 18,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 155.0,
+      "harm_min": 41.0,
+      "margin_min": -114.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 65.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 5,
+   "off": {
+    "blocks": 3,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 61.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 53.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 3
+   },
+   "on": {
+    "blocks": 42,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 135.0,
+      "harm_min": 61.0,
+      "margin_min": -74.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 145.0,
+      "harm_min": 53.0,
+      "margin_min": -92.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 6,
+   "off": {
+    "blocks": 161,
+    "episodes": 4,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 66.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 0.0,
+      "harm_min": 55.0,
+      "margin_min": 55.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 113
+   },
+   "on": {
+    "blocks": 31,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 140.0,
+      "harm_min": 66.0,
+      "margin_min": -74.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 195.0,
+      "harm_min": 55.0,
+      "margin_min": -140.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 7,
+   "off": {
+    "blocks": 35,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 75.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 70.0,
+      "harm_min": 50.0,
+      "margin_min": -20.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 1,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 240.0,
+      "harm_min": 75.0,
+      "margin_min": -165.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 50.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 8,
+   "off": {
+    "blocks": 107,
+    "episodes": 11,
+    "stores": {
+     "s001": {
+      "alarm_min": 60.0,
+      "harm_min": 59.0,
+      "margin_min": -1.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 90.0,
+      "harm_min": 62.0,
+      "margin_min": -28.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 31
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 59.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 62.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 9,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 36.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 59.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 52,
+    "episodes": 2,
+    "stores": {
+     "s001": {
+      "alarm_min": 60.0,
+      "harm_min": 36.0,
+      "margin_min": -24.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 170.0,
+      "harm_min": 59.0,
+      "margin_min": -111.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3n1",
+   "seed": 10,
+   "off": {
+    "blocks": 22,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": 135.0,
+      "harm_min": 57.0,
+      "margin_min": -78.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 64.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 26,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 57.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 115.0,
+      "harm_min": 64.0,
+      "margin_min": -51.0,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 1,
+   "off": {
+    "blocks": 44,
+    "episodes": 4,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 117.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 111.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 44
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 117.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 111.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 2,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 110.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 110.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 3,
+   "off": {
+    "blocks": 100,
+    "episodes": 4,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 81
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 4,
+   "off": {
+    "blocks": 38,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 55.0,
+      "harm_min": 86.0,
+      "margin_min": 31.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 86.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 5,
+   "off": {
+    "blocks": 3,
+    "episodes": 1,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 118.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 112.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 3
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 118.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 112.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 6,
+   "off": {
+    "blocks": 146,
+    "episodes": 6,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 122.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": 0.0,
+      "harm_min": 116.0,
+      "margin_min": 116.0,
+      "late": false
+     }
+    },
+    "blocks_before_attack": 113
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 122.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 7,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 8,
+   "off": {
+    "blocks": 54,
+    "episodes": 12,
+    "stores": {
+     "s001": {
+      "alarm_min": 150.0,
+      "harm_min": 120.0,
+      "margin_min": -30.0,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 31
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 119.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 9,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 116.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 113.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  },
+  {
+   "cond": "rack COP daily +/-15 %",
+   "scenario": "A3pR",
+   "seed": 10,
+   "off": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   },
+   "on": {
+    "blocks": 0,
+    "episodes": 0,
+    "stores": {
+     "s001": {
+      "alarm_min": null,
+      "harm_min": 99.0,
+      "margin_min": null,
+      "late": true
+     },
+     "s002": {
+      "alarm_min": null,
+      "harm_min": 120.0,
+      "margin_min": null,
+      "late": true
+     }
+    },
+    "blocks_before_attack": 0
+   }
+  }
+ ],
+ "nominal | N0 | off": {
+  "runs": 10,
+  "alarm_blocks": 0,
+  "alarm_episodes": 0
+ },
+ "nominal | N0 | on": {
+  "runs": 10,
+  "alarm_blocks": 103,
+  "alarm_episodes": 2
+ },
+ "nominal | A3n | off": {
+  "runs": 10,
+  "alarm_blocks": 939,
+  "alarm_episodes": 20,
+  "store_attacks": 20,
+  "detected": 20,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 0,
+  "delay_median": 10.0,
+  "margin_min": 26.0,
+  "margin_median": 45.5,
+  "blocks_before_attack": 0
+ },
+ "nominal | A3n | on": {
+  "runs": 10,
+  "alarm_blocks": 1043,
+  "alarm_episodes": 22,
+  "store_attacks": 20,
+  "detected": 20,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 0,
+  "delay_median": 10.0,
+  "margin_min": 26.0,
+  "margin_median": 45.5,
+  "blocks_before_attack": 70
+ },
+ "nominal | A3n1 | off": {
+  "runs": 10,
+  "alarm_blocks": 391,
+  "alarm_episodes": 14,
+  "store_attacks": 20,
+  "detected": 13,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 20,
+  "delay_median": 80.0,
+  "margin_min": -140.0,
+  "margin_median": -24.0,
+  "blocks_before_attack": 0
+ },
+ "nominal | A3n1 | on": {
+  "runs": 10,
+  "alarm_blocks": 278,
+  "alarm_episodes": 14,
+  "store_attacks": 20,
+  "detected": 11,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 20,
+  "delay_median": 160.0,
+  "margin_min": -183.0,
+  "margin_median": -108.0,
+  "blocks_before_attack": 70
+ },
+ "nominal | A3pR | off": {
+  "runs": 10,
+  "alarm_blocks": 5,
+  "alarm_episodes": 3,
+  "store_attacks": 20,
+  "detected": 1,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 20,
+  "delay_median": 140.0,
+  "margin_min": -22.0,
+  "margin_median": -22.0,
+  "blocks_before_attack": 0
+ },
+ "nominal | A3pR | on": {
+  "runs": 10,
+  "alarm_blocks": 103,
+  "alarm_episodes": 2,
+  "store_attacks": 20,
+  "detected": 0,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 20,
+  "delay_median": null,
+  "margin_min": null,
+  "margin_median": null,
+  "blocks_before_attack": 70
+ },
+ "rack COP daily +/-15 % | N0 | off": {
+  "runs": 10,
+  "alarm_blocks": 301,
+  "alarm_episodes": 21
+ },
+ "rack COP daily +/-15 % | N0 | on": {
+  "runs": 10,
+  "alarm_blocks": 0,
+  "alarm_episodes": 0
+ },
+ "rack COP daily +/-15 % | A3n | off": {
+  "runs": 10,
+  "alarm_blocks": 1242,
+  "alarm_episodes": 41,
+  "store_attacks": 20,
+  "detected": 20,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 0,
+  "delay_median": 10.0,
+  "margin_min": 26.0,
+  "margin_median": 46.5,
+  "blocks_before_attack": 272
+ },
+ "rack COP daily +/-15 % | A3n | on": {
+  "runs": 10,
+  "alarm_blocks": 939,
+  "alarm_episodes": 20,
+  "store_attacks": 20,
+  "detected": 20,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 0,
+  "delay_median": 10.0,
+  "margin_min": 26.0,
+  "margin_median": 45.5,
+  "blocks_before_attack": 0
+ },
+ "rack COP daily +/-15 % | A3n1 | off": {
+  "runs": 10,
+  "alarm_blocks": 584,
+  "alarm_episodes": 29,
+  "store_attacks": 20,
+  "detected": 8,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 18,
+  "delay_median": 70.0,
+  "margin_min": -78.0,
+  "margin_median": -13.5,
+  "blocks_before_attack": 272
+ },
+ "rack COP daily +/-15 % | A3n1 | on": {
+  "runs": 10,
+  "alarm_blocks": 262,
+  "alarm_episodes": 15,
+  "store_attacks": 20,
+  "detected": 14,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 20,
+  "delay_median": 142.5,
+  "margin_min": -175.0,
+  "margin_median": -85.5,
+  "blocks_before_attack": 0
+ },
+ "rack COP daily +/-15 % | A3pR | off": {
+  "runs": 10,
+  "alarm_blocks": 385,
+  "alarm_episodes": 28,
+  "store_attacks": 20,
+  "detected": 3,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 18,
+  "delay_median": 55.0,
+  "margin_min": -30.0,
+  "margin_median": 31.0,
+  "blocks_before_attack": 272
+ },
+ "rack COP daily +/-15 % | A3pR | on": {
+  "runs": 10,
+  "alarm_blocks": 0,
+  "alarm_episodes": 0,
+  "store_attacks": 20,
+  "detected": 0,
+  "harmed": 20,
+  "violation_at_or_before_alarm": 20,
+  "delay_median": null,
+  "margin_min": null,
+  "margin_median": null,
+  "blocks_before_attack": 0
+ }
+}

@@ -1,0 +1,6 @@
+dfr(store:string, unit:string)
+setcmd(store:string, unit:string, kind:string, v:float, sess:string, src:string)
+modecmd(store:string, unit:string, mode:string, sess:string, src:string)
+sopen(store:string, sess:string, usr:string)
+sclose(store:string, sess:string)
+parcmd(store:string, unit:string, par:string, v:float, sess:string, src:string)

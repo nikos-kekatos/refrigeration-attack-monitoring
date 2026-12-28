@@ -1,0 +1,6 @@
+# S5 (store gateway, option group 6): controller parameter write outside an open maintenance session, or with a value
+# outside the operator's allowed range (maximum defrost time dAt at most 60 min; sensor offset within +/-1 C).
+(parcmd(s, u, p, v, x, src) AND NOT ((NOT sclose(s, x)) SINCE (EXISTS usr. sopen(s, x, usr))))
+OR (parcmd(s, u, p, v, x, src) AND p = "dAt" AND v > 60.0)
+OR (parcmd(s, u, p, v, x, src) AND p = "offset" AND v > 1.0)
+OR (parcmd(s, u, p, v, x, src) AND p = "offset" AND v < -1.0)

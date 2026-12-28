@@ -1,0 +1,194 @@
+{
+ "dc1": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 9.97,
+   "food": 4.58
+  },
+  "ttv_lower_bound_min": 41.1,
+  "ttv_lower_bound_cf_box_min": 23.0,
+  "bound_vs_margin_factor": {
+   "0.0": 45.4,
+   "0.5": 43.3,
+   "1.0": 41.1,
+   "2.0": 36.6
+  }
+ },
+ "dc2": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 7.84,
+   "food": 3.27
+  },
+  "ttv_lower_bound_min": 740.5,
+  "ttv_lower_bound_cf_box_min": 391.1,
+  "bound_vs_margin_factor": {
+   "0.0": 793.9,
+   "0.5": 767.3,
+   "1.0": 740.5,
+   "2.0": 686.5
+  }
+ },
+ "dc3": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 10.12,
+   "food": 6.47
+  },
+  "ttv_lower_bound_min": 5.4,
+  "ttv_lower_bound_cf_box_min": 2.8,
+  "bound_vs_margin_factor": {
+   "0.0": 8.3,
+   "0.5": 6.9,
+   "1.0": 5.4,
+   "2.0": 2.3
+  }
+ },
+ "dc4": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 6.71,
+   "food": 5.76
+  },
+  "ttv_lower_bound_min": 21.9,
+  "ttv_lower_bound_cf_box_min": 14.2,
+  "bound_vs_margin_factor": {
+   "0.0": 25.9,
+   "0.5": 23.9,
+   "1.0": 21.9,
+   "2.0": 17.7
+  }
+ },
+ "dc5": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 6.32,
+   "food": 5.66
+  },
+  "ttv_lower_bound_min": 24.9,
+  "ttv_lower_bound_cf_box_min": 17.8,
+  "bound_vs_margin_factor": {
+   "0.0": 28.6,
+   "0.5": 26.8,
+   "1.0": 24.9,
+   "2.0": 21.0
+  }
+ },
+ "dc6": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 12.57,
+   "food": 4.9
+  },
+  "ttv_lower_bound_min": 36.3,
+  "ttv_lower_bound_cf_box_min": 19.5,
+  "bound_vs_margin_factor": {
+   "0.0": 41.0,
+   "0.5": 38.6,
+   "1.0": 36.3,
+   "2.0": 31.5
+  }
+ },
+ "dc7": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 5.43,
+   "food": 3.67
+  },
+  "ttv_lower_bound_min": 726.1,
+  "ttv_lower_bound_cf_box_min": 389.9,
+  "bound_vs_margin_factor": {
+   "0.0": 785.2,
+   "0.5": 755.7,
+   "1.0": 726.1,
+   "2.0": 666.2
+  }
+ },
+ "fr1": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -10.43,
+   "food": -19.17
+  },
+  "ttv_lower_bound_min": 3143.3,
+  "ttv_lower_bound_cf_box_min": 1575.1,
+  "bound_vs_margin_factor": {
+   "0.0": 3369.2,
+   "0.5": 3256.3,
+   "1.0": 3143.3,
+   "2.0": 2916.5
+  }
+ },
+ "fr2": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -11.57,
+   "food": -19.17
+  },
+  "ttv_lower_bound_min": 1256.5,
+  "ttv_lower_bound_cf_box_min": 631.3,
+  "bound_vs_margin_factor": {
+   "0.0": 1346.5,
+   "0.5": 1301.5,
+   "1.0": 1256.5,
+   "2.0": 1166.2
+  }
+ },
+ "fr3": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -6.95,
+   "food": -19.05
+  },
+  "ttv_lower_bound_min": 3097.5,
+  "ttv_lower_bound_cf_box_min": 1551.4,
+  "bound_vs_margin_factor": {
+   "0.0": 3330.8,
+   "0.5": 3214.2,
+   "1.0": 3097.5,
+   "2.0": 2863.9
+  }
+ },
+ "fr4": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -15.35,
+   "food": -18.8
+  },
+  "ttv_lower_bound_min": 822.0,
+  "ttv_lower_bound_cf_box_min": 433.4,
+  "bound_vs_margin_factor": {
+   "0.0": 884.7,
+   "0.5": 853.4,
+   "1.0": 822.0,
+   "2.0": 759.2
+  }
+ },
+ "_meta": {
+  "tuning_seeds": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "margin_air_C": 0.197,
+  "margin_food_C": 0.308,
+  "T_in_hi": 27.5,
+  "U_l_factor": [
+   0.9,
+   1.1
+  ],
+  "C_f_box": [
+   0.5,
+   2.0
+  ],
+  "horizon_h": 96,
+  "note": "lower bound on the TTV for any valve behaviour, conditional on the model, nominal U_f/C_a (C_f nominal or in the box), and the empirical initial bound; rounded down"
+ }
+}

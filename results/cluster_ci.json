@@ -1,0 +1,179 @@
+{
+ "_meta": {
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "draws": 10000,
+  "rng_seed": 0,
+  "method": "percentile bootstrap over seeds"
+ },
+ "A1|T1|violation_at_or_before_alarm": {
+  "count": 39,
+  "n": 60,
+  "per_seed": [
+   2,
+   4,
+   5,
+   4,
+   4,
+   4,
+   2,
+   5,
+   4,
+   5
+  ],
+  "ci95": [
+   0.53,
+   0.75
+  ]
+ },
+ "A1|observer|within_deadline": {
+  "count": 56,
+  "n": 60,
+  "per_seed": [
+   6,
+   5,
+   5,
+   6,
+   6,
+   6,
+   5,
+   6,
+   6,
+   5
+  ],
+  "ci95": [
+   0.88,
+   0.98
+  ]
+ },
+ "A1|full|within_deadline": {
+  "count": 60,
+  "n": 60,
+  "per_seed": [
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "ci95": [
+   1.0,
+   1.0
+  ]
+ },
+ "A2b|T1|violation_at_or_before_alarm": {
+  "count": 11,
+  "n": 60,
+  "per_seed": [
+   1,
+   1,
+   4,
+   1,
+   0,
+   0,
+   1,
+   0,
+   2,
+   1
+  ],
+  "ci95": [
+   0.08,
+   0.32
+  ]
+ },
+ "A3n1|full|violation_at_or_before_alarm": {
+  "count": 7,
+  "n": 20,
+  "per_seed": [
+   2,
+   1,
+   0,
+   0,
+   1,
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "ci95": [
+   0.15,
+   0.55
+  ]
+ },
+ "A3pR|full|violation_at_or_before_alarm": {
+  "count": 8,
+  "n": 20,
+  "per_seed": [
+   1,
+   1,
+   0,
+   0,
+   1,
+   1,
+   1,
+   2,
+   1,
+   0
+  ],
+  "ci95": [
+   0.2,
+   0.6
+  ]
+ },
+ "A3n1|full (dedicated)|violation_at_or_before_alarm": {
+  "count": 0,
+  "n": 20,
+  "per_seed": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "A3pR|full (dedicated)|violation_at_or_before_alarm": {
+  "count": 0,
+  "n": 20,
+  "per_seed": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ }
+}

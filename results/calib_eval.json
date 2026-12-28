@@ -1,0 +1,401 @@
+{
+ "I1": {
+  "thresholds": {
+   "d": 0,
+   "k_r": 0.9,
+   "k_rr": 0.15
+  },
+  "none_qualified": [],
+  "false": {
+   "rack": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   },
+   "unit": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   }
+  },
+  "false_rules": {},
+  "fixed_false": {
+   "rack": 0,
+   "unit": 0,
+   "device": 0,
+   "store": 0
+  },
+  "fixed": {
+   "rack": {
+    "all timely": 435,
+    "attributed timely": 435,
+    "attributed deadline": 361
+   },
+   "unit": {
+    "all timely": 450,
+    "attributed timely": 450,
+    "attributed deadline": 374
+   }
+  },
+  "site": {
+   "rack": {
+    "all timely": 435,
+    "attributed timely": 435,
+    "attributed deadline": 360
+   },
+   "unit": {
+    "all timely": 440,
+    "attributed timely": 440,
+    "attributed deadline": 369
+   }
+  },
+  "one_case_of_40": {
+   "rack": [
+    25,
+    25
+   ],
+   "unit": [
+    40,
+    30
+   ]
+  },
+  "all_cases_of_100": {
+   "rack": [
+    100,
+    100
+   ],
+   "unit": [
+    100,
+    100
+   ]
+  },
+  "violations": {
+   "rack": [
+    491,
+    491
+   ],
+   "unit": [
+    491,
+    491
+   ]
+  }
+ },
+ "I2": {
+  "thresholds": {
+   "d": 0.3,
+   "k_r": 0.7,
+   "k_rr": 0.2
+  },
+  "none_qualified": [],
+  "false": {
+   "rack": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   },
+   "unit": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   }
+  },
+  "false_rules": {},
+  "fixed_false": {
+   "rack": 27,
+   "unit": 27,
+   "device": 27,
+   "store": 0
+  },
+  "fixed": {
+   "rack": {
+    "all timely": 435,
+    "attributed timely": 433,
+    "attributed deadline": 353
+   },
+   "unit": {
+    "all timely": 453,
+    "attributed timely": 452,
+    "attributed deadline": 353
+   }
+  },
+  "site": {
+   "rack": {
+    "all timely": 423,
+    "attributed timely": 423,
+    "attributed deadline": 354
+   },
+   "unit": {
+    "all timely": 439,
+    "attributed timely": 439,
+    "attributed deadline": 354
+   }
+  },
+  "one_case_of_40": {
+   "rack": [
+    20,
+    11
+   ],
+   "unit": [
+    39,
+    35
+   ]
+  },
+  "all_cases_of_100": {
+   "rack": [
+    100,
+    99
+   ],
+   "unit": [
+    100,
+    91
+   ]
+  },
+  "violations": {
+   "rack": [
+    501,
+    501
+   ],
+   "unit": [
+    501,
+    501
+   ]
+  }
+ },
+ "I3": {
+  "thresholds": {
+   "d": 0.5,
+   "k_r": 2.0,
+   "k_rr": 0.25
+  },
+  "none_qualified": [],
+  "false": {
+   "rack": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   },
+   "unit": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   }
+  },
+  "false_rules": {},
+  "fixed_false": {
+   "rack": 55,
+   "unit": 60,
+   "device": 55,
+   "store": 0
+  },
+  "fixed": {
+   "rack": {
+    "all timely": 434,
+    "attributed timely": 407,
+    "attributed deadline": 385
+   },
+   "unit": {
+    "all timely": 445,
+    "attributed timely": 441,
+    "attributed deadline": 392
+   }
+  },
+  "site": {
+   "rack": {
+    "all timely": 407,
+    "attributed timely": 407,
+    "attributed deadline": 386
+   },
+   "unit": {
+    "all timely": 377,
+    "attributed timely": 377,
+    "attributed deadline": 367
+   }
+  },
+  "one_case_of_40": {
+   "rack": [
+    2,
+    1
+   ],
+   "unit": [
+    36,
+    1
+   ]
+  },
+  "all_cases_of_100": {
+   "rack": [
+    99,
+    100
+   ],
+   "unit": [
+    99,
+    70
+   ]
+  },
+  "violations": {
+   "rack": [
+    486,
+    487
+   ],
+   "unit": [
+    486,
+    487
+   ]
+  }
+ },
+ "I4": {
+  "thresholds": {
+   "d": 0,
+   "k_r": 0.5,
+   "k_rr": 1.5
+  },
+  "none_qualified": [
+   "k_rr"
+  ],
+  "false": {
+   "rack": {
+    "seeds 1-10": 11,
+    "seeds 31-50": 23
+   },
+   "unit": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   }
+  },
+  "false_rules": {
+   "O-RACK": 34
+  },
+  "fixed_false": {
+   "rack": 13,
+   "unit": 0,
+   "device": 0,
+   "store": 13
+  },
+  "fixed": {
+   "rack": {
+    "all timely": 422,
+    "attributed timely": 402,
+    "attributed deadline": 329
+   },
+   "unit": {
+    "all timely": 429,
+    "attributed timely": 429,
+    "attributed deadline": 331
+   }
+  },
+  "site": {
+   "rack": {
+    "all timely": 399,
+    "attributed timely": 383,
+    "attributed deadline": 331
+   },
+   "unit": {
+    "all timely": 440,
+    "attributed timely": 440,
+    "attributed deadline": 331
+   }
+  },
+  "one_case_of_40": {
+   "rack": [
+    2,
+    1
+   ],
+   "unit": [
+    29,
+    40
+   ]
+  },
+  "all_cases_of_100": {
+   "rack": [
+    91,
+    73
+   ],
+   "unit": [
+    91,
+    91
+   ]
+  },
+  "violations": {
+   "rack": [
+    503,
+    503
+   ],
+   "unit": [
+    503,
+    503
+   ]
+  }
+ },
+ "dist26": {
+  "thresholds": {
+   "d": 0.75,
+   "k_r": 0.8,
+   "k_rr": 0.2
+  },
+  "none_qualified": [],
+  "false": {
+   "rack": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   },
+   "unit": {
+    "seeds 1-10": 0,
+    "seeds 31-50": 0
+   }
+  },
+  "false_rules": {},
+  "fixed_false": {
+   "rack": 27,
+   "unit": 27,
+   "device": 27,
+   "store": 0
+  },
+  "fixed": {
+   "rack": {
+    "all timely": 441,
+    "attributed timely": 440,
+    "attributed deadline": 375
+   },
+   "unit": {
+    "all timely": 449,
+    "attributed timely": 449,
+    "attributed deadline": 385
+   }
+  },
+  "site": {
+   "rack": {
+    "all timely": 421,
+    "attributed timely": 421,
+    "attributed deadline": 354
+   },
+   "unit": {
+    "all timely": 430,
+    "attributed timely": 430,
+    "attributed deadline": 364
+   }
+  },
+  "one_case_of_40": {
+   "rack": [
+    31,
+    12
+   ],
+   "unit": [
+    40,
+    31
+   ]
+  },
+  "all_cases_of_100": {
+   "rack": [
+    100,
+    100
+   ],
+   "unit": [
+    100,
+    90
+   ]
+  },
+  "violations": {
+   "rack": [
+    493,
+    493
+   ],
+   "unit": [
+    493,
+    493
+   ]
+  }
+ }
+}

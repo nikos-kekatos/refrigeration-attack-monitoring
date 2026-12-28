@@ -1,0 +1,12 @@
+https://ndownloader.figshare.com/files/26661266 DataProcess.py 69f6c4b99a53bde153f65e9991579236
+https://ndownloader.figshare.com/files/27479363 BaselineTestA.csv 9d07ecbce4489842ef33f9768a7d22be
+https://ndownloader.figshare.com/files/27479366 BaselineTestB.csv 60291563ecff0c806462db2e037bd951
+https://ndownloader.figshare.com/files/27479369 BaselineTestC.csv 08b318c4c6802ee5b493f823e1549d2d
+https://ndownloader.figshare.com/files/27479375 BaselineTestD.csv 69f9cf2df5be434f4c99bb95d97e475c
+https://ndownloader.figshare.com/files/27479381 BaselineTestE.csv caca678b5335ae4ebfbf86317327c51d
+https://ndownloader.figshare.com/files/27479384 Fault1_DisplayCaseDoorOpen.csv d69d751a0f0c07507286f1414767243a
+https://ndownloader.figshare.com/files/27479387 Fault2_IceAccumulation.csv 8779f7f7c41e0ee79eb5d7d3a8ceb14b
+https://ndownloader.figshare.com/files/27479390 Fault3_EvapValveFailure.csv d690450ace608e7814ad18651460a422
+https://ndownloader.figshare.com/files/27479393 Fault4_MTEvapFanFailure.csv 24c4f30fe254359910abd2f77f977ba6
+https://ndownloader.figshare.com/files/27479402 Fault5_CondAPBlock.csv 97cde9128f99462b59aa81836b775587
+https://ndownloader.figshare.com/files/27479408 Fault6_MTEvapAPBlock.csv d508a4d1b5d7164846b7a8ae7fb42262

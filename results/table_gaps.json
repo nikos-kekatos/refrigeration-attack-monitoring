@@ -1,0 +1,37 @@
+{
+ "schedule": {
+  "SCH_X0": {
+   "n": 140,
+   "timely": 140,
+   "deadline": 90
+  },
+  "SCH_30": {
+   "n": 140,
+   "timely": 122,
+   "deadline": 0
+  },
+  "observer": {
+   "n": 140,
+   "timely": 140,
+   "deadline": 81
+  },
+  "planned_end": {
+   "n": 140,
+   "timely": 140,
+   "deadline": 73
+  },
+  "TD": {
+   "n": 140,
+   "timely": 20,
+   "deadline": 0
+  }
+ },
+ "traffic": {
+  "status_bytes_per_store_hour": 2160,
+  "log_bytes_per_store_hour": 10.2,
+  "without_fleet": 2160,
+  "with_fleet": 2170,
+  "raw_telemetry_bytes_per_store_hour": 882404,
+  "seed1_uplink_stored": 2170
+ }
+}

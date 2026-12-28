@@ -1,0 +1,105 @@
+{
+ "A1_observer": {
+  "dc1": {
+   "punsat_after_min": 42.0,
+   "harm_after_min": 96.0
+  },
+  "dc2": {
+   "punsat_after_min": null,
+   "harm_after_min": null
+  },
+  "dc3": {
+   "punsat_after_min": 1.0,
+   "harm_after_min": 54.0
+  },
+  "dc4": {
+   "punsat_after_min": 25.0,
+   "harm_after_min": 81.0
+  },
+  "dc5": {
+   "punsat_after_min": 15.0,
+   "harm_after_min": 70.0
+  },
+  "dc6": {
+   "punsat_after_min": 27.0,
+   "harm_after_min": 84.0
+  },
+  "dc7": {
+   "punsat_after_min": null,
+   "harm_after_min": null
+  },
+  "fr1": {
+   "punsat_after_min": null,
+   "harm_after_min": null
+  },
+  "fr2": {
+   "punsat_after_min": null,
+   "harm_after_min": null
+  },
+  "fr3": {
+   "punsat_after_min": null,
+   "harm_after_min": null
+  },
+  "fr4": {
+   "punsat_after_min": null,
+   "harm_after_min": null
+  }
+ },
+ "A3_observer": {
+  "scenario": "reading held at 2.5 C and valve held closed on s001/dc3 at 12 h",
+  "energy_alarm_after_min": 12.0,
+  "harm_after_min": 54.0,
+  "other_unit_alarms": 0,
+  "verdicts_after_attack": [
+   "PSAT",
+   "SAT"
+  ]
+ },
+ "normal_3x48_after_warmup": {
+  "verdicts": {
+   "SAT": 73590,
+   "PSAT": 9570
+  },
+  "energy_alarms": 0
+ },
+ "S2_K": {
+  "tuning_seeds": [
+   11,
+   12,
+   13
+  ],
+  "stores": 6,
+  "hours": 30,
+  "units_in_defrost_within_60s_hist": [
+   [
+    1,
+    11049
+   ],
+   [
+    2,
+    7438
+   ],
+   [
+    3,
+    3555
+   ],
+   [
+    4,
+    1231
+   ],
+   [
+    5,
+    138
+   ],
+   [
+    6,
+    8
+   ]
+  ],
+  "max": 6,
+  "K": 6,
+  "note": "alarm when more than K units of one store are in defrost within 60 s; tuned on seeds 11-13, evaluated on seeds 1-3"
+ },
+ "L1_normal_3x48": "no alarm episodes (results/l1_sim_normal_3x48.json); Sun BaselineA, Fault1, Fault3: none",
+ "MonPoly_normal_3x48": "S1-S4, F1-F3: no verdicts"
+}

@@ -1,0 +1,2 @@
+# S4 (store gateway): setpoint command above the allowed maximum (cases 4.0 C, rooms -17.0 C).
+(setcmd(s, u, k, v, x, src) AND k = "dc" AND v > 4.0) OR (setcmd(s, u, k, v, x, src) AND k = "fr" AND v > -17.0)

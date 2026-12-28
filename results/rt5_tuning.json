@@ -1,0 +1,88 @@
+{
+ "sch": {
+  "G0": {
+   "longest_episode_s": 1800,
+   "longest_at": [
+    "B1",
+    11,
+    "s001/dc2"
+   ],
+   "X_min": 30
+  },
+  "G60": {
+   "longest_episode_s": 1800,
+   "longest_at": [
+    "B1",
+    11,
+    "s001/dc2"
+   ],
+   "X_min": 30
+  },
+  "_runs": [
+   [
+    "B1",
+    11
+   ],
+   [
+    "B1",
+    12
+   ],
+   [
+    "B1",
+    13
+   ],
+   [
+    "B6",
+    11
+   ],
+   [
+    "B6",
+    12
+   ],
+   [
+    "B6",
+    13
+   ],
+   [
+    "N0",
+    11
+   ],
+   [
+    "N0",
+    12
+   ],
+   [
+    "N0",
+    13
+   ]
+  ]
+ },
+ "p1": {
+  "P1": {
+   "max_firing_threshold_C": 2.81,
+   "threshold_C": 3.0
+  },
+  "P1C": {
+   "max_firing_threshold_C": 2.912,
+   "threshold_C": 3.0
+  },
+  "calibration_median_C": {
+   "min": -1.263,
+   "max": 0.7
+  },
+  "_runs": [
+   [
+    "N0",
+    11
+   ],
+   [
+    "N0",
+    12
+   ],
+   [
+    "N0",
+    13
+   ]
+  ]
+ }
+}

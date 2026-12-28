@@ -1,0 +1,3 @@
+# S1a (store gateway): setpoint command outside an open maintenance session.
+# Free variables: s, u, k, v, x, src.
+setcmd(s, u, k, v, x, src) AND NOT ((NOT sclose(s, x)) SINCE (EXISTS usr. sopen(s, x, usr)))

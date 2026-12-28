@@ -1,0 +1,2 @@
+# S3 (store gateway): a forced defrost command not followed by a return to run within 45 min.
+(ONCE[2700,2760] modecmd(s, u, "defrost", x, src)) AND NOT (ONCE[0,2760] (EXISTS x2, src2. modecmd(s, u, "run", x2, src2)))

@@ -1,0 +1,52 @@
+{
+ "equivalence_max_abs_dT_air_C_6h": 0.0,
+ "warm_episodes": {
+  "sim_dc_per_unit_day": 4.238095238095238,
+  "sim_dc_dur_min": [
+   5.0,
+   40.0
+  ],
+  "sim_fr_per_unit_day": 0.25,
+  "sim_fr_dur_min": [
+   13.0,
+   16.0
+  ],
+  "sun_mt_per_day": [
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "sun_mt_dur_min": [
+   35.3,
+   45.2
+  ],
+  "sun_lt_dur_min": [
+   84.3,
+   88.9
+  ]
+ },
+ "food_max_C": {
+  "dc": 5.979,
+  "fr": -19.386
+ },
+ "air_range_C": {
+  "dc": [
+   0.798,
+   10.953
+  ],
+  "fr": [
+   -22.012,
+   -7.385
+  ]
+ },
+ "events": {
+  "total": 285129,
+  "by_kind": {
+   "tel": 285120,
+   "cmd": 3,
+   "session": 6
+  }
+ }
+}

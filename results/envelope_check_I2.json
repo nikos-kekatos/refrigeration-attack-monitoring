@@ -1,0 +1,47 @@
+{
+ "dc1": {
+  "max_air_excess": -0.051,
+  "max_food_excess": -0.096
+ },
+ "dc2": {
+  "max_air_excess": -0.191,
+  "max_food_excess": -0.077
+ },
+ "dc3": {
+  "max_air_excess": 0.087,
+  "max_food_excess": -0.064
+ },
+ "dc4": {
+  "max_air_excess": -0.131,
+  "max_food_excess": -0.032
+ },
+ "dc5": {
+  "max_air_excess": -0.126,
+  "max_food_excess": -0.078
+ },
+ "dc6": {
+  "max_air_excess": -0.188,
+  "max_food_excess": -0.141
+ },
+ "dc7": {
+  "max_air_excess": -0.23,
+  "max_food_excess": -0.14
+ },
+ "fr1": {
+  "max_air_excess": -0.299,
+  "max_food_excess": -0.154
+ },
+ "fr2": {
+  "max_air_excess": -0.169,
+  "max_food_excess": -0.146
+ },
+ "fr3": {
+  "max_air_excess": -0.23,
+  "max_food_excess": -0.145
+ },
+ "fr4": {
+  "max_air_excess": -0.387,
+  "max_food_excess": -0.16
+ },
+ "_note": "evaluation seeds 1-10 against the initial bound x0+ (tuning maxima + margin); positive = outside; computed after x0+ was fixed"
+}

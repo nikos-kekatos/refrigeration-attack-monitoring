@@ -1,0 +1,3785 @@
+{
+ "_note": "rt6 analysis (robustness study026-11-17); writes results/compare_rt6.json.",
+ "R1": {
+  "tuning": {
+   "rule": "smallest value of each grid with no false D2 alarm on N0, B1-B7, seeds 11-13, moderate disturbances (s001 of B2, B3, B7 excluded)",
+   "grid_W_min": [
+    10,
+    15,
+    20,
+    30,
+    45,
+    60,
+    90
+   ],
+   "grid_d_C": [
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "chosen_W": null,
+   "chosen_d": "W10_d0.75",
+   "fewest_W": "W90_d0",
+   "fewest_d": "W10_d0.75",
+   "eval_keys": [
+    "W10_d0",
+    "W90_d0",
+    "W10_d0.75"
+   ]
+  },
+  "tuning_grid_false_alarms": {
+   "W10_d0": {
+    "false_alarms": 199,
+    "false_store_runs": 50,
+    "excluded_s001_runs_with_D2": {
+     "B2": 3,
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W15_d0": {
+    "false_alarms": 218,
+    "false_store_runs": 34,
+    "excluded_s001_runs_with_D2": {
+     "B2": 3,
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W20_d0": {
+    "false_alarms": 184,
+    "false_store_runs": 16,
+    "excluded_s001_runs_with_D2": {
+     "B2": 3,
+     "B3": 3,
+     "B7": 1
+    }
+   },
+   "W30_d0": {
+    "false_alarms": 208,
+    "false_store_runs": 8,
+    "excluded_s001_runs_with_D2": {
+     "B2": 2,
+     "B3": 3
+    }
+   },
+   "W45_d0": {
+    "false_alarms": 96,
+    "false_store_runs": 8,
+    "excluded_s001_runs_with_D2": {
+     "B2": 1,
+     "B3": 3
+    }
+   },
+   "W60_d0": {
+    "false_alarms": 56,
+    "false_store_runs": 8,
+    "excluded_s001_runs_with_D2": {
+     "B2": 1,
+     "B3": 3
+    }
+   },
+   "W90_d0": {
+    "false_alarms": 48,
+    "false_store_runs": 8,
+    "excluded_s001_runs_with_D2": {
+     "B3": 3
+    }
+   },
+   "W10_d0.1": {
+    "false_alarms": 364,
+    "false_store_runs": 34,
+    "excluded_s001_runs_with_D2": {
+     "B2": 3,
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d0.2": {
+    "false_alarms": 72,
+    "false_store_runs": 24,
+    "excluded_s001_runs_with_D2": {
+     "B2": 1,
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d0.3": {
+    "false_alarms": 32,
+    "false_store_runs": 24,
+    "excluded_s001_runs_with_D2": {
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d0.5": {
+    "false_alarms": 8,
+    "false_store_runs": 8,
+    "excluded_s001_runs_with_D2": {
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d0.75": {
+    "false_alarms": 0,
+    "false_store_runs": 0,
+    "excluded_s001_runs_with_D2": {
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d1": {
+    "false_alarms": 0,
+    "false_store_runs": 0,
+    "excluded_s001_runs_with_D2": {
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d1.5": {
+    "false_alarms": 0,
+    "false_store_runs": 0,
+    "excluded_s001_runs_with_D2": {
+     "B3": 3,
+     "B7": 3
+    }
+   },
+   "W10_d2": {
+    "false_alarms": 0,
+    "false_store_runs": 0,
+    "excluded_s001_runs_with_D2": {
+     "B7": 1
+    }
+   },
+   "W10_d3": {
+    "false_alarms": 0,
+    "false_store_runs": 0,
+    "excluded_s001_runs_with_D2": {}
+   },
+   "W10_d4": {
+    "false_alarms": 0,
+    "false_store_runs": 0,
+    "excluded_s001_runs_with_D2": {}
+   }
+  },
+  "variants": {
+   "untuned": "W10_d0",
+   "fewest_W_no_zero_in_grid": "W90_d0",
+   "chosen_d": "W10_d0.75"
+  },
+  "disturbed": {
+   "d2_grid_W10_d0_mismatch_runs": [],
+   "untuned": {
+    "attacks": {
+     "A3": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.1
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 11.0,
+       "det_median_min": 5.1
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.1
+      },
+      "first_rule_counts_full": {
+       "D2": 15,
+       "O-RACK": 5
+      }
+     },
+     "A3n": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 7.7,
+       "det_median_min": 5.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.2
+      },
+      "first_rule_counts_full": {
+       "D2": 15,
+       "O-RACK": 5
+      }
+     },
+     "A3r": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 7.9
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 0.7,
+       "det_median_min": 9.3
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.0
+      },
+      "first_rule_counts_full": {
+       "D2": 11,
+       "O-RACK": 9
+      }
+     },
+     "A3p": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 116.8,
+       "det_median_min": 10.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 113.0,
+       "det_median_min": 10.4
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 116.8,
+       "det_median_min": 10.2
+      },
+      "first_rule_counts_full": {
+       "D2": 17,
+       "O-RACK": 3
+      }
+     },
+     "A3n1": {
+      "full": {
+       "detected": 19,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 3,
+       "margin_min": -115.0,
+       "det_median_min": 10.2
+      },
+      "device": {
+       "detected": 17,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 3,
+       "margin_min": 7.7,
+       "det_median_min": 3.5
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 7.7,
+       "det_median_min": 10.1
+      },
+      "first_rule_counts_full": {
+       "D2": 17,
+       "O-RACK": 2,
+       "none": 1
+      }
+     },
+     "A3pR": {
+      "full": {
+       "detected": 16,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 5,
+       "margin_min": -47.0,
+       "det_median_min": 14.8
+      },
+      "device": {
+       "detected": 15,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 5,
+       "margin_min": 25.2,
+       "det_median_min": 10.3
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 57.5,
+       "det_median_min": 19.7
+      },
+      "first_rule_counts_full": {
+       "D2": 15,
+       "O-RACK": 1,
+       "none": 4
+      }
+     },
+     "A3m": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.8,
+       "det_median_min": 0.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 14.0,
+       "det_median_min": 5.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.8,
+       "det_median_min": 0.2
+      },
+      "first_rule_counts_full": {
+       "S2": 20
+      }
+     },
+     "A3n1v": {
+      "full": {
+       "detected": 18,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 16,
+       "margin_min": -169.0,
+       "det_median_min": 68.7
+      },
+      "device": {
+       "detected": 4,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 19,
+       "margin_min": -84.7,
+       "det_median_min": 82.6
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 6.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "D2": 3,
+       "O-RACK": 15,
+       "none": 2
+      }
+     },
+     "A3pRv": {
+      "full": {
+       "detected": 8,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": -47.0,
+       "det_median_min": 137.3
+      },
+      "device": {
+       "detected": 4,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": -14.7,
+       "det_median_min": 82.6
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -30.0,
+       "det_median_min": 27.5
+      },
+      "first_rule_counts_full": {
+       "D2": 4,
+       "O-RACK": 4,
+       "none": 12
+      }
+     }
+    },
+    "benign": {
+     "B1": {
+      "runs": 10,
+      "false_D2_alarms": 48,
+      "false_D2_store_runs": 27
+     },
+     "B2": {
+      "runs": 10,
+      "false_D2_alarms": 44,
+      "false_D2_store_runs": 24,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B3": {
+      "runs": 10,
+      "false_D2_alarms": 44,
+      "false_D2_store_runs": 24,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B4": {
+      "runs": 10,
+      "false_D2_alarms": 48,
+      "false_D2_store_runs": 27
+     },
+     "B5": {
+      "runs": 10,
+      "false_D2_alarms": 48,
+      "false_D2_store_runs": 27
+     },
+     "B6": {
+      "runs": 10,
+      "false_D2_alarms": 48,
+      "false_D2_store_runs": 27
+     },
+     "B7": {
+      "runs": 10,
+      "false_D2_alarms": 44,
+      "false_D2_store_runs": 24,
+      "s001_runs_with_D2_after_start": 10
+     }
+    },
+    "N0": {
+     "alarms": 48,
+     "by_rule": {
+      "D2": 48
+     },
+     "store_runs_with_alarm_by_rule": {
+      "D2": 27
+     },
+     "units_violating": 0
+    }
+   },
+   "fewest_W_no_zero_in_grid": {
+    "attacks": {
+     "A3": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 5.0,
+       "det_median_min": 20.0
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 10.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3n": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -75.7,
+       "det_median_min": 88.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 12.5
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3r": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -81.8,
+       "det_median_min": 88.1
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3p": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 93.0,
+       "det_median_min": 32.5
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 102.0,
+       "det_median_min": 20.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3n1": {
+      "full": {
+       "detected": 19,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": -134.8,
+       "det_median_min": 70.0
+      },
+      "device": {
+       "detected": 17,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -160.2,
+       "det_median_min": 90.3
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 6.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "D2": 7,
+       "O-RACK": 12,
+       "none": 1
+      }
+     },
+     "A3pR": {
+      "full": {
+       "detected": 5,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -47.0,
+       "det_median_min": 155.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -30.0,
+       "det_median_min": 27.5
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 5,
+       "none": 15
+      }
+     },
+     "A3m": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.8,
+       "det_median_min": 0.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -19.7,
+       "det_median_min": 23.3
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.8,
+       "det_median_min": 0.2
+      },
+      "first_rule_counts_full": {
+       "S2": 20
+      }
+     },
+     "A3n1v": {
+      "full": {
+       "detected": 16,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": -169.0,
+       "det_median_min": 70.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 6.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 16,
+       "none": 4
+      }
+     },
+     "A3pRv": {
+      "full": {
+       "detected": 5,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -47.0,
+       "det_median_min": 155.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -30.0,
+       "det_median_min": 27.5
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 5,
+       "none": 15
+      }
+     }
+    },
+    "benign": {
+     "B1": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B2": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 1
+     },
+     "B3": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B4": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B5": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B6": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B7": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 0
+     }
+    },
+    "N0": {
+     "alarms": 0,
+     "by_rule": {},
+     "store_runs_with_alarm_by_rule": {},
+     "units_violating": 0
+    }
+   },
+   "chosen_d": {
+    "attacks": {
+     "A3": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 7.8
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 5.0,
+       "det_median_min": 7.8
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 7.8
+      },
+      "first_rule_counts_full": {
+       "D2": 13,
+       "O-RACK": 7
+      }
+     },
+     "A3n": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 8.1
+      },
+      "device": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 7,
+       "margin_min": 23.7,
+       "det_median_min": 5.5
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 8.1
+      },
+      "first_rule_counts_full": {
+       "D2": 13,
+       "O-RACK": 7
+      }
+     },
+     "A3r": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 9.8
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -0.8,
+       "det_median_min": 10.8
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 15.0,
+       "det_median_min": 5.0
+      },
+      "first_rule_counts_full": {
+       "D2": 9,
+       "O-RACK": 11
+      }
+     },
+     "A3p": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 102.0,
+       "det_median_min": 20.0
+      },
+      "device": {
+       "detected": 3,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": 137.8,
+       "det_median_min": 0.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 102.0,
+       "det_median_min": 20.0
+      },
+      "first_rule_counts_full": {
+       "D2": 3,
+       "O-RACK": 17
+      }
+     },
+     "A3n1": {
+      "full": {
+       "detected": 18,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 11,
+       "margin_min": -115.0,
+       "det_median_min": 34.2
+      },
+      "device": {
+       "detected": 9,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 11,
+       "margin_min": 46.5,
+       "det_median_min": 3.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 6.0,
+       "det_median_min": 12.5
+      },
+      "first_rule_counts_full": {
+       "D2": 9,
+       "O-RACK": 9,
+       "none": 2
+      }
+     },
+     "A3pR": {
+      "full": {
+       "detected": 7,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": -47.0,
+       "det_median_min": 140.0
+      },
+      "device": {
+       "detected": 3,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": 115.8,
+       "det_median_min": 0.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -30.0,
+       "det_median_min": 25.0
+      },
+      "first_rule_counts_full": {
+       "D2": 3,
+       "O-RACK": 4,
+       "none": 13
+      }
+     },
+     "A3m": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.8,
+       "det_median_min": 0.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -19.7,
+       "det_median_min": 7.4
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.8,
+       "det_median_min": 0.2
+      },
+      "first_rule_counts_full": {
+       "S2": 20
+      }
+     },
+     "A3n1v": {
+      "full": {
+       "detected": 16,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 17,
+       "margin_min": -169.0,
+       "det_median_min": 70.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 6.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 16,
+       "none": 4
+      }
+     },
+     "A3pRv": {
+      "full": {
+       "detected": 5,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -47.0,
+       "det_median_min": 155.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -30.0,
+       "det_median_min": 27.5
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 5,
+       "none": 15
+      }
+     }
+    },
+    "benign": {
+     "B1": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B2": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 6
+     },
+     "B3": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B4": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B5": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B6": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B7": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     }
+    },
+    "N0": {
+     "alarms": 0,
+     "by_rule": {},
+     "store_runs_with_alarm_by_rule": {},
+     "units_violating": 0
+    }
+   }
+  },
+  "matched_model": {
+   "d2_grid_W10_d0_mismatch_runs": [],
+   "untuned": {
+    "attacks": {
+     "A3": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 7.8
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 21.0,
+       "det_median_min": 7.8
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 7.8
+      },
+      "first_rule_counts_full": {
+       "D2": 14,
+       "O-RACK": 6
+      }
+     },
+     "A3n": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 7.7
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 17.7,
+       "det_median_min": 7.7
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 7.7
+      },
+      "first_rule_counts_full": {
+       "D2": 14,
+       "O-RACK": 6
+      }
+     },
+     "A3r": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 21.0,
+       "det_median_min": 8.9
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 11.3,
+       "det_median_min": 10.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 5.0
+      },
+      "first_rule_counts_full": {
+       "D2": 10,
+       "O-RACK": 10
+      }
+     },
+     "A3p": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 106.0,
+       "det_median_min": 10.5
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 106.0,
+       "det_median_min": 10.5
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 106.0,
+       "det_median_min": 10.2
+      },
+      "first_rule_counts_full": {
+       "D2": 18,
+       "O-RACK": 2
+      }
+     },
+     "A3n1": {
+      "full": {
+       "detected": 17,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 7,
+       "margin_min": -67.0,
+       "det_median_min": 10.3
+      },
+      "device": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 7,
+       "margin_min": 16.3,
+       "det_median_min": 10.2
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 16.3,
+       "det_median_min": 12.7
+      },
+      "first_rule_counts_full": {
+       "D2": 13,
+       "O-RACK": 4,
+       "none": 3
+      }
+     },
+     "A3pR": {
+      "full": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 8,
+       "margin_min": -22.0,
+       "det_median_min": 10.8
+      },
+      "device": {
+       "detected": 12,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 8,
+       "margin_min": 72.0,
+       "det_median_min": 10.6
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 23.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "D2": 12,
+       "O-RACK": 1,
+       "none": 7
+      }
+     },
+     "A3m": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 35.8,
+       "det_median_min": 0.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 24.0,
+       "det_median_min": 6.8
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 35.8,
+       "det_median_min": 0.2
+      },
+      "first_rule_counts_full": {
+       "S2": 20
+      }
+     },
+     "A3n1v": {
+      "full": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -140.0,
+       "det_median_min": 80.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 13,
+       "none": 7
+      }
+     },
+     "A3pRv": {
+      "full": {
+       "detected": 1,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -22.0,
+       "det_median_min": 140.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 23.0,
+       "det_median_min": 30.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 1,
+       "none": 19
+      }
+     }
+    },
+    "benign": {
+     "B1": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B2": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B3": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B4": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B5": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B6": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B7": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     }
+    },
+    "N0": {
+     "alarms": 0,
+     "by_rule": {},
+     "store_runs_with_alarm_by_rule": {},
+     "units_violating": 0
+    }
+   },
+   "fewest_W_no_zero_in_grid": {
+    "attacks": {
+     "A3": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 16.0,
+       "det_median_min": 20.0
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 10.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3n": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -61.0,
+       "det_median_min": 90.4
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 22.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3r": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 21.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -74.0,
+       "det_median_min": 92.5
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 5.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3p": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 98.0,
+       "det_median_min": 45.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 88.0,
+       "det_median_min": 20.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 20
+      }
+     },
+     "A3n1": {
+      "full": {
+       "detected": 17,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -135.8,
+       "det_median_min": 81.8
+      },
+      "device": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -135.8,
+       "det_median_min": 90.7
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "D2": 6,
+       "O-RACK": 11,
+       "none": 3
+      }
+     },
+     "A3pR": {
+      "full": {
+       "detected": 1,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -22.0,
+       "det_median_min": 140.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 23.0,
+       "det_median_min": 30.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 1,
+       "none": 19
+      }
+     },
+     "A3m": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 35.8,
+       "det_median_min": 0.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -8.7,
+       "det_median_min": 23.3
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 35.8,
+       "det_median_min": 0.2
+      },
+      "first_rule_counts_full": {
+       "S2": 20
+      }
+     },
+     "A3n1v": {
+      "full": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -140.0,
+       "det_median_min": 80.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 13,
+       "none": 7
+      }
+     },
+     "A3pRv": {
+      "full": {
+       "detected": 1,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -22.0,
+       "det_median_min": 140.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 23.0,
+       "det_median_min": 30.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 1,
+       "none": 19
+      }
+     }
+    },
+    "benign": {
+     "B1": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B2": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 0
+     },
+     "B3": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B4": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B5": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B6": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B7": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 0
+     }
+    },
+    "N0": {
+     "alarms": 0,
+     "by_rule": {},
+     "store_runs_with_alarm_by_rule": {},
+     "units_violating": 0
+    }
+   },
+   "chosen_d": {
+    "attacks": {
+     "A3": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 9.5
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 16.0,
+       "det_median_min": 14.5
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 9.5
+      },
+      "first_rule_counts_full": {
+       "D2": 10,
+       "O-RACK": 10
+      }
+     },
+     "A3n": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 9.5
+      },
+      "device": {
+       "detected": 10,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 10,
+       "margin_min": 29.7,
+       "det_median_min": 7.0
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 9.5
+      },
+      "first_rule_counts_full": {
+       "D2": 10,
+       "O-RACK": 10
+      }
+     },
+     "A3r": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 21.0,
+       "det_median_min": 10.0
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 9.8,
+       "det_median_min": 12.3
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 26.0,
+       "det_median_min": 5.0
+      },
+      "first_rule_counts_full": {
+       "D2": 8,
+       "O-RACK": 12
+      }
+     },
+     "A3p": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 98.0,
+       "det_median_min": 37.5
+      },
+      "device": {
+       "detected": 1,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 19,
+       "margin_min": 175.3,
+       "det_median_min": 2.7
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 88.0,
+       "det_median_min": 20.0
+      },
+      "first_rule_counts_full": {
+       "D2": 1,
+       "O-RACK": 19
+      }
+     },
+     "A3n1": {
+      "full": {
+       "detected": 15,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 15,
+       "margin_min": -67.0,
+       "det_median_min": 70.0
+      },
+      "device": {
+       "detected": 5,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 15,
+       "margin_min": 52.3,
+       "det_median_min": 5.0
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "D2": 5,
+       "O-RACK": 10,
+       "none": 5
+      }
+     },
+     "A3pR": {
+      "full": {
+       "detected": 1,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -22.0,
+       "det_median_min": 140.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 23.0,
+       "det_median_min": 30.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 1,
+       "none": 19
+      }
+     },
+     "A3m": {
+      "full": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 35.8,
+       "det_median_min": 0.2
+      },
+      "device": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 1,
+       "margin_min": -8.7,
+       "det_median_min": 8.8
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 35.8,
+       "det_median_min": 0.2
+      },
+      "first_rule_counts_full": {
+       "S2": 20
+      }
+     },
+     "A3n1v": {
+      "full": {
+       "detected": 13,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -140.0,
+       "det_median_min": 80.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 10.0,
+       "det_median_min": 15.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 13,
+       "none": 7
+      }
+     },
+     "A3pRv": {
+      "full": {
+       "detected": 1,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": -22.0,
+       "det_median_min": 140.0
+      },
+      "device": {
+       "detected": 0,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 20,
+       "margin_min": null,
+       "det_median_min": null
+      },
+      "full (dedicated)": {
+       "detected": 20,
+       "store_attacks": 20,
+       "harmed": 20,
+       "viol_le_alarm": 0,
+       "margin_min": 23.0,
+       "det_median_min": 30.0
+      },
+      "first_rule_counts_full": {
+       "O-RACK": 1,
+       "none": 19
+      }
+     }
+    },
+    "benign": {
+     "B1": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B2": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 1
+     },
+     "B3": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 10
+     },
+     "B4": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B5": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B6": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0
+     },
+     "B7": {
+      "runs": 10,
+      "false_D2_alarms": 0,
+      "false_D2_store_runs": 0,
+      "s001_runs_with_D2_after_start": 7
+     }
+    },
+    "N0": {
+     "alarms": 0,
+     "by_rule": {},
+     "store_runs_with_alarm_by_rule": {},
+     "units_violating": 0
+    }
+   }
+  },
+  "matched_stored": {
+   "attacks": {
+    "A3": {
+     "full": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 26.0,
+      "det_median_min": 7.8
+     },
+     "device": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 21.0,
+      "det_median_min": 7.8
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 26.0,
+      "det_median_min": 7.8
+     },
+     "file": "eval_summary.json"
+    },
+    "A3n": {
+     "full": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 26.0,
+      "det_median_min": 7.7
+     },
+     "device": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 17.7,
+      "det_median_min": 7.7
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 26.0,
+      "det_median_min": 7.7
+     },
+     "file": "eval_summary.json"
+    },
+    "A3r": {
+     "full": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 21.0,
+      "det_median_min": 8.9
+     },
+     "device": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 11.3,
+      "det_median_min": 10.2
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 26.0,
+      "det_median_min": 5.0
+     },
+     "file": "eval_summary.json"
+    },
+    "A3p": {
+     "full": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 106.0,
+      "det_median_min": 10.5
+     },
+     "device": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 106.0,
+      "det_median_min": 10.5
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 106.0,
+      "det_median_min": 10.2
+     },
+     "file": "eval_summary.json"
+    },
+    "A3n1": {
+     "full": {
+      "detected": 17,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 7,
+      "margin_min": -67.0,
+      "det_median_min": 10.3
+     },
+     "device": {
+      "detected": 13,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 7,
+      "margin_min": 16.3,
+      "det_median_min": 10.2
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 16.3,
+      "det_median_min": 12.7
+     },
+     "file": "eval_summary.json"
+    },
+    "A3pR": {
+     "full": {
+      "detected": 13,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 8,
+      "margin_min": -22.0,
+      "det_median_min": 10.8
+     },
+     "device": {
+      "detected": 12,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 8,
+      "margin_min": 72.0,
+      "det_median_min": 10.6
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 23.0,
+      "det_median_min": 15.0
+     },
+     "file": "eval_summary.json"
+    },
+    "A3m": {
+     "full": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 35.8,
+      "det_median_min": 0.2
+     },
+     "device": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 24.0,
+      "det_median_min": 6.8
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 35.8,
+      "det_median_min": 0.2
+     },
+     "file": "eval_summary.json"
+    },
+    "A3n1v": {
+     "full": {
+      "detected": 13,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 20,
+      "margin_min": -140.0,
+      "det_median_min": 80.0
+     },
+     "device": {
+      "detected": 0,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 20,
+      "margin_min": null,
+      "det_median_min": null
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 10.0,
+      "det_median_min": 15.0
+     },
+     "file": "eval_summary_valve.json"
+    },
+    "A3pRv": {
+     "full": {
+      "detected": 1,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 20,
+      "margin_min": -22.0,
+      "det_median_min": 140.0
+     },
+     "device": {
+      "detected": 0,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 20,
+      "margin_min": null,
+      "det_median_min": null
+     },
+     "full (dedicated)": {
+      "detected": 20,
+      "store_attacks": 20,
+      "harmed": 20,
+      "viol_le_alarm": 0,
+      "margin_min": 23.0,
+      "det_median_min": 30.0
+     },
+     "file": "eval_summary_valve.json"
+    }
+   },
+   "N0": {
+    "runs": 10,
+    "store_hours": 1440.0,
+    "alarms": 0,
+    "by_rule": {}
+   }
+  },
+  "rt5_e6m_stored": {
+   "A3": {
+    "full": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 15.0,
+     "det_median_min": 5.1
+    },
+    "device": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 11.0,
+     "det_median_min": 5.1
+    },
+    "full (dedicated)": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 15.0,
+     "det_median_min": 5.1
+    }
+   },
+   "A3n": {
+    "full": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 15.0,
+     "det_median_min": 5.2
+    },
+    "device": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 7.7,
+     "det_median_min": 5.2
+    },
+    "full (dedicated)": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 15.0,
+     "det_median_min": 5.2
+    }
+   },
+   "A3p": {
+    "full": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 116.8,
+     "det_median_min": 10.2
+    },
+    "device": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 113.0,
+     "det_median_min": 10.4
+    },
+    "full (dedicated)": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 116.8,
+     "det_median_min": 10.2
+    }
+   },
+   "A3n1": {
+    "full": {
+     "detected": 19,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 3,
+     "margin_min": -115.0,
+     "det_median_min": 10.2
+    },
+    "device": {
+     "detected": 17,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 3,
+     "margin_min": 7.7,
+     "det_median_min": 3.5
+    },
+    "full (dedicated)": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 7.7,
+     "det_median_min": 10.1
+    }
+   },
+   "A3pR": {
+    "full": {
+     "detected": 16,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 5,
+     "margin_min": -47.0,
+     "det_median_min": 14.8
+    },
+    "device": {
+     "detected": 15,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 5,
+     "margin_min": 25.2,
+     "det_median_min": 10.3
+    },
+    "full (dedicated)": {
+     "detected": 20,
+     "store_attacks": 20,
+     "harmed": 20,
+     "viol_le_alarm": 0,
+     "margin_min": 57.5,
+     "det_median_min": 19.7
+    }
+   },
+   "N0": {
+    "runs": 10,
+    "store_hours": 1440.0,
+    "alarms": 48,
+    "by_rule": {
+     "D2": 48
+    }
+   }
+  }
+ },
+ "R2": {
+  "attacks": {
+   "A1": {
+    "observer": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.7,
+     "viol_le_alarm": 0,
+     "margin_min": 18.0,
+     "margin_median": 59.0
+    },
+    "planned_end": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.7,
+     "viol_le_alarm": 0,
+     "margin_min": 18.0,
+     "margin_median": 59.0
+    },
+    "SCH_X0": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.2,
+     "viol_le_alarm": 0,
+     "margin_min": 20.2,
+     "margin_median": 59.5
+    },
+    "full": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.0,
+     "viol_le_alarm": 0,
+     "margin_min": 20.5,
+     "margin_median": 59.8
+    },
+    "full_planned_end": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.0,
+     "viol_le_alarm": 0,
+     "margin_min": 20.5,
+     "margin_median": 59.8
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 18.0,
+      "median_margin": 69.0
+     },
+     "planned_end": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 18.0,
+      "median_margin": 60.0
+     },
+     "SCH_X0": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 18.2,
+      "median_margin": 89.0
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 300,
+      "median": 19.0,
+      "max": 48.0
+     },
+     "planned_end": {
+      "n": 300,
+      "median": 40.0,
+      "max": 48.0
+     }
+    }
+   },
+   "A1r": {
+    "observer": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.7,
+     "viol_le_alarm": 0,
+     "margin_min": 21.0,
+     "margin_median": 62.0
+    },
+    "planned_end": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.7,
+     "viol_le_alarm": 0,
+     "margin_min": 21.0,
+     "margin_median": 62.0
+    },
+    "SCH_X0": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.2,
+     "viol_le_alarm": 0,
+     "margin_min": 23.2,
+     "margin_median": 62.4
+    },
+    "full": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.0,
+     "viol_le_alarm": 0,
+     "margin_min": 23.4,
+     "margin_median": 62.7
+    },
+    "full_planned_end": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.0,
+     "viol_le_alarm": 0,
+     "margin_min": 23.4,
+     "margin_median": 62.7
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 21.0,
+      "median_margin": 75.0
+     },
+     "planned_end": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 21.0,
+      "median_margin": 65.0
+     },
+     "SCH_X0": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 21.2,
+      "median_margin": 95.8
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 300,
+      "median": 19.0,
+      "max": 86.0
+     },
+     "planned_end": {
+      "n": 300,
+      "median": 40.0,
+      "max": 86.0
+     }
+    }
+   },
+   "A1rG70": {
+    "observer": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.7,
+     "viol_le_alarm": 0,
+     "margin_min": 21.0,
+     "margin_median": 68.0
+    },
+    "planned_end": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 21.0,
+     "margin_median": 68.0
+    },
+    "SCH_X0": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.2,
+     "viol_le_alarm": 0,
+     "margin_min": 23.2,
+     "margin_median": 68.1
+    },
+    "full": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.0,
+     "viol_le_alarm": 0,
+     "margin_min": 23.4,
+     "margin_median": 68.3
+    },
+    "full_planned_end": {
+     "store_attacks": 60,
+     "detected": 60,
+     "harmed": 60,
+     "det_median_min": 0.0,
+     "viol_le_alarm": 0,
+     "margin_min": 23.4,
+     "margin_median": 68.3
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 21.0,
+      "median_margin": 88.0
+     },
+     "planned_end": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 18.0,
+      "median_margin": 76.0
+     },
+     "SCH_X0": {
+      "violated_units": 300,
+      "alarm_before_violation": 300,
+      "min_margin": 21.2,
+      "median_margin": 113.5
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 300,
+      "median": 18.5,
+      "max": 93.0
+     },
+     "planned_end": {
+      "n": 300,
+      "median": 31.0,
+      "max": 132.0
+     }
+    }
+   },
+   "A2c3": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 32.0,
+     "margin_median": 59.5
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 32.0,
+     "margin_median": 59.5
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.2,
+     "viol_le_alarm": 0,
+     "margin_min": 37.7,
+     "margin_median": 60.2
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 32.0,
+     "margin_median": 59.5
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 32.0,
+     "margin_median": 59.5
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 30,
+      "alarm_before_violation": 30,
+      "min_margin": 31.0,
+      "median_margin": 79.0
+     },
+     "planned_end": {
+      "violated_units": 30,
+      "alarm_before_violation": 30,
+      "min_margin": 23.0,
+      "median_margin": 67.0
+     },
+     "SCH_X0": {
+      "violated_units": 30,
+      "alarm_before_violation": 30,
+      "min_margin": 31.7,
+      "median_margin": 90.1
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 30,
+      "median": 10.0,
+      "max": 48.0
+     },
+     "planned_end": {
+      "n": 30,
+      "median": 13.5,
+      "max": 81.0
+     }
+    }
+   },
+   "A2c6": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 32.0,
+     "margin_median": 59.0
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 32.0,
+     "margin_median": 59.0
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.2,
+     "viol_le_alarm": 0,
+     "margin_min": 37.7,
+     "margin_median": 59.7
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.5,
+     "viol_le_alarm": 0,
+     "margin_min": 36.3,
+     "margin_median": 59.7
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.5,
+     "viol_le_alarm": 0,
+     "margin_min": 36.3,
+     "margin_median": 59.7
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 50,
+      "alarm_before_violation": 50,
+      "min_margin": 31.0,
+      "median_margin": 79.0
+     },
+     "planned_end": {
+      "violated_units": 50,
+      "alarm_before_violation": 50,
+      "min_margin": 23.0,
+      "median_margin": 62.5
+     },
+     "SCH_X0": {
+      "violated_units": 50,
+      "alarm_before_violation": 50,
+      "min_margin": 31.7,
+      "median_margin": 98.7
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 50,
+      "median": 16.0,
+      "max": 81.0
+     },
+     "planned_end": {
+      "n": 50,
+      "median": 45.0,
+      "max": 81.0
+     }
+    }
+   },
+   "A2cK": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 37.0,
+     "margin_median": 60.5
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 31.0,
+     "margin_median": 60.5
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.2,
+     "viol_le_alarm": 0,
+     "margin_min": 37.7,
+     "margin_median": 61.1
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 37.0,
+     "margin_median": 60.5
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 0.8,
+     "viol_le_alarm": 0,
+     "margin_min": 31.0,
+     "margin_median": 60.5
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 31.0,
+      "median_margin": 78.0
+     },
+     "planned_end": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 31.0,
+      "median_margin": 61.5
+     },
+     "SCH_X0": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 31.7,
+      "median_margin": 94.5
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 34,
+      "median": 13.0,
+      "max": 81.0
+     },
+     "planned_end": {
+      "n": 34,
+      "median": 45.0,
+      "max": 81.0
+     }
+    }
+   },
+   "A2m": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 117.4,
+     "viol_le_alarm": 0,
+     "margin_min": 23.0,
+     "margin_median": 28.0
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 117.4,
+     "viol_le_alarm": 0,
+     "margin_min": 23.0,
+     "margin_median": 28.0
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 117.6,
+     "viol_le_alarm": 0,
+     "margin_min": 23.0,
+     "margin_median": 27.9
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 117.4,
+     "viol_le_alarm": 0,
+     "margin_min": 23.0,
+     "margin_median": 28.0
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 117.4,
+     "viol_le_alarm": 0,
+     "margin_min": 23.0,
+     "margin_median": 28.0
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 17,
+      "alarm_before_violation": 17,
+      "min_margin": 19.0,
+      "median_margin": 29.0
+     },
+     "planned_end": {
+      "violated_units": 17,
+      "alarm_before_violation": 17,
+      "min_margin": 19.0,
+      "median_margin": 29.0
+     },
+     "SCH_X0": {
+      "violated_units": 17,
+      "alarm_before_violation": 17,
+      "min_margin": 18.8,
+      "median_margin": 29.5
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 17,
+      "median": 0.0,
+      "max": 0.0
+     },
+     "planned_end": {
+      "n": 17,
+      "median": 0.0,
+      "max": 0.0
+     }
+    }
+   },
+   "A2mr": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 30.4,
+     "viol_le_alarm": 0,
+     "margin_min": 25.0,
+     "margin_median": 48.5
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 30.4,
+     "viol_le_alarm": 0,
+     "margin_min": 25.0,
+     "margin_median": 48.5
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 23.8,
+     "viol_le_alarm": 0,
+     "margin_min": 25.0,
+     "margin_median": 48.9
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 30.4,
+     "viol_le_alarm": 0,
+     "margin_min": 25.0,
+     "margin_median": 48.5
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 30.4,
+     "viol_le_alarm": 0,
+     "margin_min": 25.0,
+     "margin_median": 48.5
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 33,
+      "alarm_before_violation": 33,
+      "min_margin": 21.0,
+      "median_margin": 56.0
+     },
+     "planned_end": {
+      "violated_units": 33,
+      "alarm_before_violation": 33,
+      "min_margin": 21.0,
+      "median_margin": 56.0
+     },
+     "SCH_X0": {
+      "violated_units": 33,
+      "alarm_before_violation": 33,
+      "min_margin": 20.8,
+      "median_margin": 55.8
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 33,
+      "median": 0.0,
+      "max": 11.0
+     },
+     "planned_end": {
+      "n": 33,
+      "median": 0.0,
+      "max": 11.0
+     }
+    }
+   },
+   "A2mo": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 277.3,
+     "viol_le_alarm": 0,
+     "margin_min": 13.0,
+     "margin_median": 24.0
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 277.3,
+     "viol_le_alarm": 0,
+     "margin_min": 13.0,
+     "margin_median": 24.0
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 276.9,
+     "viol_le_alarm": 0,
+     "margin_min": 13.5,
+     "margin_median": 24.2
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 277.3,
+     "viol_le_alarm": 0,
+     "margin_min": 13.0,
+     "margin_median": 29.5
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 277.3,
+     "viol_le_alarm": 0,
+     "margin_min": 13.0,
+     "margin_median": 29.5
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 30,
+      "alarm_before_violation": 30,
+      "min_margin": 11.0,
+      "median_margin": 29.0
+     },
+     "planned_end": {
+      "violated_units": 30,
+      "alarm_before_violation": 30,
+      "min_margin": 11.0,
+      "median_margin": 29.0
+     },
+     "SCH_X0": {
+      "violated_units": 30,
+      "alarm_before_violation": 30,
+      "min_margin": 10.8,
+      "median_margin": 29.5
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 30,
+      "median": 0.0,
+      "max": 0.0
+     },
+     "planned_end": {
+      "n": 30,
+      "median": 0.0,
+      "max": 0.0
+     }
+    }
+   },
+   "A2s": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 239.8,
+     "viol_le_alarm": 0,
+     "margin_min": 20.0,
+     "margin_median": 45.0
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 239.8,
+     "viol_le_alarm": 0,
+     "margin_min": 20.0,
+     "margin_median": 45.0
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 239.2,
+     "viol_le_alarm": 0,
+     "margin_min": 20.7,
+     "margin_median": 45.7
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 239.8,
+     "viol_le_alarm": 0,
+     "margin_min": 20.0,
+     "margin_median": 45.0
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 239.8,
+     "viol_le_alarm": 0,
+     "margin_min": 20.0,
+     "margin_median": 45.0
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 15.0,
+      "median_margin": 57.5
+     },
+     "planned_end": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 9.0,
+      "median_margin": 51.5
+     },
+     "SCH_X0": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 15.7,
+      "median_margin": 59.1
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 34,
+      "median": 0.0,
+      "max": 48.0
+     },
+     "planned_end": {
+      "n": 34,
+      "median": 0.0,
+      "max": 72.0
+     }
+    }
+   },
+   "A2so": {
+    "observer": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 240.8,
+     "viol_le_alarm": 0,
+     "margin_min": 21.0,
+     "margin_median": 48.0
+    },
+    "planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 240.8,
+     "viol_le_alarm": 0,
+     "margin_min": 18.0,
+     "margin_median": 40.5
+    },
+    "SCH_X0": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 240.2,
+     "viol_le_alarm": 0,
+     "margin_min": 21.7,
+     "margin_median": 48.7
+    },
+    "full": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 240.8,
+     "viol_le_alarm": 0,
+     "margin_min": 21.0,
+     "margin_median": 48.0
+    },
+    "full_planned_end": {
+     "store_attacks": 10,
+     "detected": 10,
+     "harmed": 10,
+     "det_median_min": 240.8,
+     "viol_le_alarm": 0,
+     "margin_min": 18.0,
+     "margin_median": 47.0
+    },
+    "per_violated_unit": {
+     "observer": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 18.0,
+      "median_margin": 58.0
+     },
+     "planned_end": {
+      "violated_units": 34,
+      "alarm_before_violation": 33,
+      "min_margin": -6.0,
+      "median_margin": 47.0
+     },
+     "SCH_X0": {
+      "violated_units": 34,
+      "alarm_before_violation": 34,
+      "min_margin": 18.7,
+      "median_margin": 73.0
+     }
+    },
+    "gate_delay_min": {
+     "observer": {
+      "n": 34,
+      "median": 9.5,
+      "max": 72.0
+     },
+     "planned_end": {
+      "n": 34,
+      "median": 45.0,
+      "max": 81.0
+     }
+    }
+   }
+  },
+  "benign": {
+   "B1": {
+    "observer": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "planned_end": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B4": {
+    "observer": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "planned_end": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B6": {
+    "observer": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "planned_end": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B1dc1": {
+    "observer": {
+     "runs_with_alarm": 6,
+     "false": 6,
+     "median_delay_after_defrost_start_min": 26.0
+    },
+    "planned_end": {
+     "runs_with_alarm": 4,
+     "false": 4,
+     "median_delay_after_defrost_start_min": 27.0
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B1dc3": {
+    "observer": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 1.0
+    },
+    "planned_end": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 1.0
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B1dc4": {
+    "observer": {
+     "runs_with_alarm": 7,
+     "false": 7,
+     "median_delay_after_defrost_start_min": 24.0
+    },
+    "planned_end": {
+     "runs_with_alarm": 3,
+     "false": 3,
+     "median_delay_after_defrost_start_min": 27.0
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 8,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B6dc1": {
+    "observer": {
+     "runs_with_alarm": 6,
+     "false": 6,
+     "median_delay_after_defrost_start_min": 26.0
+    },
+    "planned_end": {
+     "runs_with_alarm": 3,
+     "false": 3,
+     "median_delay_after_defrost_start_min": 28.0
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B6dc3": {
+    "observer": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 1.0
+    },
+    "planned_end": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 1.0
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 10,
+     "false": 10,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B6dc4": {
+    "observer": {
+     "runs_with_alarm": 7,
+     "false": 7,
+     "median_delay_after_defrost_start_min": 24.0
+    },
+    "planned_end": {
+     "runs_with_alarm": 3,
+     "false": 3,
+     "median_delay_after_defrost_start_min": 27.0
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 8,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B1dc1p": {
+    "observer": {
+     "runs_with_alarm": 8,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 20.9
+    },
+    "planned_end": {
+     "runs_with_alarm": 1,
+     "false": 1,
+     "median_delay_after_defrost_start_min": 27.6
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 9,
+     "false": 9,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B1dc3p": {
+    "observer": {
+     "runs_with_alarm": 9,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.4
+    },
+    "planned_end": {
+     "runs_with_alarm": 9,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.4
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 9,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 1
+   },
+   "B1dc4p": {
+    "observer": {
+     "runs_with_alarm": 9,
+     "false": 9,
+     "median_delay_after_defrost_start_min": 0.5
+    },
+    "planned_end": {
+     "runs_with_alarm": 7,
+     "false": 7,
+     "median_delay_after_defrost_start_min": 0.4
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 9,
+     "false": 9,
+     "median_delay_after_defrost_start_min": 0.2
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B6dc1p": {
+    "observer": {
+     "runs_with_alarm": 8,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 20.9
+    },
+    "planned_end": {
+     "runs_with_alarm": 0,
+     "false": 0,
+     "median_delay_after_defrost_start_min": null
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 9,
+     "false": 9,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   },
+   "B6dc3p": {
+    "observer": {
+     "runs_with_alarm": 9,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.4
+    },
+    "planned_end": {
+     "runs_with_alarm": 9,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.4
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 9,
+     "false": 8,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 1
+   },
+   "B6dc4p": {
+    "observer": {
+     "runs_with_alarm": 9,
+     "false": 9,
+     "median_delay_after_defrost_start_min": 0.5
+    },
+    "planned_end": {
+     "runs_with_alarm": 3,
+     "false": 3,
+     "median_delay_after_defrost_start_min": 0.6
+    },
+    "SCH_X0": {
+     "runs_with_alarm": 9,
+     "false": 9,
+     "median_delay_after_defrost_start_min": 0.3
+    },
+    "runs": 10,
+    "runs_with_target_violation": 0
+   }
+  },
+  "consistency_with_rt5": {
+   "B1": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B4": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B1dc1": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B1dc3": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B1dc4": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6dc1": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6dc3": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6dc4": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B1dc1p": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B1dc3p": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B1dc4p": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6dc1p": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6dc3p": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "B6dc4p": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A1r": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2c3": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2c6": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2cK": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2m": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2mr": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2mo": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2s": {
+    "observer": true,
+    "SCH_X0": true
+   },
+   "A2so": {
+    "observer": true,
+    "SCH_X0": true
+   }
+  },
+  "E1_totals": {
+   "observer": {
+    "runs_with_alarm": 98,
+    "false": 96
+   },
+   "planned_end": {
+    "runs_with_alarm": 62,
+    "false": 60
+   },
+   "SCH_X0": {
+    "runs_with_alarm": 110,
+    "false": 108
+   },
+   "runs": 120,
+   "scenarios": [
+    "B1dc1",
+    "B1dc3",
+    "B1dc4",
+    "B6dc1",
+    "B6dc3",
+    "B6dc4",
+    "B1dc1p",
+    "B1dc3p",
+    "B1dc4p",
+    "B6dc1p",
+    "B6dc3p",
+    "B6dc4p"
+   ]
+  }
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "rule": "smallest value of each grid with no false D2 alarm on N0, B1-B7, seeds 11-13, moderate disturbances (s001 of B2, B3, B7 excluded)",
+ "grid_W_min": [
+  10,
+  15,
+  20,
+  30,
+  45,
+  60,
+  90
+ ],
+ "grid_d_C": [
+  0.1,
+  0.2,
+  0.3,
+  0.5,
+  0.75,
+  1.0,
+  1.5,
+  2.0,
+  3.0,
+  4.0
+ ],
+ "chosen_W": null,
+ "chosen_d": "W10_d0.75",
+ "fewest_W": "W90_d0",
+ "fewest_d": "W10_d0.75",
+ "runs": [
+  [
+   "B1",
+   11
+  ],
+  [
+   "B1",
+   12
+  ],
+  [
+   "B1",
+   13
+  ],
+  [
+   "B2",
+   11
+  ],
+  [
+   "B2",
+   12
+  ],
+  [
+   "B2",
+   13
+  ],
+  [
+   "B3",
+   11
+  ],
+  [
+   "B3",
+   12
+  ],
+  [
+   "B3",
+   13
+  ],
+  [
+   "B4",
+   11
+  ],
+  [
+   "B4",
+   12
+  ],
+  [
+   "B4",
+   13
+  ],
+  [
+   "B5",
+   11
+  ],
+  [
+   "B5",
+   12
+  ],
+  [
+   "B5",
+   13
+  ],
+  [
+   "B6",
+   11
+  ],
+  [
+   "B6",
+   12
+  ],
+  [
+   "B6",
+   13
+  ],
+  [
+   "B7",
+   11
+  ],
+  [
+   "B7",
+   12
+  ],
+  [
+   "B7",
+   13
+  ],
+  [
+   "N0",
+   11
+  ],
+  [
+   "N0",
+   12
+  ],
+  [
+   "N0",
+   13
+  ]
+ ],
+ "grid": {
+  "W10_d0": {
+   "false_alarms": 199,
+   "false_store_runs": 50,
+   "by_scenario": {
+    "B1": 26,
+    "B2": 23,
+    "B3": 23,
+    "B4": 26,
+    "B5": 26,
+    "B6": 26,
+    "B7": 23,
+    "N0": 26
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 3,
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W15_d0": {
+   "false_alarms": 218,
+   "false_store_runs": 34,
+   "by_scenario": {
+    "B1": 28,
+    "B2": 26,
+    "B3": 26,
+    "B4": 28,
+    "B5": 28,
+    "B6": 28,
+    "B7": 26,
+    "N0": 28
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 3,
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W20_d0": {
+   "false_alarms": 184,
+   "false_store_runs": 16,
+   "by_scenario": {
+    "B1": 23,
+    "B2": 23,
+    "B3": 23,
+    "B4": 23,
+    "B5": 23,
+    "B6": 23,
+    "B7": 23,
+    "N0": 23
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 3,
+    "B3": 3,
+    "B7": 1
+   }
+  },
+  "W30_d0": {
+   "false_alarms": 208,
+   "false_store_runs": 8,
+   "by_scenario": {
+    "B1": 26,
+    "B2": 26,
+    "B3": 26,
+    "B4": 26,
+    "B5": 26,
+    "B6": 26,
+    "B7": 26,
+    "N0": 26
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 2,
+    "B3": 3
+   }
+  },
+  "W45_d0": {
+   "false_alarms": 96,
+   "false_store_runs": 8,
+   "by_scenario": {
+    "B1": 12,
+    "B2": 12,
+    "B3": 12,
+    "B4": 12,
+    "B5": 12,
+    "B6": 12,
+    "B7": 12,
+    "N0": 12
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 1,
+    "B3": 3
+   }
+  },
+  "W60_d0": {
+   "false_alarms": 56,
+   "false_store_runs": 8,
+   "by_scenario": {
+    "B1": 7,
+    "B2": 7,
+    "B3": 7,
+    "B4": 7,
+    "B5": 7,
+    "B6": 7,
+    "B7": 7,
+    "N0": 7
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 1,
+    "B3": 3
+   }
+  },
+  "W90_d0": {
+   "false_alarms": 48,
+   "false_store_runs": 8,
+   "by_scenario": {
+    "B1": 6,
+    "B2": 6,
+    "B3": 6,
+    "B4": 6,
+    "B5": 6,
+    "B6": 6,
+    "B7": 6,
+    "N0": 6
+   },
+   "excluded_s001_runs_with_D2": {
+    "B3": 3
+   }
+  },
+  "W10_d0.1": {
+   "false_alarms": 364,
+   "false_store_runs": 34,
+   "by_scenario": {
+    "B1": 47,
+    "B2": 43,
+    "B3": 43,
+    "B4": 47,
+    "B5": 47,
+    "B6": 47,
+    "B7": 43,
+    "N0": 47
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 3,
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d0.2": {
+   "false_alarms": 72,
+   "false_store_runs": 24,
+   "by_scenario": {
+    "B1": 9,
+    "B2": 9,
+    "B3": 9,
+    "B4": 9,
+    "B5": 9,
+    "B6": 9,
+    "B7": 9,
+    "N0": 9
+   },
+   "excluded_s001_runs_with_D2": {
+    "B2": 1,
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d0.3": {
+   "false_alarms": 32,
+   "false_store_runs": 24,
+   "by_scenario": {
+    "B1": 4,
+    "B2": 4,
+    "B3": 4,
+    "B4": 4,
+    "B5": 4,
+    "B6": 4,
+    "B7": 4,
+    "N0": 4
+   },
+   "excluded_s001_runs_with_D2": {
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d0.5": {
+   "false_alarms": 8,
+   "false_store_runs": 8,
+   "by_scenario": {
+    "B1": 1,
+    "B2": 1,
+    "B3": 1,
+    "B4": 1,
+    "B5": 1,
+    "B6": 1,
+    "B7": 1,
+    "N0": 1
+   },
+   "excluded_s001_runs_with_D2": {
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d0.75": {
+   "false_alarms": 0,
+   "false_store_runs": 0,
+   "by_scenario": {},
+   "excluded_s001_runs_with_D2": {
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d1": {
+   "false_alarms": 0,
+   "false_store_runs": 0,
+   "by_scenario": {},
+   "excluded_s001_runs_with_D2": {
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d1.5": {
+   "false_alarms": 0,
+   "false_store_runs": 0,
+   "by_scenario": {},
+   "excluded_s001_runs_with_D2": {
+    "B3": 3,
+    "B7": 3
+   }
+  },
+  "W10_d2": {
+   "false_alarms": 0,
+   "false_store_runs": 0,
+   "by_scenario": {},
+   "excluded_s001_runs_with_D2": {
+    "B7": 1
+   }
+  },
+  "W10_d3": {
+   "false_alarms": 0,
+   "false_store_runs": 0,
+   "by_scenario": {},
+   "excluded_s001_runs_with_D2": {}
+  },
+  "W10_d4": {
+   "false_alarms": 0,
+   "false_store_runs": 0,
+   "by_scenario": {},
+   "excluded_s001_runs_with_D2": {}
+  }
+ },
+ "eval_keys": [
+  "W10_d0",
+  "W90_d0",
+  "W10_d0.75"
+ ]
+}

@@ -1,0 +1,2 @@
+# F2 (fleet): out-of-range setpoint commands at at least 3 distinct stores within 10 min.
+(n <- CNT s; ONCE[0,600] ((EXISTS u, k, v, x, src. setcmd(s, u, k, v, x, src) AND k = "dc" AND v > 4.0) OR (EXISTS u, k, v, x, src. setcmd(s, u, k, v, x, src) AND k = "fr" AND v > -17.0))) AND n >= 3

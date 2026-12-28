@@ -1,0 +1,320 @@
+{
+ "_note": "Tier ablation and deadline variants computed from the stored evaluation runs (no new simulation).\n\nReads results/eval_runs.json and results/reach_tth*.json; detection times and counts follow evaluate.summarise.\n  timely      the store has a violation and the first alarm comes strictly before it\n  deadline    detection delay < smallest bound of the units that the attack touches\nDeadline 'no_dc3' takes the smallest bound over the attacked units other than dc3 and leaves out store attacks that\ntouch only dc3. The detection times are those of the runs, so an alarm caused by dc3 still counts there.\n  python tier_deadline.py -> ../results/tier_deadline.json\n",
+ "store_attacks": 560,
+ "with_violation": 491,
+ "scenarios": 21,
+ "stacks": {
+  "device": {
+   "detected": 335,
+   "timely": 315,
+   "within": {
+    "nominal": 105,
+    "cf_box": 89,
+    "margin_x2": 88,
+    "margin_x0": 128,
+    "no_dc3": 220,
+    "nominal_520": 96
+   },
+   "benign": {
+    "A4cv": 3,
+    "B1": 0,
+    "B2": 10,
+    "B3": 10,
+    "B4": 5,
+    "B5": 0,
+    "B6": 0,
+    "B7": 10,
+    "N0": 0
+   }
+  },
+  "store commands": {
+   "detected": 332,
+   "timely": 308,
+   "within": {
+    "nominal": 306,
+    "cf_box": 306,
+    "margin_x2": 306,
+    "margin_x0": 307,
+    "no_dc3": 307,
+    "nominal_520": 306
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  },
+  "observer": {
+   "detected": 426,
+   "timely": 331,
+   "within": {
+    "nominal": 221,
+    "cf_box": 213,
+    "margin_x2": 207,
+    "margin_x0": 224,
+    "no_dc3": 308,
+    "nominal_520": 221
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 10,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  },
+  "store": {
+   "detected": 446,
+   "timely": 410,
+   "within": {
+    "nominal": 329,
+    "cf_box": 325,
+    "margin_x2": 325,
+    "margin_x0": 330,
+    "no_dc3": 392,
+    "nominal_520": 329
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 10,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  },
+  "fleet": {
+   "detected": 180,
+   "timely": 180,
+   "within": {
+    "nominal": 180,
+    "cf_box": 180,
+    "margin_x2": 180,
+    "margin_x0": 180,
+    "no_dc3": 180,
+    "nominal_520": 180
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 10,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  },
+  "device + store": {
+   "detected": 462,
+   "timely": 435,
+   "within": {
+    "nominal": 361,
+    "cf_box": 349,
+    "margin_x2": 348,
+    "margin_x0": 369,
+    "no_dc3": 408,
+    "nominal_520": 352
+   },
+   "benign": {
+    "A4cv": 3,
+    "B1": 0,
+    "B2": 10,
+    "B3": 10,
+    "B4": 5,
+    "B5": 0,
+    "B6": 0,
+    "B7": 10,
+    "N0": 0
+   }
+  },
+  "store + fleet": {
+   "detected": 446,
+   "timely": 410,
+   "within": {
+    "nominal": 329,
+    "cf_box": 325,
+    "margin_x2": 325,
+    "margin_x0": 330,
+    "no_dc3": 392,
+    "nominal_520": 329
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 10,
+    "B4": 10,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  },
+  "device + fleet": {
+   "detected": 395,
+   "timely": 375,
+   "within": {
+    "nominal": 223,
+    "cf_box": 209,
+    "margin_x2": 208,
+    "margin_x0": 239,
+    "no_dc3": 308,
+    "nominal_520": 214
+   },
+   "benign": {
+    "A4cv": 3,
+    "B1": 0,
+    "B2": 10,
+    "B3": 10,
+    "B4": 10,
+    "B5": 0,
+    "B6": 0,
+    "B7": 10,
+    "N0": 0
+   }
+  },
+  "full": {
+   "detected": 462,
+   "timely": 435,
+   "within": {
+    "nominal": 361,
+    "cf_box": 349,
+    "margin_x2": 348,
+    "margin_x0": 369,
+    "no_dc3": 408,
+    "nominal_520": 352
+   },
+   "benign": {
+    "A4cv": 3,
+    "B1": 0,
+    "B2": 10,
+    "B3": 10,
+    "B4": 10,
+    "B5": 0,
+    "B6": 0,
+    "B7": 10,
+    "N0": 0
+   }
+  },
+  "T1": {
+   "detected": 300,
+   "timely": 132,
+   "within": {
+    "nominal": 0,
+    "cf_box": 0,
+    "margin_x2": 0,
+    "margin_x0": 0,
+    "no_dc3": 0,
+    "nominal_520": 0
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 10,
+    "B4": 0,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  },
+  "TD": {
+   "detected": 170,
+   "timely": 149,
+   "within": {
+    "nominal": 1,
+    "cf_box": 0,
+    "margin_x2": 0,
+    "margin_x0": 18,
+    "no_dc3": 73,
+    "nominal_520": 1
+   },
+   "benign": {
+    "A4cv": 0,
+    "B1": 0,
+    "B2": 0,
+    "B3": 0,
+    "B4": 5,
+    "B5": 0,
+    "B6": 0,
+    "B7": 0,
+    "N0": 0
+   }
+  }
+ },
+ "deadline_n": {
+  "nominal": 560,
+  "cf_box": 560,
+  "margin_x2": 560,
+  "margin_x0": 560,
+  "no_dc3": 520,
+  "nominal_520": 520
+ },
+ "vs_full": {
+  "device": {
+   "without": "store + fleet",
+   "detections_lost": {
+    "A3n1": 4,
+    "A3pR": 12
+   },
+   "timely_lost": {
+    "A3n1": 13,
+    "A3pR": 12
+   },
+   "earlier_n": 65,
+   "n": 446,
+   "earlier_max_min": 194.8,
+   "earlier_median_when_earlier": 9.5
+  },
+  "store": {
+   "without": "device + fleet",
+   "detections_lost": {
+    "A2a": 2,
+    "A2c3": 10,
+    "A2c6": 10,
+    "A2cK": 10,
+    "A3n1": 4,
+    "A3pR": 1,
+    "A4c": 20,
+    "A6": 10
+   },
+   "timely_lost": {
+    "A2a": 1,
+    "A2c3": 10,
+    "A2c6": 10,
+    "A2cK": 10,
+    "A4c": 20,
+    "A6": 9
+   },
+   "earlier_n": 173,
+   "n": 395,
+   "earlier_max_min": 35.0,
+   "earlier_median_when_earlier": 5.5
+  },
+  "fleet": {
+   "without": "device + store",
+   "detections_lost": {},
+   "timely_lost": {},
+   "earlier_n": 0,
+   "n": 462,
+   "earlier_max_min": 0.0,
+   "earlier_median_when_earlier": null
+  }
+ }
+}

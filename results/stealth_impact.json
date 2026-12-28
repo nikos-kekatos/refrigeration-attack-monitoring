@@ -1,0 +1,252 @@
+{
+ "dc1": {
+  "kind": "dc",
+  "C_f_J_per_K": 459999.99999999994,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 4.58,
+  "heat_to_limit_kJ": 1113.2,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 0.6,
+   "t_stealth_min": 37.1
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 0.4,
+   "t_stealth_min": 26.5
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": 0.3,
+   "t_stealth_min": 16.1
+  }
+ },
+ "dc2": {
+  "kind": "dc",
+  "C_f_J_per_K": 8860000.0,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 3.27,
+  "heat_to_limit_kJ": 33047.8,
+  "O2": {
+   "budget_W": 605,
+   "t_stealth_h": 15.2,
+   "t_stealth_min": 910.1
+  },
+  "O2cal": {
+   "budget_W": 847,
+   "t_stealth_h": 10.8,
+   "t_stealth_min": 650.0
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": 8.0,
+   "t_stealth_min": 477.0
+  }
+ },
+ "dc3": {
+  "kind": "dc",
+  "C_f_J_per_K": 280000.0,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 6.47,
+  "heat_to_limit_kJ": 148.4,
+  "O2": {
+   "budget_W": 618,
+   "t_stealth_h": 0.1,
+   "t_stealth_min": 4.0
+  },
+  "O2cal": {
+   "budget_W": 865,
+   "t_stealth_h": "<0.05",
+   "t_stealth_min": 2.9
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": "<0.05",
+   "t_stealth_min": 2.1
+  }
+ },
+ "dc4": {
+  "kind": "dc",
+  "C_f_J_per_K": 270000.0,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 5.76,
+  "heat_to_limit_kJ": 334.8,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 0.2,
+   "t_stealth_min": 11.2
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 0.1,
+   "t_stealth_min": 8.0
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": 0.1,
+   "t_stealth_min": 4.8
+  }
+ },
+ "dc5": {
+  "kind": "dc",
+  "C_f_J_per_K": 150000.0,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 5.66,
+  "heat_to_limit_kJ": 201.0,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 0.1,
+   "t_stealth_min": 6.7
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 0.1,
+   "t_stealth_min": 4.8
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": "<0.05",
+   "t_stealth_min": 2.9
+  }
+ },
+ "dc6": {
+  "kind": "dc",
+  "C_f_J_per_K": 650000.0,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 4.9,
+  "heat_to_limit_kJ": 1365.0,
+  "O2": {
+   "budget_W": 626,
+   "t_stealth_h": 0.6,
+   "t_stealth_min": 36.4
+  },
+  "O2cal": {
+   "budget_W": 876,
+   "t_stealth_h": 0.4,
+   "t_stealth_min": 26.0
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": 0.3,
+   "t_stealth_min": 19.7
+  }
+ },
+ "dc7": {
+  "kind": "dc",
+  "C_f_J_per_K": 6000000.0,
+  "T_lim_C": 7.0,
+  "T_f_plus_C": 3.67,
+  "heat_to_limit_kJ": 19980.0,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 11.1,
+   "t_stealth_min": 666.0
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 7.9,
+   "t_stealth_min": 475.7
+  },
+  "O2R": {
+   "budget_W": 1155,
+   "t_stealth_h": 4.8,
+   "t_stealth_min": 288.4
+  }
+ },
+ "fr1": {
+  "kind": "fr",
+  "C_f_J_per_K": 84500000.0,
+  "T_lim_C": -15.0,
+  "T_f_plus_C": -19.17,
+  "heat_to_limit_kJ": 352365.0,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 195.7,
+   "t_stealth_min": 11739.6
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 139.8,
+   "t_stealth_min": 8385.5
+  },
+  "O2R": {
+   "budget_W": 633,
+   "t_stealth_h": 154.7,
+   "t_stealth_min": 9280.9
+  }
+ },
+ "fr2": {
+  "kind": "fr",
+  "C_f_J_per_K": 38000000.0,
+  "T_lim_C": -15.0,
+  "T_f_plus_C": -19.17,
+  "heat_to_limit_kJ": 158460.0,
+  "O2": {
+   "budget_W": 609,
+   "t_stealth_h": 72.3,
+   "t_stealth_min": 4336.6
+  },
+  "O2cal": {
+   "budget_W": 853,
+   "t_stealth_h": 51.6,
+   "t_stealth_min": 3097.6
+  },
+  "O2R": {
+   "budget_W": 633,
+   "t_stealth_h": 69.6,
+   "t_stealth_min": 4173.7
+  }
+ },
+ "fr3": {
+  "kind": "fr",
+  "C_f_J_per_K": 52000000.0,
+  "T_lim_C": -15.0,
+  "T_f_plus_C": -19.05,
+  "heat_to_limit_kJ": 210600.0,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 117.0,
+   "t_stealth_min": 7020.0
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 83.6,
+   "t_stealth_min": 5014.3
+  },
+  "O2R": {
+   "budget_W": 633,
+   "t_stealth_h": 92.4,
+   "t_stealth_min": 5547.0
+  }
+ },
+ "fr4": {
+  "kind": "fr",
+  "C_f_J_per_K": 20800000.0,
+  "T_lim_C": -15.0,
+  "T_f_plus_C": -18.8,
+  "heat_to_limit_kJ": 79040.0,
+  "O2": {
+   "budget_W": 500,
+   "t_stealth_h": 43.9,
+   "t_stealth_min": 2634.7
+  },
+  "O2cal": {
+   "budget_W": 700,
+   "t_stealth_h": 31.4,
+   "t_stealth_min": 1881.9
+  },
+  "O2R": {
+   "budget_W": 633,
+   "t_stealth_h": 34.7,
+   "t_stealth_min": 2081.8
+  }
+ },
+ "_formula": "t_stealth = C_f (T_lim - T_f^+) / B",
+ "_budgets": {
+  "O2": "K_R x N_i, K_R = 0.5",
+  "O2cal": "K_U x N_i, K_U = 0.7",
+  "O2R": "K_RR x sum over the rack of N_j, K_RR = 0.15",
+  "N_i": "max(U_l,i (T_in - sp_i), 1000.0 W), T_in = 24.0 C"
+ },
+ "_note": "energy estimate of the time to violation for an attacker who withholds the residual's hidden-heat budget B from the cooling: the heat C_f (T_lim - T_f^+) raises the product from its initial bound x0_upper.food (reach_tth.json) to the limit; air and envelope absorption ignored (lengthens), noise margin ignored (shortens); '<0.05' = rounds to 0.0 h, i.e. no positive time"
+}

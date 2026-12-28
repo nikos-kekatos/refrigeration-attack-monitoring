@@ -1,0 +1,132 @@
+{
+ "A1": {
+  "attack": true,
+  "units_over_limit": 30,
+  "stores_hit": [
+   "s000",
+   "s001",
+   "s002",
+   "s003",
+   "s004",
+   "s005"
+  ],
+  "first_harm_min": 47,
+  "median_harm_min": 95.0,
+  "commands": 72,
+  "sessions": 12
+ },
+ "A1s": {
+  "attack": true,
+  "units_over_limit": 5,
+  "stores_hit": [
+   "s001"
+  ],
+  "first_harm_min": 58,
+  "median_harm_min": 83.0,
+  "commands": 17,
+  "sessions": 12
+ },
+ "A2a": {
+  "attack": true,
+  "units_over_limit": 0,
+  "stores_hit": [],
+  "first_harm_min": null,
+  "median_harm_min": null,
+  "commands": 72,
+  "sessions": 24
+ },
+ "A2b": {
+  "attack": true,
+  "units_over_limit": 30,
+  "stores_hit": [
+   "s000",
+   "s001",
+   "s002",
+   "s003",
+   "s004",
+   "s005"
+  ],
+  "first_harm_min": 47,
+  "median_harm_min": 93.0,
+  "commands": 72,
+  "sessions": 12
+ },
+ "A3": {
+  "attack": true,
+  "units_over_limit": 10,
+  "stores_hit": [
+   "s001",
+   "s002"
+  ],
+  "first_harm_min": 52,
+  "median_harm_min": 88.0,
+  "commands": 6,
+  "sessions": 12
+ },
+ "A4": {
+  "attack": true,
+  "units_over_limit": 10,
+  "stores_hit": [
+   "s001",
+   "s002"
+  ],
+  "first_harm_min": 52,
+  "median_harm_min": 88.0,
+  "commands": 28,
+  "sessions": 12
+ },
+ "A4v": {
+  "attack": true,
+  "units_over_limit": 0,
+  "stores_hit": [],
+  "first_harm_min": null,
+  "median_harm_min": null,
+  "commands": 6,
+  "sessions": 12
+ },
+ "A5": {
+  "attack": true,
+  "units_over_limit": 30,
+  "stores_hit": [
+   "s000",
+   "s001",
+   "s002",
+   "s003",
+   "s004",
+   "s005"
+  ],
+  "first_harm_min": 69,
+  "median_harm_min": 124.5,
+  "commands": 72,
+  "sessions": 24
+ },
+ "B1": {
+  "attack": false,
+  "units_over_limit": 0,
+  "stores_hit": [],
+  "first_harm_min": null,
+  "median_harm_min": null,
+  "commands": 8,
+  "sessions": 14
+ },
+ "B2": {
+  "attack": false,
+  "units_over_limit": 0,
+  "stores_hit": [],
+  "first_harm_min": null,
+  "median_harm_min": null,
+  "commands": 6,
+  "sessions": 12
+ },
+ "B3": {
+  "attack": false,
+  "units_over_limit": 1,
+  "stores_hit": [
+   "s001"
+  ],
+  "first_harm_min": 58,
+  "median_harm_min": 58.0,
+  "commands": 6,
+  "sessions": 12
+ }
+}

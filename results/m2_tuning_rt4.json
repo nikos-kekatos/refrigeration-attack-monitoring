@@ -1,0 +1,603 @@
+{
+ "ideal": {
+  "O2": {
+   "0.05": {
+    "max_cusum": 21.17,
+    "alarm_blocks": 11175
+   },
+   "0.1": {
+    "max_cusum": 9.547,
+    "alarm_blocks": 2920
+   },
+   "0.15": {
+    "max_cusum": 2.42,
+    "alarm_blocks": 335
+   },
+   "0.2": {
+    "max_cusum": 0.773,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.601,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.401,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.201,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 1.0
+  },
+  "O2_from12h": {
+   "0.05": {
+    "max_cusum": 17.213,
+    "alarm_blocks": 8005
+   },
+   "0.1": {
+    "max_cusum": 8.619,
+    "alarm_blocks": 2199
+   },
+   "0.15": {
+    "max_cusum": 2.42,
+    "alarm_blocks": 335
+   },
+   "0.2": {
+    "max_cusum": 0.773,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.601,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.401,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.201,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 1.0
+  },
+  "O2R": {
+   "0.05": {
+    "max_cusum": 3.113,
+    "alarm_blocks": 501
+   },
+   "0.1": {
+    "max_cusum": 0.104,
+    "alarm_blocks": 0
+   },
+   "0.15": {
+    "max_cusum": 0.029,
+    "alarm_blocks": 0
+   },
+   "0.2": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 0.15
+  }
+ },
+ "real": {
+  "O2cal": {
+   "0.05": {
+    "max_cusum": 7.117,
+    "alarm_blocks": 3227
+   },
+   "0.1": {
+    "max_cusum": 2.155,
+    "alarm_blocks": 117
+   },
+   "0.15": {
+    "max_cusum": 0.56,
+    "alarm_blocks": 0
+   },
+   "0.2": {
+    "max_cusum": 0.423,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.323,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.123,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 0.7
+  },
+  "O2R": {
+   "0.05": {
+    "max_cusum": 3.113,
+    "alarm_blocks": 501
+   },
+   "0.1": {
+    "max_cusum": 0.104,
+    "alarm_blocks": 0
+   },
+   "0.15": {
+    "max_cusum": 0.029,
+    "alarm_blocks": 0
+   },
+   "0.2": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 0.15
+  }
+ },
+ "ideal+cycle": {
+  "O2": {
+   "0.05": {
+    "max_cusum": 21.793,
+    "alarm_blocks": 16247
+   },
+   "0.1": {
+    "max_cusum": 13.524,
+    "alarm_blocks": 7323
+   },
+   "0.15": {
+    "max_cusum": 6.95,
+    "alarm_blocks": 2398
+   },
+   "0.2": {
+    "max_cusum": 2.24,
+    "alarm_blocks": 261
+   },
+   "0.3": {
+    "max_cusum": 1.328,
+    "alarm_blocks": 35
+   },
+   "0.5": {
+    "max_cusum": 1.083,
+    "alarm_blocks": 6
+   },
+   "0.7": {
+    "max_cusum": 0.883,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.583,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.083,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 1.5
+  },
+  "O2_from12h": {
+   "0.05": {
+    "max_cusum": 17.187,
+    "alarm_blocks": 9807
+   },
+   "0.1": {
+    "max_cusum": 10.063,
+    "alarm_blocks": 3569
+   },
+   "0.15": {
+    "max_cusum": 4.523,
+    "alarm_blocks": 992
+   },
+   "0.2": {
+    "max_cusum": 1.773,
+    "alarm_blocks": 105
+   },
+   "0.3": {
+    "max_cusum": 1.328,
+    "alarm_blocks": 22
+   },
+   "0.5": {
+    "max_cusum": 1.041,
+    "alarm_blocks": 5
+   },
+   "0.7": {
+    "max_cusum": 0.841,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.541,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.041,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 1.5
+  },
+  "O2R": {
+   "0.05": {
+    "max_cusum": 15.355,
+    "alarm_blocks": 2244
+   },
+   "0.1": {
+    "max_cusum": 7.087,
+    "alarm_blocks": 1730
+   },
+   "0.15": {
+    "max_cusum": 1.613,
+    "alarm_blocks": 97
+   },
+   "0.2": {
+    "max_cusum": 0.514,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.31,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.075,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 0.5
+  }
+ },
+ "real+cycle": {
+  "O2cal": {
+   "0.05": {
+    "max_cusum": 26.608,
+    "alarm_blocks": 10397
+   },
+   "0.1": {
+    "max_cusum": 17.442,
+    "alarm_blocks": 8257
+   },
+   "0.15": {
+    "max_cusum": 9.717,
+    "alarm_blocks": 5056
+   },
+   "0.2": {
+    "max_cusum": 3.801,
+    "alarm_blocks": 1319
+   },
+   "0.3": {
+    "max_cusum": 2.008,
+    "alarm_blocks": 136
+   },
+   "0.5": {
+    "max_cusum": 1.608,
+    "alarm_blocks": 33
+   },
+   "0.7": {
+    "max_cusum": 1.331,
+    "alarm_blocks": 13
+   },
+   "1.0": {
+    "max_cusum": 1.031,
+    "alarm_blocks": 2
+   },
+   "1.5": {
+    "max_cusum": 0.531,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.031,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 2.0
+  },
+  "O2R": {
+   "0.05": {
+    "max_cusum": 15.355,
+    "alarm_blocks": 2244
+   },
+   "0.1": {
+    "max_cusum": 7.087,
+    "alarm_blocks": 1730
+   },
+   "0.15": {
+    "max_cusum": 1.613,
+    "alarm_blocks": 97
+   },
+   "0.2": {
+    "max_cusum": 0.514,
+    "alarm_blocks": 0
+   },
+   "0.3": {
+    "max_cusum": 0.31,
+    "alarm_blocks": 0
+   },
+   "0.5": {
+    "max_cusum": 0.075,
+    "alarm_blocks": 0
+   },
+   "0.7": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "1.5": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "2.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "3.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "5.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "10.0": {
+    "max_cusum": 0.0,
+    "alarm_blocks": 0
+   },
+   "_rule_K": 0.5
+  }
+ },
+ "_rack_residual_same_ideal_vs_real_meters": true,
+ "_chosen_cycle": {
+  "K_R": 1.5,
+  "K_U": 2.0,
+  "K_RR": 0.5
+ },
+ "_constant_rule": {
+  "K_R": 1.0,
+  "K_U": 0.7,
+  "K_RR": 0.15
+ },
+ "_deployed_constant": {
+  "K_R": 0.5,
+  "K_U": 0.7,
+  "K_RR": 0.15
+ },
+ "_budgets_W": {
+  "old": {
+   "dc3": {
+    "O2": 618.1,
+    "O2cal": 865.4,
+    "O2R": 1154.7
+   },
+   "dc4": {
+    "O2": 500.0,
+    "O2cal": 700.0,
+    "O2R": 1154.7
+   }
+  },
+  "cycle_retuned": {
+   "dc3": {
+    "O2": 1854.4,
+    "O2cal": 2472.5,
+    "O2R": 3849.0
+   },
+   "dc4": {
+    "O2": 1500.0,
+    "O2cal": 2000.0,
+    "O2R": 3849.0
+   }
+  }
+ },
+ "_note": "H = 1.0; tuning seeds 11-13; 6 stores x 30 h normal operation; cycle = daily +/-15 % COP cycle on the dedicated and rack meters; rule: smallest K on GRID with largest normal CUSUM < 0.1. The deployed O2 slack K_R = 0.5 was not set by this rule (the rule gives the 'ideal' row)."
+}

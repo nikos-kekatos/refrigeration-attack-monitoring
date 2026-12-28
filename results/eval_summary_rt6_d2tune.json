@@ -1,0 +1,137 @@
+{
+ "N0": {
+  "runs": 3,
+  "store_hours": 432.0,
+  "alarms": 26,
+  "by_rule": {
+   "D2": 26
+  }
+ },
+ "B1": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 9,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "D2"
+  ],
+  "first_after_start_min": 64.2
+ },
+ "B2": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 47,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "D2"
+  ],
+  "first_after_start_min": 9.8
+ },
+ "B3": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 551,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "D2",
+   "O-UNSAT",
+   "T1",
+   "T1S"
+  ],
+  "first_after_start_min": 15.0
+ },
+ "B4": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 9,
+   "physical": 11,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "D2",
+   "D4",
+   "F1",
+   "TD"
+  ],
+  "first_after_start_min": 6.0
+ },
+ "B5": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 9,
+   "evidence": 3
+  },
+  "rules_after_start": [
+   "D2",
+   "EV-HB"
+  ],
+  "first_after_start_min": 2.0
+ },
+ "B6": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 9,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "D2"
+  ],
+  "first_after_start_min": 64.2
+ },
+ "B7": {
+  "attack": false,
+  "runs": 3,
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 10,
+   "evidence": 99
+  },
+  "rules_after_start": [
+   "D2",
+   "D5",
+   "EV-HB",
+   "EV-unavailable"
+  ],
+  "first_after_start_min": 2.0
+ },
+ "_meta": {
+  "stores": 6,
+  "hours": 30,
+  "attack_start_h": 26.0,
+  "seeds": [
+   11,
+   12,
+   13
+  ],
+  "warmup_h": 6.0,
+  "hb_timeout_s": 120,
+  "t1_delay_s": 1800,
+  "note": "detection stacks exclude evidence-loss alarms; 'evidence' reports them separately",
+  "options": {
+   "plant_kw": {
+    "disturb": "moderate"
+   },
+   "unit_cal": false,
+   "q_def_dc": 0.0,
+   "unit_detail": true,
+   "rt5_record": true,
+   "d2_grid": true,
+   "reach": "reach_tth.json",
+   "k_unit": null
+  }
+ }
+}

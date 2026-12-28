@@ -1,0 +1,68 @@
+{
+ "dc1": {
+  "max_gap_min": 234.8,
+  "active": true,
+  "threshold_min": 294
+ },
+ "dc2": {
+  "max_gap_min": 85.7,
+  "active": true,
+  "threshold_min": 108
+ },
+ "dc3": {
+  "max_gap_min": 73.3,
+  "active": true,
+  "threshold_min": 92
+ },
+ "dc4": {
+  "max_gap_min": 79.7,
+  "active": true,
+  "threshold_min": 100
+ },
+ "dc5": {
+  "max_gap_min": 1440.0,
+  "active": false,
+  "threshold_min": null
+ },
+ "dc6": {
+  "max_gap_min": 238.2,
+  "active": true,
+  "threshold_min": 298
+ },
+ "dc7": {
+  "max_gap_min": 109.5,
+  "active": true,
+  "threshold_min": 137
+ },
+ "fr1": {
+  "max_gap_min": 1354.7,
+  "active": false,
+  "threshold_min": null
+ },
+ "fr2": {
+  "max_gap_min": 1422.3,
+  "active": false,
+  "threshold_min": null
+ },
+ "fr3": {
+  "max_gap_min": 1440.0,
+  "active": false,
+  "threshold_min": null
+ },
+ "fr4": {
+  "max_gap_min": 104.3,
+  "active": true,
+  "threshold_min": 131
+ },
+ "_meta": {
+  "tuning_seeds": [
+   11,
+   12,
+   13
+  ],
+  "long_open_run_s": 600,
+  "cap_h": 6.0,
+  "factor": 1.25,
+  "note": "V1 threshold per unit name = ceil(factor x largest gap on the tuning seeds) min; inactive if the largest gap exceeds the cap"
+ }
+}

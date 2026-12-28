@@ -1,0 +1,37 @@
+// L1 device monitor for one refrigerated case (RTLola). Input: one CSV row per telemetry event
+// (time, t_air, setpoint, cool_on, defrost, sched), produced by events.to_rtlola_csv. defrost is the
+// reported mode (untrusted under firmware compromise); sched is the configured defrost schedule held by the
+// monitoring node (1 inside a scheduled window widened by 60 s), so D2 and D3 cannot be suspended by a
+// reported defrost (option group 6); D4 checks the reported mode.
+input t_air: Float64
+input setpoint: Float64
+input cool_on: Float64
+input defrost: Float64
+input sched: Float64
+
+// D1 setpoint above the allowed maximum for this unit type
+trigger setpoint > 4.0 "D1 setpoint above allowed maximum"
+
+// D2 cooling ineffective: valve open and no scheduled defrost for the whole last 10 min, but the air is not colder
+output run_cool: Float64 := if cool_on > 0.5 && sched < 0.5 then 1.0 else 0.0
+output cool_frac @0.1Hz := run_cool.aggregate(over: 600s, using: avg).defaults(to: 0.0)
+output t_now @0.1Hz := t_air.hold().defaults(to: 0.0)
+output t_10 @0.1Hz := t_now.offset(by: -60).defaults(to: 1000.0)  // no verdict before 10 min of history
+output n_10 @0.1Hz := t_air.aggregate(over: 600s, using: count)
+trigger @0.1Hz n_10 > 55 && cool_frac > 0.99 && t_now >= t_10 "D2 cooling on for 10 min without a temperature drop"
+
+// D3 stuck reading: identical air temperature values for 20 min outside scheduled defrost (genuine readings carry noise)
+output t_max @0.1Hz := t_air.aggregate(over: 1200s, using: max).defaults(to: 0.0)
+output t_min @0.1Hz := t_air.aggregate(over: 1200s, using: min).defaults(to: -100.0)
+output n_20 @0.1Hz := t_air.aggregate(over: 1200s, using: count)
+output dfr_any @0.1Hz := sched.aggregate(over: 1200s, using: max).defaults(to: 0.0)
+trigger @0.1Hz n_20 > 60 && t_max - t_min < 0.001 && dfr_any < 0.5 "D3 stuck temperature reading"
+
+// D4 defrost longer than the maximum scheduled duration plus 5 min (window must be filled)
+output dfr_min @0.1Hz := defrost.aggregate(over: 2700s, using: min).defaults(to: 0.0)
+output n_d @0.1Hz := defrost.aggregate(over: 2700s, using: count)
+trigger @0.1Hz n_d > 265 && dfr_min > 0.5 "D4 defrost longer than allowed"
+
+// D5 silent unit: no telemetry for 60 s
+output n_60 @0.1Hz := t_air.aggregate(over: 60s, using: count)
+trigger @0.1Hz n_60 == 0 "D5 silent unit"

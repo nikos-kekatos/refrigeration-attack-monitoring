@@ -1,0 +1,4 @@
+# S2 (store gateway): more than K units of one store reported in defrost within 60 s.
+# K = 6: the maximum seen in normal operation on tuning seeds 11-13 (6 stores x 30 h, results/spec_tuning.json);
+# the evaluation uses seeds 1-10.
+(n <- CNT u; s ONCE[0,60] dfr(s, u)) AND n > 6

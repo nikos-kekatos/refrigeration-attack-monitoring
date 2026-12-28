@@ -1,0 +1,48 @@
+{
+ "N0": {
+  "runs": 10,
+  "store_hours": 1440.0,
+  "alarms": 0,
+  "by_rule": {}
+ },
+ "_meta": {
+  "stores": 6,
+  "hours": 30,
+  "attack_start_h": 26.0,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "warmup_h": 6.0,
+  "hb_timeout_s": 120,
+  "t1_delay_s": 1800,
+  "note": "detection stacks exclude evidence-loss alarms; 'evidence' reports them separately",
+  "options": {
+   "plant_kw": {},
+   "unit_cal": false,
+   "q_def_dc": 0.0,
+   "onsets": [
+    26,
+    28,
+    31,
+    33,
+    36,
+    38,
+    40,
+    43,
+    45,
+    48
+   ],
+   "reach": "reach_tth.json",
+   "k_unit": null
+  }
+ }
+}

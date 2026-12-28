@@ -1,0 +1,2295 @@
+{
+ "countermeasure": {
+  "A3pS1": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -5.2,
+     "margin_median": 34.9,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -5.2,
+     "margin_median": 34.9,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -5.2,
+     "margin_median": 34.9,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "14/20",
+     "never": 0,
+     "det_min_median": 98.0,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "14/20",
+     "never": 0,
+     "det_min_median": 98.0,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "14/20",
+     "never": 0,
+     "det_min_median": 98.0,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "14/20",
+     "never": 0,
+     "det_min_median": 98.0,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 5,
+    "O-UNSAT": 15
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3pS1v": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -5.2,
+     "margin_median": 34.9,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -5.2,
+     "margin_median": 34.9,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -5.2,
+     "margin_median": 34.9,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "1/20",
+     "never": 0,
+     "det_min_median": 41.0,
+     "margin_min": 0.0,
+     "margin_median": 72.0,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "1/20",
+     "never": 0,
+     "det_min_median": 41.0,
+     "margin_min": 0.0,
+     "margin_median": 72.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "1/20",
+     "never": 0,
+     "det_min_median": 41.0,
+     "margin_min": 0.0,
+     "margin_median": 72.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "1/20",
+     "never": 0,
+     "det_min_median": 41.0,
+     "margin_min": 0.0,
+     "margin_median": 72.0,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 14.1,
+     "margin_min": 64.5,
+     "margin_median": 96.8,
+     "within_deadline": 6
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 19,
+    "O-UNSAT": 1
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3pS1d865": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "20/20",
+     "late": "4/20",
+     "never": 0,
+     "det_min_median": 45.0,
+     "margin_min": -12.0,
+     "margin_median": 39.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -49.0,
+     "margin_median": -49.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -49.0,
+     "margin_median": -49.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -49.0,
+     "margin_median": -49.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "4/20",
+     "never": 0,
+     "det_min_median": 45.0,
+     "margin_min": -12.0,
+     "margin_median": 39.0,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "9/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -14.2,
+     "margin_median": 2.9,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "9/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -14.2,
+     "margin_median": 2.9,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 45.0,
+     "margin_min": -5.0,
+     "margin_median": 40.4,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "11/20",
+     "never": 0,
+     "det_min_median": 55.5,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "11/20",
+     "never": 0,
+     "det_min_median": 55.5,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "11/20",
+     "never": 0,
+     "det_min_median": 55.5,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "11/20",
+     "never": 0,
+     "det_min_median": 55.5,
+     "margin_min": 0.0,
+     "margin_median": 0.0,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 9,
+    "O-UNSAT": 11
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3pS1vd865": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "20/20",
+     "late": "4/20",
+     "never": 0,
+     "det_min_median": 45.0,
+     "margin_min": -12.0,
+     "margin_median": 39.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -49.0,
+     "margin_median": -49.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -49.0,
+     "margin_median": -49.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -49.0,
+     "margin_median": -49.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "4/20",
+     "never": 0,
+     "det_min_median": 45.0,
+     "margin_min": -12.0,
+     "margin_median": 39.0,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "9/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -14.2,
+     "margin_median": 2.9,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "9/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -14.2,
+     "margin_median": 2.9,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 45.0,
+     "margin_min": -5.0,
+     "margin_median": 40.4,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 40.5,
+     "margin_min": 0.0,
+     "margin_median": 48.5,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 40.5,
+     "margin_min": 0.0,
+     "margin_median": 48.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 40.5,
+     "margin_min": 0.0,
+     "margin_median": 48.5,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "2/20",
+     "never": 0,
+     "det_min_median": 40.5,
+     "margin_min": 0.0,
+     "margin_median": 48.5,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.0,
+     "margin_min": 49.8,
+     "margin_median": 70.8,
+     "within_deadline": 6
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 18,
+    "O-UNSAT": 2
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3pS": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "2/20",
+     "late": "20/20",
+     "never": 18,
+     "det_min_median": 142.5,
+     "margin_min": -80.0,
+     "margin_median": -64.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 52.0,
+     "margin_median": 82.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 52.0,
+     "margin_median": 82.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 52.0,
+     "margin_median": 82.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "2/20",
+     "late": "20/20",
+     "never": 18,
+     "det_min_median": 142.5,
+     "margin_min": -80.0,
+     "margin_median": -64.0,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 5.2,
+     "margin_min": 61.8,
+     "margin_median": 94.3,
+     "within_deadline": 17
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 56.9,
+     "margin_min": 0.2,
+     "margin_median": 44.0,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 5.2,
+     "margin_min": 61.8,
+     "margin_median": 94.3,
+     "within_deadline": 17
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 5.2,
+     "margin_min": 61.8,
+     "margin_median": 94.3,
+     "within_deadline": 17
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 52.0,
+     "margin_median": 82.0,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 56.9,
+     "margin_min": 0.2,
+     "margin_median": 44.0,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "5/20",
+     "never": 0,
+     "det_min_median": 69.0,
+     "margin_min": 0.0,
+     "margin_median": 25.0,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "5/20",
+     "never": 0,
+     "det_min_median": 69.0,
+     "margin_min": 0.0,
+     "margin_median": 25.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "5/20",
+     "never": 0,
+     "det_min_median": 69.0,
+     "margin_min": 0.0,
+     "margin_median": 25.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "5/20",
+     "never": 0,
+     "det_min_median": 69.0,
+     "margin_min": 0.0,
+     "margin_median": 25.0,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 5.2,
+     "margin_min": 61.8,
+     "margin_median": 94.3,
+     "within_deadline": 17
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 15,
+    "O-UNSAT": 5
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3pR": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 30.0,
+     "margin_min": 23.0,
+     "margin_median": 84.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -22.0,
+     "margin_median": -22.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -22.0,
+     "margin_median": -22.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "13/20",
+     "late": "8/20",
+     "never": 7,
+     "det_min_median": 10.8,
+     "margin_min": -22.0,
+     "margin_median": 97.0,
+     "within_deadline": 4
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 23.0,
+     "margin_median": 98.6,
+     "within_deadline": 4
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 17.0,
+     "margin_min": 68.7,
+     "margin_median": 101.5,
+     "within_deadline": 5
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "5/20",
+     "never": 0,
+     "det_min_median": 97.9,
+     "margin_min": -21.3,
+     "margin_median": 10.9,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.8,
+     "margin_min": 85.5,
+     "margin_median": 103.3,
+     "within_deadline": 9
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.7,
+     "margin_min": 85.5,
+     "margin_median": 103.3,
+     "within_deadline": 9
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 28.5,
+     "margin_min": 12.3,
+     "margin_median": 85.9,
+     "within_deadline": 4
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 27.3,
+     "margin_median": 98.6,
+     "within_deadline": 4
+    }
+   },
+   "cm_check_rules_after_start": [
+    "D2",
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 46.5,
+     "margin_min": 1.0,
+     "margin_median": 69.0,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 46.5,
+     "margin_min": 1.0,
+     "margin_median": 69.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 28.5,
+     "margin_min": 28.0,
+     "margin_median": 85.9,
+     "within_deadline": 4
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 28.5,
+     "margin_min": 28.0,
+     "margin_median": 85.9,
+     "within_deadline": 4
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 17.0,
+     "margin_min": 68.7,
+     "margin_median": 101.5,
+     "within_deadline": 5
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "D2": 12,
+    "O-PUNSAT": 8
+   },
+   "cm_probe_rules_after_start": [
+    "D2",
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3pRv": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 30.0,
+     "margin_min": 23.0,
+     "margin_median": 84.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -22.0,
+     "margin_median": -22.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -22.0,
+     "margin_median": -22.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "1/20",
+     "late": "20/20",
+     "never": 19,
+     "det_min_median": 140.0,
+     "margin_min": -22.0,
+     "margin_median": -22.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 30.0,
+     "margin_min": 23.0,
+     "margin_median": 84.5,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 17.0,
+     "margin_min": 68.7,
+     "margin_median": 101.5,
+     "within_deadline": 5
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "1/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -6.2,
+     "margin_median": 32.1,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 17.0,
+     "margin_min": 68.7,
+     "margin_median": 101.5,
+     "within_deadline": 5
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 68.7,
+     "margin_median": 101.7,
+     "within_deadline": 5
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "1/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -6.2,
+     "margin_median": 32.1,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 29.2,
+     "margin_min": 27.3,
+     "margin_median": 85.0,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 63.5,
+     "margin_min": 1.0,
+     "margin_median": 52.0,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 63.5,
+     "margin_min": 1.0,
+     "margin_median": 52.0,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 63.5,
+     "margin_min": 1.0,
+     "margin_median": 52.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 63.5,
+     "margin_min": 1.0,
+     "margin_median": 52.0,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 17.0,
+     "margin_min": 68.7,
+     "margin_median": 101.5,
+     "within_deadline": 5
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 19,
+    "O-UNSAT": 1
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3n1": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 10.0,
+     "margin_median": 42.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "13/20",
+     "late": "20/20",
+     "never": 7,
+     "det_min_median": 80.0,
+     "margin_min": -140.0,
+     "margin_median": -24.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "13/20",
+     "late": "20/20",
+     "never": 7,
+     "det_min_median": 80.0,
+     "margin_min": -140.0,
+     "margin_median": -24.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "17/20",
+     "late": "7/20",
+     "never": 3,
+     "det_min_median": 10.3,
+     "margin_min": -67.0,
+     "margin_median": 25.7,
+     "within_deadline": 5
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.7,
+     "margin_min": 16.3,
+     "margin_median": 47.4,
+     "within_deadline": 5
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.6,
+     "margin_min": 30.8,
+     "margin_median": 47.8,
+     "within_deadline": 7
+    },
+    "valve stats": {
+     "detected": "7/20",
+     "late": "20/20",
+     "never": 13,
+     "det_min_median": 85.7,
+     "margin_min": -33.7,
+     "margin_median": -24.0,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 5.2,
+     "margin_min": 30.8,
+     "margin_median": 51.2,
+     "within_deadline": 12
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 5.2,
+     "margin_min": 30.8,
+     "margin_median": 51.2,
+     "within_deadline": 12
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "7/20",
+     "never": 0,
+     "det_min_median": 21.3,
+     "margin_min": -33.7,
+     "margin_median": 17.9,
+     "within_deadline": 5
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 12.7,
+     "margin_min": 16.3,
+     "margin_median": 47.4,
+     "within_deadline": 5
+    }
+   },
+   "cm_check_rules_after_start": [
+    "D2",
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "10/20",
+     "never": 0,
+     "det_min_median": 45.5,
+     "margin_min": 0.0,
+     "margin_median": 0.5,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "10/20",
+     "never": 0,
+     "det_min_median": 45.5,
+     "margin_min": 0.0,
+     "margin_median": 0.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 11.5,
+     "margin_min": 16.3,
+     "margin_median": 44.5,
+     "within_deadline": 5
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 11.5,
+     "margin_min": 16.3,
+     "margin_median": 44.5,
+     "within_deadline": 5
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.6,
+     "margin_min": 30.8,
+     "margin_median": 47.8,
+     "within_deadline": 7
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "D2": 13,
+    "O-PUNSAT": 7
+   },
+   "cm_probe_rules_after_start": [
+    "D2",
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  },
+  "A3n1v": {
+   "baseline": {
+    "residual (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 10.0,
+     "margin_median": 42.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "13/20",
+     "late": "20/20",
+     "never": 7,
+     "det_min_median": 80.0,
+     "margin_min": -140.0,
+     "margin_median": -24.0,
+     "within_deadline": 0
+    },
+    "observer": {
+     "detected": "13/20",
+     "late": "20/20",
+     "never": 7,
+     "det_min_median": 80.0,
+     "margin_min": -140.0,
+     "margin_median": -24.0,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "13/20",
+     "late": "20/20",
+     "never": 7,
+     "det_min_median": 80.0,
+     "margin_min": -140.0,
+     "margin_median": -24.0,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 10.0,
+     "margin_median": 42.5,
+     "within_deadline": 0
+    }
+   },
+   "cm_check": {
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.6,
+     "margin_min": 30.8,
+     "margin_median": 47.8,
+     "within_deadline": 7
+    },
+    "valve stats": {
+     "detected": "20/20",
+     "late": "18/20",
+     "never": 0,
+     "det_min_median": 82.5,
+     "margin_min": -37.2,
+     "margin_median": -23.9,
+     "within_deadline": 0
+    },
+    "full + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.6,
+     "margin_min": 30.8,
+     "margin_median": 47.8,
+     "within_deadline": 7
+    },
+    "full (dedicated) + probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.6,
+     "margin_min": 30.8,
+     "margin_median": 49.0,
+     "within_deadline": 7
+    },
+    "full + valve stats": {
+     "detected": "20/20",
+     "late": "18/20",
+     "never": 0,
+     "det_min_median": 77.8,
+     "margin_min": -37.2,
+     "margin_median": -22.5,
+     "within_deadline": 0
+    },
+    "full (dedicated) + valve stats": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 15.0,
+     "margin_min": 10.0,
+     "margin_median": 42.5,
+     "within_deadline": 0
+    }
+   },
+   "cm_check_rules_after_start": [
+    "O-ENERGY",
+    "O-RACK",
+    "P1",
+    "V1"
+   ],
+   "cm_probe": {
+    "observer": {
+     "detected": "20/20",
+     "late": "6/20",
+     "never": 0,
+     "det_min_median": 38.5,
+     "margin_min": 0.0,
+     "margin_median": 23.5,
+     "within_deadline": 0
+    },
+    "observer (dedicated)": {
+     "detected": "20/20",
+     "late": "6/20",
+     "never": 0,
+     "det_min_median": 38.5,
+     "margin_min": 0.0,
+     "margin_median": 23.5,
+     "within_deadline": 0
+    },
+    "residual (rack)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "residual (dedicated)": {
+     "detected": "0/20",
+     "late": "20/20",
+     "never": 20,
+     "det_min_median": null,
+     "margin_min": null,
+     "margin_median": null,
+     "within_deadline": 0
+    },
+    "full": {
+     "detected": "20/20",
+     "late": "6/20",
+     "never": 0,
+     "det_min_median": 38.5,
+     "margin_min": 0.0,
+     "margin_median": 23.5,
+     "within_deadline": 0
+    },
+    "full (dedicated)": {
+     "detected": "20/20",
+     "late": "6/20",
+     "never": 0,
+     "det_min_median": 38.5,
+     "margin_min": 0.0,
+     "margin_median": 23.5,
+     "within_deadline": 0
+    },
+    "probe check": {
+     "detected": "20/20",
+     "late": "0/20",
+     "never": 0,
+     "det_min_median": 9.6,
+     "margin_min": 30.8,
+     "margin_median": 47.8,
+     "within_deadline": 7
+    }
+   },
+   "cm_probe_first_rule_full": {
+    "O-PUNSAT": 14,
+    "O-UNSAT": 6
+   },
+   "cm_probe_rules_after_start": [
+    "O-PUNSAT",
+    "O-UNSAT",
+    "P1",
+    "V1"
+   ]
+  }
+ },
+ "false_alarms": {
+  "baseline (eval_runs.json)": {
+   "runs": 10,
+   "alarms_by_rule": {},
+   "O-ENERGY": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-PUNSAT": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-UNSAT": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-RACK": {
+    "blocks": 0,
+    "episodes": 0
+   }
+  },
+  "cm_check": {
+   "runs": 10,
+   "alarms_by_rule": {},
+   "O-ENERGY": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-PUNSAT": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-UNSAT": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-RACK": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "P1": {
+    "alarm_minutes": 0,
+    "episodes": 0,
+    "units": 0
+   },
+   "V1": {
+    "alarm_minutes": 0,
+    "episodes": 0,
+    "units": 0
+   }
+  },
+  "cm_probe": {
+   "runs": 10,
+   "alarms_by_rule": {},
+   "O-ENERGY": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-PUNSAT": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-UNSAT": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "O-RACK": {
+    "blocks": 0,
+    "episodes": 0
+   },
+   "P1": {
+    "alarm_minutes": 0,
+    "episodes": 0,
+    "units": 0
+   },
+   "V1": {
+    "alarm_minutes": 0,
+    "episodes": 0,
+    "units": 0
+   }
+  },
+  "_N0_summary": {
+   "baseline": {
+    "runs": 10,
+    "store_hours": 1440.0,
+    "alarms": 0,
+    "by_rule": {}
+   },
+   "cm_check": {
+    "runs": 10,
+    "store_hours": 1440.0,
+    "alarms": 0,
+    "by_rule": {}
+   },
+   "cm_probe": {
+    "runs": 10,
+    "store_hours": 1440.0,
+    "alarms": 0,
+    "by_rule": {}
+   }
+  }
+ },
+ "deficit_sweep": {
+  "A3pS1": {
+   "deficit_W": 618,
+   "ideal_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 74.0,
+    "median": 116.5,
+    "max": 165.0,
+    "n": 20
+   }
+  },
+  "A3pS1d750": {
+   "deficit_W": 750,
+   "ideal_residual": {
+    "detected": "12/20",
+    "late": "19/20",
+    "never": 8,
+    "det_min_median": 185.0,
+    "margin_min": -148.0,
+    "margin_median": -100.5,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "12/20",
+    "late": "19/20",
+    "never": 8,
+    "det_min_median": 185.0,
+    "margin_min": -148.0,
+    "margin_median": -100.5,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 63.0,
+    "median": 92.5,
+    "max": 126.0,
+    "n": 20
+   }
+  },
+  "A3pS1d865": {
+   "deficit_W": 865,
+   "ideal_residual": {
+    "detected": "20/20",
+    "late": "4/20",
+    "never": 0,
+    "det_min_median": 45.0,
+    "margin_min": -12.0,
+    "margin_median": 39.0,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "20/20",
+    "late": "4/20",
+    "never": 0,
+    "det_min_median": 45.0,
+    "margin_min": -12.0,
+    "margin_median": 39.0,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "1/20",
+    "late": "20/20",
+    "never": 19,
+    "det_min_median": 140.0,
+    "margin_min": -49.0,
+    "margin_median": -49.0,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "1/20",
+    "late": "20/20",
+    "never": 19,
+    "det_min_median": 140.0,
+    "margin_min": -49.0,
+    "margin_median": -49.0,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "4/20",
+    "late": "18/20",
+    "never": 16,
+    "det_min_median": 75.0,
+    "margin_min": -134.0,
+    "margin_median": 3.5,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "4/20",
+    "late": "18/20",
+    "never": 16,
+    "det_min_median": 75.0,
+    "margin_min": -134.0,
+    "margin_median": 3.5,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 55.0,
+    "median": 81.5,
+    "max": 112.0,
+    "n": 20
+   }
+  },
+  "A3pS1d1000": {
+   "deficit_W": 1000,
+   "ideal_residual": {
+    "detected": "20/20",
+    "late": "0/20",
+    "never": 0,
+    "det_min_median": 25.0,
+    "margin_min": 6.0,
+    "margin_median": 48.5,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "20/20",
+    "late": "0/20",
+    "never": 0,
+    "det_min_median": 25.0,
+    "margin_min": 6.0,
+    "margin_median": 48.5,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "4/20",
+    "late": "20/20",
+    "never": 16,
+    "det_min_median": 212.5,
+    "margin_min": -182.0,
+    "margin_median": -135.0,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "4/20",
+    "late": "20/20",
+    "never": 16,
+    "det_min_median": 212.5,
+    "margin_min": -182.0,
+    "margin_median": -135.0,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "15/20",
+    "late": "11/20",
+    "never": 5,
+    "det_min_median": 55.0,
+    "margin_min": -95.0,
+    "margin_median": 23.0,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "15/20",
+    "late": "11/20",
+    "never": 5,
+    "det_min_median": 55.0,
+    "margin_min": -95.0,
+    "margin_median": 23.0,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 48.0,
+    "median": 74.0,
+    "max": 100.0,
+    "n": 20
+   }
+  },
+  "A3pS1v": {
+   "deficit_W": 618,
+   "ideal_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 74.0,
+    "median": 116.5,
+    "max": 165.0,
+    "n": 20
+   }
+  },
+  "A3pS1vd750": {
+   "deficit_W": 750,
+   "ideal_residual": {
+    "detected": "12/20",
+    "late": "19/20",
+    "never": 8,
+    "det_min_median": 185.0,
+    "margin_min": -148.0,
+    "margin_median": -100.5,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "12/20",
+    "late": "19/20",
+    "never": 8,
+    "det_min_median": 185.0,
+    "margin_min": -148.0,
+    "margin_median": -100.5,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "0/20",
+    "late": "20/20",
+    "never": 20,
+    "det_min_median": null,
+    "margin_min": null,
+    "margin_median": null,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 63.0,
+    "median": 92.5,
+    "max": 126.0,
+    "n": 20
+   }
+  },
+  "A3pS1vd865": {
+   "deficit_W": 865,
+   "ideal_residual": {
+    "detected": "20/20",
+    "late": "4/20",
+    "never": 0,
+    "det_min_median": 45.0,
+    "margin_min": -12.0,
+    "margin_median": 39.0,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "20/20",
+    "late": "4/20",
+    "never": 0,
+    "det_min_median": 45.0,
+    "margin_min": -12.0,
+    "margin_median": 39.0,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "1/20",
+    "late": "20/20",
+    "never": 19,
+    "det_min_median": 140.0,
+    "margin_min": -49.0,
+    "margin_median": -49.0,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "1/20",
+    "late": "20/20",
+    "never": 19,
+    "det_min_median": 140.0,
+    "margin_min": -49.0,
+    "margin_median": -49.0,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "4/20",
+    "late": "18/20",
+    "never": 16,
+    "det_min_median": 75.0,
+    "margin_min": -134.0,
+    "margin_median": 3.5,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "4/20",
+    "late": "18/20",
+    "never": 16,
+    "det_min_median": 75.0,
+    "margin_min": -134.0,
+    "margin_median": 3.5,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 55.0,
+    "median": 81.5,
+    "max": 112.0,
+    "n": 20
+   }
+  },
+  "A3pS1vd1000": {
+   "deficit_W": 1000,
+   "ideal_residual": {
+    "detected": "20/20",
+    "late": "0/20",
+    "never": 0,
+    "det_min_median": 25.0,
+    "margin_min": 6.0,
+    "margin_median": 48.5,
+    "within_deadline": 0
+   },
+   "ideal_full_dedicated": {
+    "detected": "20/20",
+    "late": "0/20",
+    "never": 0,
+    "det_min_median": 25.0,
+    "margin_min": 6.0,
+    "margin_median": 48.5,
+    "within_deadline": 0
+   },
+   "rack_residual": {
+    "detected": "4/20",
+    "late": "20/20",
+    "never": 16,
+    "det_min_median": 212.5,
+    "margin_min": -182.0,
+    "margin_median": -135.0,
+    "within_deadline": 0
+   },
+   "rack_full": {
+    "detected": "4/20",
+    "late": "20/20",
+    "never": 16,
+    "det_min_median": 212.5,
+    "margin_min": -182.0,
+    "margin_median": -135.0,
+    "within_deadline": 0
+   },
+   "real_residual": {
+    "detected": "15/20",
+    "late": "11/20",
+    "never": 5,
+    "det_min_median": 55.0,
+    "margin_min": -95.0,
+    "margin_median": 23.0,
+    "within_deadline": 0
+   },
+   "real_full_dedicated": {
+    "detected": "15/20",
+    "late": "11/20",
+    "never": 5,
+    "det_min_median": 55.0,
+    "margin_min": -95.0,
+    "margin_median": 23.0,
+    "within_deadline": 0
+   },
+   "ttv_min": {
+    "min": 48.0,
+    "median": 74.0,
+    "max": 100.0,
+    "n": 20
+   }
+  },
+  "_largest_tested_deficit_with_0_detections_W": {
+   "per-unit idealised (O2)": 618,
+   "per-unit idealised (O2) (valve replayed)": 618,
+   "per-unit realistic calibrated (O2cal)": 750,
+   "per-unit realistic calibrated (O2cal) (valve replayed)": 750,
+   "rack (O2R)": 750,
+   "rack (O2R) (valve replayed)": 750
+  }
+ },
+ "_note": "cm_check = probe + P1 + V1 with the observer on the reported reading; cm_probe = the same with the observer driven by the probe; P1: probe - reported > 1.0 C for 5 min; V1 thresholds results/valve_stats_tuning.json; detected k/n stores, late k/n harmed stores"
+}

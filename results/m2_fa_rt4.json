@@ -1,0 +1,43 @@
+{
+ "ideal+cycle, old slacks": {
+  "unit_residual": "O2 (K = 0.5)",
+  "rack_K": 0.15,
+  "fa_unit_blocks": 21,
+  "fa_unit_episodes": 19,
+  "fa_units": 16,
+  "fa_rack_blocks": 301,
+  "fa_rack_episodes": 21,
+  "seeds": 10
+ },
+ "ideal+cycle, retuned slacks": {
+  "unit_residual": "O2 (K = 1.5)",
+  "rack_K": 0.5,
+  "fa_unit_blocks": 0,
+  "fa_unit_episodes": 0,
+  "fa_units": 0,
+  "fa_rack_blocks": 0,
+  "fa_rack_episodes": 0,
+  "seeds": 10
+ },
+ "real+cycle, old slacks": {
+  "unit_residual": "O2cal (K = 0.7)",
+  "rack_K": 0.15,
+  "fa_unit_blocks": 20,
+  "fa_unit_episodes": 19,
+  "fa_units": 9,
+  "fa_rack_blocks": 301,
+  "fa_rack_episodes": 21,
+  "seeds": 10
+ },
+ "real+cycle, retuned slacks": {
+  "unit_residual": "O2cal (K = 2.0)",
+  "rack_K": 0.5,
+  "fa_unit_blocks": 0,
+  "fa_unit_episodes": 0,
+  "fa_units": 0,
+  "fa_rack_blocks": 0,
+  "fa_rack_episodes": 0,
+  "seeds": 10
+ },
+ "_note": "evaluation seeds 1-10, normal operation (1,440 store-hours after the warm-up), cycle on every meter; per-unit blocks counted from the warm-up (O2) or from the end of the calibration (O2cal), rack blocks after the calibration; the old-slack rows should equal results/sens_realmeter.json"
+}

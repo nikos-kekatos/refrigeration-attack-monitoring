@@ -1,0 +1,1411 @@
+{
+ "N0": null,
+ "A3pS1d750": {
+  "attack": true,
+  "runs": 10,
+  "device": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "store-cmd": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "fleet": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "command-only": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer (dedicated)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "residual (rack)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "residual (dedicated)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1S": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "TD": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full (dedicated)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "evidence": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full_local_det_min_median": null,
+  "first_rule_counts": {
+   "none": 20
+  },
+  "deadline_min": [
+   5.4
+  ],
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 0,
+   "evidence": 0
+  },
+  "rules_after_start": []
+ },
+ "A3pS1vd750": {
+  "attack": true,
+  "runs": 10,
+  "device": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "store-cmd": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "fleet": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "command-only": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer (dedicated)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "residual (rack)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "residual (dedicated)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1S": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "TD": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full (dedicated)": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "evidence": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full_local_det_min_median": null,
+  "first_rule_counts": {
+   "none": 20
+  },
+  "deadline_min": [
+   5.4
+  ],
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 0,
+   "evidence": 0
+  },
+  "rules_after_start": []
+ },
+ "A3pS1d865": {
+  "attack": true,
+  "runs": 10,
+  "device": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "store-cmd": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "fleet": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "command-only": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer": {
+   "store_attacks": 20,
+   "detected": 1,
+   "missed": 19,
+   "det_min_median": 140.0,
+   "det_min_max": 140.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 19,
+   "margin_min_min": -49.0,
+   "margins": [
+    -49.0
+   ]
+  },
+  "observer (dedicated)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 75.0,
+   "det_min_max": 225.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 18,
+   "violated_never_detected": 16,
+   "margin_min_min": -134.0,
+   "margins": [
+    10.0,
+    33.0,
+    -134.0,
+    -3.0
+   ]
+  },
+  "residual (rack)": {
+   "store_attacks": 20,
+   "detected": 1,
+   "missed": 19,
+   "det_min_median": 140.0,
+   "det_min_max": 140.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 19,
+   "margin_min_min": -49.0,
+   "margins": [
+    -49.0
+   ]
+  },
+  "residual (dedicated)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 75.0,
+   "det_min_max": 225.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 18,
+   "violated_never_detected": 16,
+   "margin_min_min": -134.0,
+   "margins": [
+    10.0,
+    33.0,
+    -134.0,
+    -3.0
+   ]
+  },
+  "T1": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1S": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "TD": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full": {
+   "store_attacks": 20,
+   "detected": 1,
+   "missed": 19,
+   "det_min_median": 140.0,
+   "det_min_max": 140.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 19,
+   "margin_min_min": -49.0,
+   "margins": [
+    -49.0
+   ]
+  },
+  "full (dedicated)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 75.0,
+   "det_min_max": 225.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 18,
+   "violated_never_detected": 16,
+   "margin_min_min": -134.0,
+   "margins": [
+    10.0,
+    33.0,
+    -134.0,
+    -3.0
+   ]
+  },
+  "evidence": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full_local_det_min_median": 140.0,
+  "first_rule_counts": {
+   "O-RACK": 1,
+   "none": 19
+  },
+  "deadline_min": [
+   5.4
+  ],
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 104,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "O-ENERGY",
+   "O-RACK"
+  ]
+ },
+ "A3pS1vd865": {
+  "attack": true,
+  "runs": 10,
+  "device": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "store-cmd": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "fleet": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "command-only": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer": {
+   "store_attacks": 20,
+   "detected": 1,
+   "missed": 19,
+   "det_min_median": 140.0,
+   "det_min_max": 140.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 19,
+   "margin_min_min": -49.0,
+   "margins": [
+    -49.0
+   ]
+  },
+  "observer (dedicated)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 75.0,
+   "det_min_max": 225.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 18,
+   "violated_never_detected": 16,
+   "margin_min_min": -134.0,
+   "margins": [
+    10.0,
+    33.0,
+    -134.0,
+    -3.0
+   ]
+  },
+  "residual (rack)": {
+   "store_attacks": 20,
+   "detected": 1,
+   "missed": 19,
+   "det_min_median": 140.0,
+   "det_min_max": 140.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 19,
+   "margin_min_min": -49.0,
+   "margins": [
+    -49.0
+   ]
+  },
+  "residual (dedicated)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 75.0,
+   "det_min_max": 225.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 18,
+   "violated_never_detected": 16,
+   "margin_min_min": -134.0,
+   "margins": [
+    10.0,
+    33.0,
+    -134.0,
+    -3.0
+   ]
+  },
+  "T1": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1S": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "TD": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full": {
+   "store_attacks": 20,
+   "detected": 1,
+   "missed": 19,
+   "det_min_median": 140.0,
+   "det_min_max": 140.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 19,
+   "margin_min_min": -49.0,
+   "margins": [
+    -49.0
+   ]
+  },
+  "full (dedicated)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 75.0,
+   "det_min_max": 225.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 18,
+   "violated_never_detected": 16,
+   "margin_min_min": -134.0,
+   "margins": [
+    10.0,
+    33.0,
+    -134.0,
+    -3.0
+   ]
+  },
+  "evidence": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full_local_det_min_median": 140.0,
+  "first_rule_counts": {
+   "O-RACK": 1,
+   "none": 19
+  },
+  "deadline_min": [
+   5.4
+  ],
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 104,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "O-ENERGY",
+   "O-RACK"
+  ]
+ },
+ "A3pS1d1000": {
+  "attack": true,
+  "runs": 10,
+  "device": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "store-cmd": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "fleet": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "command-only": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 212.5,
+   "det_min_max": 230.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 16,
+   "margin_min_min": -182.0,
+   "margins": [
+    -139.0,
+    -182.0,
+    -47.0,
+    -131.0
+   ]
+  },
+  "observer (dedicated)": {
+   "store_attacks": 20,
+   "detected": 15,
+   "missed": 5,
+   "det_min_median": 55.0,
+   "det_min_max": 150.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 11,
+   "violated_never_detected": 5,
+   "margin_min_min": -95.0,
+   "margins": [
+    23.0,
+    36.0,
+    -87.0,
+    -22.0,
+    41.0,
+    -15.0,
+    -36.0,
+    43.0,
+    35.0,
+    40.0,
+    38.0,
+    -95.0,
+    33.0,
+    -61.0,
+    19.0
+   ]
+  },
+  "residual (rack)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 212.5,
+   "det_min_max": 230.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 16,
+   "margin_min_min": -182.0,
+   "margins": [
+    -139.0,
+    -182.0,
+    -47.0,
+    -131.0
+   ]
+  },
+  "residual (dedicated)": {
+   "store_attacks": 20,
+   "detected": 15,
+   "missed": 5,
+   "det_min_median": 55.0,
+   "det_min_max": 150.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 11,
+   "violated_never_detected": 5,
+   "margin_min_min": -95.0,
+   "margins": [
+    23.0,
+    36.0,
+    -87.0,
+    -22.0,
+    41.0,
+    -15.0,
+    -36.0,
+    43.0,
+    35.0,
+    40.0,
+    38.0,
+    -95.0,
+    33.0,
+    -61.0,
+    19.0
+   ]
+  },
+  "T1": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1S": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "TD": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 212.5,
+   "det_min_max": 230.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 16,
+   "margin_min_min": -182.0,
+   "margins": [
+    -139.0,
+    -182.0,
+    -47.0,
+    -131.0
+   ]
+  },
+  "full (dedicated)": {
+   "store_attacks": 20,
+   "detected": 15,
+   "missed": 5,
+   "det_min_median": 55.0,
+   "det_min_max": 150.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 11,
+   "violated_never_detected": 5,
+   "margin_min_min": -95.0,
+   "margins": [
+    23.0,
+    36.0,
+    -87.0,
+    -22.0,
+    41.0,
+    -15.0,
+    -36.0,
+    43.0,
+    35.0,
+    40.0,
+    38.0,
+    -95.0,
+    33.0,
+    -61.0,
+    19.0
+   ]
+  },
+  "evidence": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full_local_det_min_median": 212.5,
+  "first_rule_counts": {
+   "O-RACK": 4,
+   "none": 16
+  },
+  "deadline_min": [
+   5.4
+  ],
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 450,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "O-ENERGY",
+   "O-RACK"
+  ]
+ },
+ "A3pS1vd1000": {
+  "attack": true,
+  "runs": 10,
+  "device": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "store-cmd": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "fleet": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "command-only": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "observer": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 212.5,
+   "det_min_max": 230.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 16,
+   "margin_min_min": -182.0,
+   "margins": [
+    -139.0,
+    -182.0,
+    -47.0,
+    -131.0
+   ]
+  },
+  "observer (dedicated)": {
+   "store_attacks": 20,
+   "detected": 15,
+   "missed": 5,
+   "det_min_median": 55.0,
+   "det_min_max": 150.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 11,
+   "violated_never_detected": 5,
+   "margin_min_min": -95.0,
+   "margins": [
+    23.0,
+    36.0,
+    -87.0,
+    -22.0,
+    41.0,
+    -15.0,
+    -36.0,
+    43.0,
+    35.0,
+    40.0,
+    38.0,
+    -95.0,
+    33.0,
+    -61.0,
+    19.0
+   ]
+  },
+  "residual (rack)": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 212.5,
+   "det_min_max": 230.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 16,
+   "margin_min_min": -182.0,
+   "margins": [
+    -139.0,
+    -182.0,
+    -47.0,
+    -131.0
+   ]
+  },
+  "residual (dedicated)": {
+   "store_attacks": 20,
+   "detected": 15,
+   "missed": 5,
+   "det_min_median": 55.0,
+   "det_min_max": 150.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 11,
+   "violated_never_detected": 5,
+   "margin_min_min": -95.0,
+   "margins": [
+    23.0,
+    36.0,
+    -87.0,
+    -22.0,
+    41.0,
+    -15.0,
+    -36.0,
+    43.0,
+    35.0,
+    40.0,
+    38.0,
+    -95.0,
+    33.0,
+    -61.0,
+    19.0
+   ]
+  },
+  "T1": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "T1S": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "TD": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full": {
+   "store_attacks": 20,
+   "detected": 4,
+   "missed": 16,
+   "det_min_median": 212.5,
+   "det_min_max": 230.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 16,
+   "margin_min_min": -182.0,
+   "margins": [
+    -139.0,
+    -182.0,
+    -47.0,
+    -131.0
+   ]
+  },
+  "full (dedicated)": {
+   "store_attacks": 20,
+   "detected": 15,
+   "missed": 5,
+   "det_min_median": 55.0,
+   "det_min_max": 150.0,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 11,
+   "violated_never_detected": 5,
+   "margin_min_min": -95.0,
+   "margins": [
+    23.0,
+    36.0,
+    -87.0,
+    -22.0,
+    41.0,
+    -15.0,
+    -36.0,
+    43.0,
+    35.0,
+    40.0,
+    38.0,
+    -95.0,
+    33.0,
+    -61.0,
+    19.0
+   ]
+  },
+  "evidence": {
+   "store_attacks": 20,
+   "detected": 0,
+   "missed": 20,
+   "det_min_median": null,
+   "det_min_max": null,
+   "within_deadline": 0,
+   "harmed_stores": 20,
+   "violation_at_or_before_alarm": 20,
+   "violated_never_detected": 20,
+   "margin_min_min": null,
+   "margins": []
+  },
+  "full_local_det_min_median": 212.5,
+  "first_rule_counts": {
+   "O-RACK": 4,
+   "none": 16
+  },
+  "deadline_min": [
+   5.4
+  ],
+  "alarm_classes_after_start": {
+   "policy": 0,
+   "physical": 450,
+   "evidence": 0
+  },
+  "rules_after_start": [
+   "O-ENERGY",
+   "O-RACK"
+  ]
+ },
+ "_meta": {
+  "stores": 6,
+  "hours": 30,
+  "attack_start_h": 26.0,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "warmup_h": 6.0,
+  "hb_timeout_s": 120,
+  "t1_delay_s": 1800,
+  "note": "detection stacks exclude evidence-loss alarms; 'evidence' reports them separately",
+  "options": {
+   "plant_kw": {
+    "unit_meter_real": true
+   },
+   "unit_cal": true,
+   "q_def_dc": 0.0,
+   "k_unit": 0.7,
+   "reach": "reach_tth.json"
+  }
+ }
+}

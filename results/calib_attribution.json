@@ -1,0 +1,2480 @@
+{
+ "_note": "Alarms that the attack did not cause (no simulation). Every attacked run is compared with the attack-free run of the same\ncondition and seed, which has the same alarms until the attack starts (checked here).\n\nAn alarm of a rule at a store at time t is attributed to the attack only if the attack-free run raises no alarm of this rule at\nthis store from ACTIVE s before the attack until t. This leaves out alarms in progress at the start of the attack and alarms that\nnormal operation would have raised by then. It is conservative, because a rule is identified per store and not per unit.\n'active only' leaves out only the rules in alarm in the ACTIVE s before the attack.\npython attribution.py -> ../results/attribution.json\n",
+ "I1": {
+  "attack_runs": 210,
+  "same_before_attack": 210,
+  "counts": {
+   "rack": {
+    "window 0 min timely": 435,
+    "window 5 min timely": 435,
+    "window 10 min timely": 435,
+    "window 30 min timely": 435,
+    "all detected": 462,
+    "all timely": 435,
+    "all deadline": 360,
+    "all deadline strict": 360,
+    "active only detected": 462,
+    "active only timely": 435,
+    "active only deadline": 360,
+    "active only deadline strict": 360,
+    "attributed detected": 462,
+    "attributed timely": 435,
+    "attributed deadline": 360,
+    "attributed deadline strict": 360
+   },
+   "unit": {
+    "window 0 min timely": 440,
+    "window 5 min timely": 440,
+    "window 10 min timely": 440,
+    "window 30 min timely": 440,
+    "all detected": 466,
+    "all timely": 440,
+    "all deadline": 369,
+    "all deadline strict": 369,
+    "active only detected": 466,
+    "active only timely": 440,
+    "active only deadline": 369,
+    "active only deadline strict": 369,
+    "attributed detected": 466,
+    "attributed timely": 440,
+    "attributed deadline": 369,
+    "attributed deadline strict": 369
+   },
+   "device": {
+    "window 0 min timely": 315,
+    "window 5 min timely": 315,
+    "window 10 min timely": 315,
+    "window 30 min timely": 315,
+    "all detected": 335,
+    "all timely": 315,
+    "all deadline": 104,
+    "all deadline strict": 104,
+    "active only detected": 335,
+    "active only timely": 315,
+    "active only deadline": 104,
+    "active only deadline strict": 104,
+    "attributed detected": 335,
+    "attributed timely": 315,
+    "attributed deadline": 104,
+    "attributed deadline strict": 104
+   },
+   "store": {
+    "window 0 min timely": 410,
+    "window 5 min timely": 410,
+    "window 10 min timely": 410,
+    "window 30 min timely": 410,
+    "all detected": 446,
+    "all timely": 410,
+    "all deadline": 329,
+    "all deadline strict": 329,
+    "active only detected": 446,
+    "active only timely": 410,
+    "active only deadline": 329,
+    "active only deadline strict": 329,
+    "attributed detected": 446,
+    "attributed timely": 410,
+    "attributed deadline": 329,
+    "attributed deadline strict": 329
+   }
+  },
+  "first_alarm_rule_active": {},
+  "normal_store_runs_with_alarm": {
+   "rack": 0,
+   "unit": 0,
+   "device": 0,
+   "store": 0
+  },
+  "scenarios_all_attributed_violation": {
+   "rack": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     1,
+     1,
+     2
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     13,
+     13,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     12,
+     12,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "unit": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     1,
+     1,
+     2
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     18,
+     18,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     12,
+     12,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "device": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     0,
+     0,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     2
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     0,
+     0,
+     10
+    ],
+    "A2c6": [
+     0,
+     0,
+     10
+    ],
+    "A2cK": [
+     0,
+     0,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     13,
+     13,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     12,
+     12,
+     20
+    ],
+    "A4c": [
+     0,
+     0,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     0,
+     0,
+     9
+    ]
+   },
+   "store": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     1,
+     1,
+     2
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     0,
+     0,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   }
+  }
+ },
+ "I2": {
+  "attack_runs": 210,
+  "same_before_attack": 210,
+  "counts": {
+   "rack": {
+    "window 0 min timely": 423,
+    "window 5 min timely": 423,
+    "window 10 min timely": 423,
+    "window 30 min timely": 423,
+    "all detected": 463,
+    "all timely": 423,
+    "all deadline": 354,
+    "all deadline strict": 354,
+    "active only detected": 463,
+    "active only timely": 423,
+    "active only deadline": 354,
+    "active only deadline strict": 354,
+    "attributed detected": 463,
+    "attributed timely": 423,
+    "attributed deadline": 354,
+    "attributed deadline strict": 354
+   },
+   "unit": {
+    "window 0 min timely": 439,
+    "window 5 min timely": 439,
+    "window 10 min timely": 439,
+    "window 30 min timely": 439,
+    "all detected": 482,
+    "all timely": 439,
+    "all deadline": 354,
+    "all deadline strict": 354,
+    "active only detected": 482,
+    "active only timely": 439,
+    "active only deadline": 354,
+    "active only deadline strict": 354,
+    "attributed detected": 482,
+    "attributed timely": 439,
+    "attributed deadline": 354,
+    "attributed deadline strict": 354
+   },
+   "device": {
+    "window 0 min timely": 255,
+    "window 5 min timely": 255,
+    "window 10 min timely": 255,
+    "window 30 min timely": 255,
+    "all detected": 296,
+    "all timely": 255,
+    "all deadline": 90,
+    "all deadline strict": 90,
+    "active only detected": 296,
+    "active only timely": 255,
+    "active only deadline": 90,
+    "active only deadline strict": 90,
+    "attributed detected": 296,
+    "attributed timely": 255,
+    "attributed deadline": 90,
+    "attributed deadline strict": 90
+   },
+   "store": {
+    "window 0 min timely": 412,
+    "window 5 min timely": 412,
+    "window 10 min timely": 412,
+    "window 30 min timely": 412,
+    "all detected": 453,
+    "all timely": 412,
+    "all deadline": 329,
+    "all deadline strict": 329,
+    "active only detected": 453,
+    "active only timely": 412,
+    "active only deadline": 329,
+    "active only deadline strict": 329,
+    "attributed detected": 453,
+    "attributed timely": 412,
+    "attributed deadline": 329,
+    "attributed deadline strict": 329
+   }
+  },
+  "first_alarm_rule_active": {},
+  "normal_store_runs_with_alarm": {
+   "rack": 0,
+   "unit": 0,
+   "device": 0,
+   "store": 0
+  },
+  "scenarios_all_attributed_violation": {
+   "rack": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     4,
+     4,
+     12
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     6,
+     6,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     19,
+     19,
+     20
+    ],
+    "A3pR": [
+     5,
+     5,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "unit": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     4,
+     4,
+     12
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     17,
+     17,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     11,
+     11,
+     20
+    ],
+    "A3pR": [
+     18,
+     18,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "device": {
+    "A1": [
+     55,
+     55,
+     60
+    ],
+    "A1r": [
+     0,
+     0,
+     60
+    ],
+    "A1s": [
+     7,
+     7,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     12
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     0,
+     0,
+     10
+    ],
+    "A2c6": [
+     0,
+     0,
+     10
+    ],
+    "A2cK": [
+     0,
+     0,
+     10
+    ],
+    "A3": [
+     19,
+     19,
+     20
+    ],
+    "A3n": [
+     9,
+     9,
+     20
+    ],
+    "A3n1": [
+     6,
+     6,
+     20
+    ],
+    "A3m": [
+     14,
+     14,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     5,
+     5,
+     20
+    ],
+    "A3pR": [
+     5,
+     5,
+     20
+    ],
+    "A4c": [
+     0,
+     0,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     55,
+     55,
+     60
+    ],
+    "A6": [
+     0,
+     0,
+     9
+    ]
+   },
+   "store": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     4,
+     4,
+     12
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     0,
+     0,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     19,
+     19,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   }
+  }
+ },
+ "I3": {
+  "attack_runs": 210,
+  "same_before_attack": 210,
+  "counts": {
+   "rack": {
+    "window 0 min timely": 407,
+    "window 5 min timely": 407,
+    "window 10 min timely": 407,
+    "window 30 min timely": 407,
+    "all detected": 433,
+    "all timely": 407,
+    "all deadline": 386,
+    "all deadline strict": 386,
+    "active only detected": 433,
+    "active only timely": 407,
+    "active only deadline": 386,
+    "active only deadline strict": 386,
+    "attributed detected": 433,
+    "attributed timely": 407,
+    "attributed deadline": 386,
+    "attributed deadline strict": 386
+   },
+   "unit": {
+    "window 0 min timely": 377,
+    "window 5 min timely": 377,
+    "window 10 min timely": 377,
+    "window 30 min timely": 377,
+    "all detected": 403,
+    "all timely": 377,
+    "all deadline": 367,
+    "all deadline strict": 367,
+    "active only detected": 403,
+    "active only timely": 377,
+    "active only deadline": 367,
+    "active only deadline strict": 367,
+    "attributed detected": 403,
+    "attributed timely": 377,
+    "attributed deadline": 367,
+    "attributed deadline strict": 367
+   },
+   "device": {
+    "window 0 min timely": 261,
+    "window 5 min timely": 261,
+    "window 10 min timely": 261,
+    "window 30 min timely": 261,
+    "all detected": 281,
+    "all timely": 261,
+    "all deadline": 120,
+    "all deadline strict": 120,
+    "active only detected": 281,
+    "active only timely": 261,
+    "active only deadline": 120,
+    "active only deadline strict": 120,
+    "attributed detected": 281,
+    "attributed timely": 261,
+    "attributed deadline": 120,
+    "attributed deadline strict": 120
+   },
+   "store": {
+    "window 0 min timely": 406,
+    "window 5 min timely": 406,
+    "window 10 min timely": 406,
+    "window 30 min timely": 406,
+    "all detected": 432,
+    "all timely": 406,
+    "all deadline": 376,
+    "all deadline strict": 376,
+    "active only detected": 432,
+    "active only timely": 406,
+    "active only deadline": 376,
+    "active only deadline strict": 376,
+    "attributed detected": 432,
+    "attributed timely": 406,
+    "attributed deadline": 376,
+    "attributed deadline strict": 376
+   }
+  },
+  "first_alarm_rule_active": {},
+  "normal_store_runs_with_alarm": {
+   "rack": 0,
+   "unit": 0,
+   "device": 0,
+   "store": 0
+  },
+  "scenarios_all_attributed_violation": {
+   "rack": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     1
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     1,
+     1,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     6,
+     6,
+     6
+    ]
+   },
+   "unit": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     1
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     10,
+     10,
+     20
+    ],
+    "A3n1": [
+     1,
+     1,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     0,
+     0,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     6,
+     6,
+     6
+    ]
+   },
+   "device": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     0,
+     0,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     1
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     0,
+     0,
+     10
+    ],
+    "A2c6": [
+     0,
+     0,
+     10
+    ],
+    "A2cK": [
+     0,
+     0,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     10,
+     10,
+     20
+    ],
+    "A3n1": [
+     1,
+     1,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     0,
+     0,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     0,
+     0,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     0,
+     0,
+     6
+    ]
+   },
+   "store": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     1
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     0,
+     0,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     6,
+     6,
+     6
+    ]
+   }
+  }
+ },
+ "I4": {
+  "attack_runs": 210,
+  "same_before_attack": 210,
+  "counts": {
+   "rack": {
+    "window 0 min timely": 383,
+    "window 5 min timely": 383,
+    "window 10 min timely": 383,
+    "window 30 min timely": 383,
+    "all detected": 437,
+    "all timely": 399,
+    "all deadline": 358,
+    "all deadline strict": 358,
+    "active only detected": 420,
+    "active only timely": 387,
+    "active only deadline": 331,
+    "active only deadline strict": 331,
+    "attributed detected": 415,
+    "attributed timely": 383,
+    "attributed deadline": 331,
+    "attributed deadline strict": 331
+   },
+   "unit": {
+    "window 0 min timely": 440,
+    "window 5 min timely": 440,
+    "window 10 min timely": 440,
+    "window 30 min timely": 440,
+    "all detected": 463,
+    "all timely": 440,
+    "all deadline": 331,
+    "all deadline strict": 331,
+    "active only detected": 463,
+    "active only timely": 440,
+    "active only deadline": 331,
+    "active only deadline strict": 331,
+    "attributed detected": 463,
+    "attributed timely": 440,
+    "attributed deadline": 331,
+    "attributed deadline strict": 331
+   },
+   "device": {
+    "window 0 min timely": 262,
+    "window 5 min timely": 262,
+    "window 10 min timely": 262,
+    "window 30 min timely": 262,
+    "all detected": 288,
+    "all timely": 262,
+    "all deadline": 73,
+    "all deadline strict": 73,
+    "active only detected": 288,
+    "active only timely": 262,
+    "active only deadline": 73,
+    "active only deadline strict": 73,
+    "attributed detected": 288,
+    "attributed timely": 262,
+    "attributed deadline": 73,
+    "attributed deadline strict": 73
+   },
+   "store": {
+    "window 0 min timely": 329,
+    "window 5 min timely": 329,
+    "window 10 min timely": 329,
+    "window 30 min timely": 329,
+    "all detected": 390,
+    "all timely": 354,
+    "all deadline": 358,
+    "all deadline strict": 358,
+    "active only detected": 364,
+    "active only timely": 335,
+    "active only deadline": 331,
+    "active only deadline strict": 331,
+    "attributed detected": 357,
+    "attributed timely": 329,
+    "attributed deadline": 331,
+    "attributed deadline strict": 331
+   }
+  },
+  "first_alarm_rule_active": {
+   "O-RACK": 46
+  },
+  "normal_store_runs_with_alarm": {
+   "rack": 34,
+   "unit": 0,
+   "device": 0,
+   "store": 34
+  },
+  "scenarios_all_attributed_violation": {
+   "rack": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     1,
+     0,
+     14
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     6,
+     2,
+     20
+    ],
+    "A3n1": [
+     5,
+     1,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     14,
+     11,
+     20
+    ],
+    "A3pR": [
+     4,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "unit": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     14
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     20,
+     20,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     11,
+     11,
+     20
+    ],
+    "A3pR": [
+     20,
+     20,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "device": {
+    "A1": [
+     59,
+     59,
+     60
+    ],
+    "A1r": [
+     0,
+     0,
+     60
+    ],
+    "A1s": [
+     9,
+     9,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     14
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     0,
+     0,
+     10
+    ],
+    "A2c6": [
+     0,
+     0,
+     10
+    ],
+    "A2cK": [
+     0,
+     0,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     2,
+     2,
+     20
+    ],
+    "A3n1": [
+     1,
+     1,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     11,
+     11,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     0,
+     0,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     0,
+     0,
+     9
+    ]
+   },
+   "store": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     1,
+     0,
+     14
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     4,
+     0,
+     20
+    ],
+    "A3n": [
+     4,
+     0,
+     20
+    ],
+    "A3n1": [
+     4,
+     0,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     4,
+     0,
+     20
+    ],
+    "A3p": [
+     4,
+     0,
+     20
+    ],
+    "A3pR": [
+     4,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   }
+  }
+ },
+ "dist26": {
+  "attack_runs": 210,
+  "same_before_attack": 210,
+  "counts": {
+   "rack": {
+    "window 0 min timely": 421,
+    "window 5 min timely": 421,
+    "window 10 min timely": 421,
+    "window 30 min timely": 421,
+    "all detected": 450,
+    "all timely": 421,
+    "all deadline": 354,
+    "all deadline strict": 354,
+    "active only detected": 450,
+    "active only timely": 421,
+    "active only deadline": 354,
+    "active only deadline strict": 354,
+    "attributed detected": 450,
+    "attributed timely": 421,
+    "attributed deadline": 354,
+    "attributed deadline strict": 354
+   },
+   "unit": {
+    "window 0 min timely": 430,
+    "window 5 min timely": 430,
+    "window 10 min timely": 430,
+    "window 30 min timely": 430,
+    "all detected": 470,
+    "all timely": 430,
+    "all deadline": 364,
+    "all deadline strict": 364,
+    "active only detected": 470,
+    "active only timely": 430,
+    "active only deadline": 364,
+    "active only deadline strict": 364,
+    "attributed detected": 470,
+    "attributed timely": 430,
+    "attributed deadline": 364,
+    "attributed deadline strict": 364
+   },
+   "device": {
+    "window 0 min timely": 274,
+    "window 5 min timely": 274,
+    "window 10 min timely": 274,
+    "window 30 min timely": 274,
+    "all detected": 298,
+    "all timely": 274,
+    "all deadline": 97,
+    "all deadline strict": 97,
+    "active only detected": 298,
+    "active only timely": 274,
+    "active only deadline": 97,
+    "active only deadline strict": 97,
+    "attributed detected": 298,
+    "attributed timely": 274,
+    "attributed deadline": 97,
+    "attributed deadline strict": 97
+   },
+   "store": {
+    "window 0 min timely": 409,
+    "window 5 min timely": 409,
+    "window 10 min timely": 409,
+    "window 30 min timely": 409,
+    "all detected": 440,
+    "all timely": 409,
+    "all deadline": 327,
+    "all deadline strict": 327,
+    "active only detected": 440,
+    "active only timely": 409,
+    "active only deadline": 327,
+    "active only deadline strict": 327,
+    "attributed detected": 440,
+    "attributed timely": 409,
+    "attributed deadline": 327,
+    "attributed deadline strict": 327
+   }
+  },
+  "first_alarm_rule_active": {},
+  "normal_store_runs_with_alarm": {
+   "rack": 0,
+   "unit": 0,
+   "device": 0,
+   "store": 0
+  },
+  "scenarios_all_attributed_violation": {
+   "rack": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     4
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     9,
+     9,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     3,
+     3,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "unit": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     4
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     16,
+     16,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     10,
+     10,
+     20
+    ],
+    "A3pR": [
+     15,
+     15,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   },
+   "device": {
+    "A1": [
+     59,
+     59,
+     60
+    ],
+    "A1r": [
+     0,
+     0,
+     60
+    ],
+    "A1s": [
+     9,
+     9,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     4
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     0,
+     0,
+     10
+    ],
+    "A2c6": [
+     0,
+     0,
+     10
+    ],
+    "A2cK": [
+     0,
+     0,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     13,
+     13,
+     20
+    ],
+    "A3n1": [
+     9,
+     9,
+     20
+    ],
+    "A3m": [
+     19,
+     19,
+     20
+    ],
+    "A3r": [
+     19,
+     19,
+     20
+    ],
+    "A3p": [
+     3,
+     3,
+     20
+    ],
+    "A3pR": [
+     3,
+     3,
+     20
+    ],
+    "A4c": [
+     0,
+     0,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     0,
+     0,
+     9
+    ]
+   },
+   "store": {
+    "A1": [
+     60,
+     60,
+     60
+    ],
+    "A1r": [
+     60,
+     60,
+     60
+    ],
+    "A1s": [
+     10,
+     10,
+     10
+    ],
+    "A2a": [
+     0,
+     0,
+     4
+    ],
+    "A2b": [
+     60,
+     60,
+     60
+    ],
+    "A2c3": [
+     10,
+     10,
+     10
+    ],
+    "A2c6": [
+     10,
+     10,
+     10
+    ],
+    "A2cK": [
+     10,
+     10,
+     10
+    ],
+    "A3": [
+     20,
+     20,
+     20
+    ],
+    "A3n": [
+     20,
+     20,
+     20
+    ],
+    "A3n1": [
+     0,
+     0,
+     20
+    ],
+    "A3m": [
+     20,
+     20,
+     20
+    ],
+    "A3r": [
+     20,
+     20,
+     20
+    ],
+    "A3p": [
+     20,
+     20,
+     20
+    ],
+    "A3pR": [
+     0,
+     0,
+     20
+    ],
+    "A4c": [
+     20,
+     20,
+     20
+    ],
+    "A4g": [
+     0,
+     0,
+     20
+    ],
+    "A4w": [
+     0,
+     0,
+     20
+    ],
+    "A5": [
+     60,
+     60,
+     60
+    ],
+    "A6": [
+     9,
+     9,
+     9
+    ]
+   }
+  }
+ }
+}

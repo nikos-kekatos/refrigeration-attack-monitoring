@@ -1,0 +1,28 @@
+{
+ "0.05": {
+  "max_cusum": 3.113,
+  "alarm_blocks": 501
+ },
+ "0.1": {
+  "max_cusum": 0.104,
+  "alarm_blocks": 0
+ },
+ "0.15": {
+  "max_cusum": 0.029,
+  "alarm_blocks": 0
+ },
+ "0.2": {
+  "max_cusum": 0.0,
+  "alarm_blocks": 0
+ },
+ "0.3": {
+  "max_cusum": 0.0,
+  "alarm_blocks": 0
+ },
+ "0.5": {
+  "max_cusum": 0.0,
+  "alarm_blocks": 0
+ },
+ "_chosen_K": 0.15,
+ "_note": "H = 1.0; seeds 11-13; 6 stores x 2 racks x 30 h; residual blocks of 5 min after the 6-12 h calibration"
+}

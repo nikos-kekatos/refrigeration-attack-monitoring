@@ -1,0 +1,6225 @@
+{
+ "I1": {
+  "runs": 300,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 491,
+    "detected": 462,
+    "timely": 435,
+    "deadline": 361,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 491,
+    "detected": 472,
+    "timely": 450,
+    "deadline": 374,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 491,
+    "detected": 446,
+    "timely": 410,
+    "deadline": 329,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 491,
+    "detected": 457,
+    "timely": 435,
+    "deadline": 357,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 491,
+    "detected": 426,
+    "timely": 331,
+    "deadline": 221,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 491,
+    "detected": 300,
+    "timely": 132,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 491,
+    "detected": 335,
+    "timely": 315,
+    "deadline": 105,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 491,
+    "detected": 446,
+    "timely": 410,
+    "deadline": 329,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 20.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 23.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 2,
+     "detected": 2,
+     "timely": 1,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 32.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 36.3
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 17,
+     "timely": 13,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -67.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 35.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 106.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 13,
+     "timely": 12,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -22.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -83.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 100.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 20.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 23.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 2,
+     "detected": 2,
+     "timely": 1,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 32.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 36.3
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.3
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 35.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 17,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 106.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 23.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -83.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 100.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 20.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 23.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 2,
+     "detected": 2,
+     "timely": 1,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 32.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 36.3
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 13,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -140.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 35.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 98.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 1,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -22.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 37.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -83.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 100.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {
+   "A4cv": {
+    "runs": 10,
+    "runs_with_alarm": 3,
+    "store_runs_with_alarm": 3,
+    "store_runs_by_rule": {
+     "D2": 3
+    },
+    "violations": 0
+   },
+   "B1": {
+    "runs": 10,
+    "runs_with_alarm": 0,
+    "store_runs_with_alarm": 0,
+    "store_runs_by_rule": {},
+    "violations": 0
+   },
+   "B2": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 10,
+    "store_runs_by_rule": {
+     "D2": 10
+    },
+    "violations": 0
+   },
+   "B3": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 10,
+    "store_runs_by_rule": {
+     "D2": 10,
+     "O-UNSAT": 10
+    },
+    "violations": 10
+   },
+   "B4": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 17,
+    "store_runs_by_rule": {
+     "F1": 10,
+     "D4": 7
+    },
+    "violations": 0
+   },
+   "B5": {
+    "runs": 10,
+    "runs_with_alarm": 0,
+    "store_runs_with_alarm": 0,
+    "store_runs_by_rule": {},
+    "violations": 0
+   },
+   "B6": {
+    "runs": 10,
+    "runs_with_alarm": 0,
+    "store_runs_with_alarm": 0,
+    "store_runs_by_rule": {},
+    "violations": 0
+   },
+   "B7": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 10,
+    "store_runs_by_rule": {
+     "D2": 10
+    },
+    "violations": 0
+   },
+   "N0": {
+    "runs": 10,
+    "runs_with_alarm": 0,
+    "store_runs_with_alarm": 0,
+    "store_runs_by_rule": {},
+    "violations": 0
+   }
+  },
+  "normal": {
+   "full": 0,
+   "full (dedicated)": 0,
+   "full without D2": 0,
+   "full without O-RACK": 0,
+   "observer": 0,
+   "T1": 0,
+   "device": 0,
+   "store": 0
+  },
+  "shortest_deadline": 5.4
+ },
+ "I2": {
+  "runs": 300,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 501,
+    "detected": 471,
+    "timely": 435,
+    "deadline": 353,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 501,
+    "detected": 482,
+    "timely": 453,
+    "deadline": 353,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 501,
+    "detected": 459,
+    "timely": 413,
+    "deadline": 329,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 501,
+    "detected": 464,
+    "timely": 434,
+    "deadline": 353,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 501,
+    "detected": 439,
+    "timely": 342,
+    "deadline": 237,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 501,
+    "detected": 300,
+    "timely": 24,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 501,
+    "detected": 332,
+    "timely": 297,
+    "deadline": 89,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 501,
+    "detected": 459,
+    "timely": 413,
+    "deadline": 329,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 12,
+     "detected": 12,
+     "timely": 4,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.7
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.7
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 19,
+     "timely": 13,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -123.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 70.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -52.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -103.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 86.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 12,
+     "detected": 12,
+     "timely": 4,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.7
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.7
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 1.8
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 12.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 59.7
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -103.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 86.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 12,
+     "detected": 12,
+     "timely": 4,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.7
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.7
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 16,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -123.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 11.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 1,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -52.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -103.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 86.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {
+   "A4cv": {
+    "runs": 10,
+    "runs_with_alarm": 8,
+    "store_runs_with_alarm": 14,
+    "store_runs_by_rule": {
+     "D2": 14
+    },
+    "violations": 0
+   },
+   "B1": {
+    "runs": 10,
+    "runs_with_alarm": 7,
+    "store_runs_with_alarm": 11,
+    "store_runs_by_rule": {
+     "D2": 11
+    },
+    "violations": 0
+   },
+   "B2": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 21,
+    "store_runs_by_rule": {
+     "D2": 21,
+     "O-UNSAT": 3
+    },
+    "violations": 3
+   },
+   "B3": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 21,
+    "store_runs_by_rule": {
+     "D2": 21,
+     "O-UNSAT": 10
+    },
+    "violations": 10
+   },
+   "B4": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 26,
+    "store_runs_by_rule": {
+     "D2": 11,
+     "F1": 10,
+     "D4": 7
+    },
+    "violations": 0
+   },
+   "B5": {
+    "runs": 10,
+    "runs_with_alarm": 7,
+    "store_runs_with_alarm": 11,
+    "store_runs_by_rule": {
+     "D2": 11
+    },
+    "violations": 0
+   },
+   "B6": {
+    "runs": 10,
+    "runs_with_alarm": 7,
+    "store_runs_with_alarm": 11,
+    "store_runs_by_rule": {
+     "D2": 11
+    },
+    "violations": 0
+   },
+   "B7": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 21,
+    "store_runs_by_rule": {
+     "D2": 21
+    },
+    "violations": 3
+   },
+   "N0": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 27,
+    "store_runs_by_rule": {
+     "D2": 27
+    },
+    "violations": 0
+   }
+  },
+  "normal": {
+   "full": 27,
+   "full (dedicated)": 27,
+   "full without D2": 0,
+   "full without O-RACK": 27,
+   "observer": 0,
+   "T1": 0,
+   "device": 27,
+   "store": 0
+  },
+  "shortest_deadline": 3.9
+ },
+ "I2u": {
+  "runs": 300,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 501,
+    "detected": 471,
+    "timely": 442,
+    "deadline": 353,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 501,
+    "detected": 539,
+    "timely": 458,
+    "deadline": 375,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 501,
+    "detected": 461,
+    "timely": 417,
+    "deadline": 328,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 501,
+    "detected": 460,
+    "timely": 438,
+    "deadline": 353,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 501,
+    "detected": 441,
+    "timely": 337,
+    "deadline": 228,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 501,
+    "detected": 300,
+    "timely": 24,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 501,
+    "detected": 340,
+    "timely": 305,
+    "deadline": 90,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 501,
+    "detected": 461,
+    "timely": 417,
+    "deadline": 328,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 12,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.7
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.7
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 16,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -93.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 80.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 19,
+     "timely": 17,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -29.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -103.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 86.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 12,
+     "detected": 59,
+     "timely": 9,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -37.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.7
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.7
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 3.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 12.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 75.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 58.7
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -103.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 86.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 10,
+     "timely": 0,
+     "deadline": 2,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.2
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 12,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.7
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.7
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 8,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -93.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 41.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 9,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -60.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -103.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 86.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {
+   "A4cv": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 14,
+     "O-ENERGY": 59
+    },
+    "violations": 0
+   },
+   "B1": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 11,
+     "O-ENERGY": 60
+    },
+    "violations": 0
+   },
+   "B2": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 21,
+     "O-ENERGY": 60,
+     "O-UNSAT": 1
+    },
+    "violations": 3
+   },
+   "B3": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 21,
+     "O-ENERGY": 60,
+     "O-UNSAT": 10
+    },
+    "violations": 10
+   },
+   "B4": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 70,
+    "store_runs_by_rule": {
+     "D2": 11,
+     "O-ENERGY": 60,
+     "F1": 10,
+     "D4": 7
+    },
+    "violations": 0
+   },
+   "B5": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 11,
+     "O-ENERGY": 60
+    },
+    "violations": 0
+   },
+   "B6": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 11,
+     "O-ENERGY": 60
+    },
+    "violations": 0
+   },
+   "B7": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 21,
+     "O-ENERGY": 60
+    },
+    "violations": 3
+   },
+   "N0": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 27,
+     "O-ENERGY": 60
+    },
+    "violations": 0
+   }
+  },
+  "normal": {
+   "full": 27,
+   "full (dedicated)": 60,
+   "full without D2": 0,
+   "full without O-RACK": 27,
+   "observer": 0,
+   "T1": 0,
+   "device": 27,
+   "store": 0
+  },
+  "shortest_deadline": 3.9
+ },
+ "I3": {
+  "runs": 300,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 486,
+    "detected": 475,
+    "timely": 434,
+    "deadline": 420,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 486,
+    "detected": 525,
+    "timely": 445,
+    "deadline": 428,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 486,
+    "detected": 432,
+    "timely": 405,
+    "deadline": 382,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 486,
+    "detected": 473,
+    "timely": 432,
+    "deadline": 417,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 486,
+    "detected": 412,
+    "timely": 334,
+    "deadline": 288,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 486,
+    "detected": 300,
+    "timely": 215,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 486,
+    "detected": 390,
+    "timely": 347,
+    "deadline": 210,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 486,
+    "detected": 432,
+    "timely": 405,
+    "deadline": 382,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 42.3
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 50.3
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 61.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 1,
+     "detected": 3,
+     "timely": 0,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 43.3
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 65.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 64.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 64.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.2
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.8
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 17,
+     "timely": 15,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -176.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 43.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 34.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 19,
+     "detected": 20,
+     "timely": 19,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 87.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 16,
+     "timely": 14,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -156.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 44.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -76.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 6,
+     "detected": 10,
+     "timely": 6,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 75.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 9,
+     "timely": 0,
+     "deadline": 5,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 42.3
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 50.3
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 61.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 1,
+     "detected": 45,
+     "timely": 0,
+     "deadline": 2,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 43.3
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 65.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 64.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 64.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.2
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.8
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 11,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 11.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 43.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 34.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 19,
+     "detected": 20,
+     "timely": 19,
+     "deadline": 11,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 162.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 44.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -76.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 6,
+     "detected": 10,
+     "timely": 6,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 75.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 10,
+     "timely": 0,
+     "deadline": 5,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 42.3
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 50.3
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 61.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 1,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 43.3
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 65.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 64.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 64.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 34.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 34.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 43.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 12,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 34.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 19,
+     "detected": 20,
+     "timely": 19,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 67.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 44.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -76.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 6,
+     "detected": 10,
+     "timely": 6,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 75.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {
+   "A4cv": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 51,
+    "store_runs_by_rule": {
+     "D2": 41,
+     "O-ENERGY": 28
+    },
+    "violations": 0
+   },
+   "B1": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 53,
+    "store_runs_by_rule": {
+     "D2": 42,
+     "O-PUNSAT": 10,
+     "O-ENERGY": 30,
+     "D4": 1
+    },
+    "violations": 0
+   },
+   "B2": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 53,
+    "store_runs_by_rule": {
+     "D2": 43,
+     "O-ENERGY": 29
+    },
+    "violations": 0
+   },
+   "B3": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 53,
+    "store_runs_by_rule": {
+     "D2": 43,
+     "O-ENERGY": 30,
+     "O-UNSAT": 10
+    },
+    "violations": 10
+   },
+   "B4": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 67,
+    "store_runs_by_rule": {
+     "D2": 42,
+     "O-PUNSAT": 39,
+     "F1": 10,
+     "D4": 8,
+     "O-ENERGY": 30
+    },
+    "violations": 0
+   },
+   "B5": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 52,
+    "store_runs_by_rule": {
+     "D2": 42,
+     "O-ENERGY": 30
+    },
+    "violations": 0
+   },
+   "B6": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 53,
+    "store_runs_by_rule": {
+     "D2": 42,
+     "O-PUNSAT": 10,
+     "O-ENERGY": 30,
+     "D4": 1
+    },
+    "violations": 0
+   },
+   "B7": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 53,
+    "store_runs_by_rule": {
+     "D2": 43,
+     "O-ENERGY": 27
+    },
+    "violations": 0
+   },
+   "N0": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 60,
+    "store_runs_by_rule": {
+     "D2": 55,
+     "O-ENERGY": 58
+    },
+    "violations": 0
+   }
+  },
+  "normal": {
+   "full": 55,
+   "full (dedicated)": 60,
+   "full without D2": 0,
+   "full without O-RACK": 55,
+   "observer": 0,
+   "T1": 0,
+   "device": 55,
+   "store": 0
+  },
+  "shortest_deadline": 11.3
+ },
+ "I4": {
+  "runs": 300,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 503,
+    "detected": 472,
+    "timely": 422,
+    "deadline": 372,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 503,
+    "detected": 462,
+    "timely": 429,
+    "deadline": 331,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 503,
+    "detected": 471,
+    "timely": 420,
+    "deadline": 372,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 503,
+    "detected": 411,
+    "timely": 384,
+    "deadline": 326,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 503,
+    "detected": 455,
+    "timely": 359,
+    "deadline": 285,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 503,
+    "detected": 300,
+    "timely": 68,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 503,
+    "detected": 289,
+    "timely": 263,
+    "deadline": 73,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 503,
+    "detected": 471,
+    "timely": 420,
+    "deadline": 372,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 14,
+     "detected": 17,
+     "timely": 1,
+     "deadline": 12,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -6.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 16,
+     "timely": 6,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -166.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.3
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 46.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 6,
+     "timely": 6,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 100.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -93.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 101.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 3,
+     "timely": 0,
+     "deadline": 3,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 14,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -6.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 12.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 12.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 3.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.8
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 11,
+     "timely": 11,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 41.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 19,
+     "timely": 9,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -61.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -93.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 101.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 18.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 14,
+     "detected": 17,
+     "timely": 1,
+     "deadline": 12,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -6.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 16.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 16,
+     "timely": 5,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -166.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 14.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 46.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 5,
+     "timely": 5,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 100.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -93.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 101.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 3,
+     "timely": 0,
+     "deadline": 3,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {
+   "A4cv": {
+    "runs": 10,
+    "runs_with_alarm": 7,
+    "store_runs_with_alarm": 12,
+    "store_runs_by_rule": {
+     "O-RACK": 10,
+     "D2": 2
+    },
+    "violations": 0
+   },
+   "B1": {
+    "runs": 10,
+    "runs_with_alarm": 6,
+    "store_runs_with_alarm": 10,
+    "store_runs_by_rule": {
+     "O-RACK": 10
+    },
+    "violations": 0
+   },
+   "B2": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 16,
+    "store_runs_by_rule": {
+     "D2": 8,
+     "O-RACK": 10
+    },
+    "violations": 1
+   },
+   "B3": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 17,
+    "store_runs_by_rule": {
+     "D2": 10,
+     "O-UNSAT": 10,
+     "O-RACK": 10
+    },
+    "violations": 10
+   },
+   "B4": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 27,
+    "store_runs_by_rule": {
+     "F1": 10,
+     "D4": 7,
+     "O-RACK": 10
+    },
+    "violations": 0
+   },
+   "B5": {
+    "runs": 10,
+    "runs_with_alarm": 6,
+    "store_runs_with_alarm": 10,
+    "store_runs_by_rule": {
+     "O-RACK": 10
+    },
+    "violations": 0
+   },
+   "B6": {
+    "runs": 10,
+    "runs_with_alarm": 6,
+    "store_runs_with_alarm": 10,
+    "store_runs_by_rule": {
+     "O-RACK": 10
+    },
+    "violations": 0
+   },
+   "B7": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 17,
+    "store_runs_by_rule": {
+     "D2": 10,
+     "O-RACK": 11
+    },
+    "violations": 3
+   },
+   "N0": {
+    "runs": 10,
+    "runs_with_alarm": 6,
+    "store_runs_with_alarm": 13,
+    "store_runs_by_rule": {
+     "O-RACK": 13
+    },
+    "violations": 0
+   }
+  },
+  "normal": {
+   "full": 13,
+   "full (dedicated)": 0,
+   "full without D2": 13,
+   "full without O-RACK": 0,
+   "observer": 13,
+   "T1": 0,
+   "device": 0,
+   "store": 13
+  },
+  "shortest_deadline": 6.9
+ },
+ "onset": {
+  "runs": 210,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 494,
+    "detected": 462,
+    "timely": 429,
+    "deadline": 336,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 494,
+    "detected": 475,
+    "timely": 449,
+    "deadline": 350,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 494,
+    "detected": 447,
+    "timely": 409,
+    "deadline": 325,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 494,
+    "detected": 455,
+    "timely": 429,
+    "deadline": 335,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 494,
+    "detected": 427,
+    "timely": 334,
+    "deadline": 214,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 494,
+    "detected": 300,
+    "timely": 121,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 494,
+    "detected": 330,
+    "timely": 310,
+    "deadline": 77,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 494,
+    "detected": 447,
+    "timely": 409,
+    "deadline": 325,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.0
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 5,
+     "detected": 5,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.7
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.7
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 18,
+     "timely": 12,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -96.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 38.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.8
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 120.2
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 9,
+     "timely": 8,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -47.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -81.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 60.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.0
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 5,
+     "detected": 5,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.7
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.7
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 2.3
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 38.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 15,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 34.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 120.2
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 23.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -81.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 60.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.0
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 5,
+     "detected": 5,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 22.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 29.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 11,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -200.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 38.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 1,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 106.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 1,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -47.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -81.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 60.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {},
+  "normal": {
+   "full": null,
+   "full (dedicated)": null,
+   "full without D2": null,
+   "full without O-RACK": null,
+   "observer": null,
+   "T1": null,
+   "device": null,
+   "store": null
+  },
+  "shortest_deadline": 5.4
+ },
+ "dist26": {
+  "runs": 220,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 493,
+    "detected": 470,
+    "timely": 441,
+    "deadline": 375,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 493,
+    "detected": 475,
+    "timely": 449,
+    "deadline": 385,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 493,
+    "detected": 454,
+    "timely": 412,
+    "deadline": 328,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 493,
+    "detected": 467,
+    "timely": 441,
+    "deadline": 371,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 493,
+    "detected": 434,
+    "timely": 341,
+    "deadline": 215,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 493,
+    "detected": 300,
+    "timely": 124,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 493,
+    "detected": 352,
+    "timely": 325,
+    "deadline": 122,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 493,
+    "detected": 454,
+    "timely": 412,
+    "deadline": 328,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 4,
+     "detected": 3,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -2.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 25.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 11,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 11,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 19,
+     "timely": 17,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -115.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 10.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 6,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 116.8
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 16,
+     "timely": 15,
+     "deadline": 6,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -47.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -94.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 102.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 4,
+     "detected": 3,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -2.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 25.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 11,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 11,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 7.7
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 18,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 6,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 116.8
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 6,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 57.5
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -94.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 102.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.5
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.4
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 4,
+     "detected": 3,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -2.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 17.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 7,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 9,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 25.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 15.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 16,
+     "timely": 3,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -169.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 4,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 10.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 93.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 5,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -47.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -94.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 26.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 102.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {
+   "N0": {
+    "runs": 10,
+    "runs_with_alarm": 10,
+    "store_runs_with_alarm": 27,
+    "store_runs_by_rule": {
+     "D2": 27
+    },
+    "violations": 0
+   }
+  },
+  "normal": {
+   "full": 27,
+   "full (dedicated)": 27,
+   "full without D2": 0,
+   "full without O-RACK": 27,
+   "observer": 0,
+   "T1": 0,
+   "device": 27,
+   "store": 0
+  },
+  "shortest_deadline": 5.4
+ },
+ "onset_dist": {
+  "runs": 210,
+  "stacks": {
+   "full": {
+    "n": 560,
+    "violation": 495,
+    "detected": 467,
+    "timely": 434,
+    "deadline": 344,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full (dedicated)": {
+    "n": 560,
+    "violation": 495,
+    "detected": 477,
+    "timely": 450,
+    "deadline": 356,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without D2": {
+    "n": 560,
+    "violation": 495,
+    "detected": 450,
+    "timely": 412,
+    "deadline": 326,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "full without O-RACK": {
+    "n": 560,
+    "violation": 495,
+    "detected": 459,
+    "timely": 432,
+    "deadline": 342,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "observer": {
+    "n": 560,
+    "violation": 495,
+    "detected": 430,
+    "timely": 336,
+    "deadline": 215,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "T1": {
+    "n": 560,
+    "violation": 495,
+    "detected": 300,
+    "timely": 128,
+    "deadline": 0,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "device": {
+    "n": 560,
+    "violation": 495,
+    "detected": 333,
+    "timely": 312,
+    "deadline": 86,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   },
+   "store": {
+    "n": 560,
+    "violation": 495,
+    "detected": 450,
+    "timely": 412,
+    "deadline": 326,
+    "before_bound": 0,
+    "before_bound_cf": 0
+   }
+  },
+  "scenarios": {
+   "full": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.0
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.0
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 40.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 6,
+     "detected": 7,
+     "timely": 1,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -2.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 19.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 31.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 31.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 18,
+     "timely": 15,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -100.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 2,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 116.8
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 11,
+     "timely": 9,
+     "deadline": 2,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -69.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 40.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -80.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 19.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 62.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 1,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full (dedicated)": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.0
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.0
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 40.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 6,
+     "detected": 7,
+     "timely": 1,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -2.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 19.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.8
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 5,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 31.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 3,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 0.3
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 15,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 2,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 113.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 2,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 2.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 40.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -80.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 19.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 62.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   },
+   "full without D2": {
+    "A1": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.0
+    },
+    "A1r": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 28.0
+    },
+    "A1s": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 40.0
+    },
+    "A2a": {
+     "n": 60,
+     "violation": 6,
+     "detected": 6,
+     "timely": 1,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -2.0
+    },
+    "A2b": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 24.0
+    },
+    "A2c3": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 19.0
+    },
+    "A2c6": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A2cK": {
+     "n": 10,
+     "violation": 10,
+     "detected": 10,
+     "timely": 10,
+     "deadline": 8,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 27.0
+    },
+    "A3": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.0
+    },
+    "A3n": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 30.0
+    },
+    "A3n1": {
+     "n": 20,
+     "violation": 20,
+     "detected": 11,
+     "timely": 2,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -175.0
+    },
+    "A3m": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 39.8
+    },
+    "A3r": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 2,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 21.0
+    },
+    "A3p": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 92.0
+    },
+    "A3pR": {
+     "n": 20,
+     "violation": 20,
+     "detected": 2,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -69.0
+    },
+    "A4c": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 20,
+     "deadline": 20,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 40.0
+    },
+    "A4g": {
+     "n": 20,
+     "violation": 20,
+     "detected": 0,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": null
+    },
+    "A4w": {
+     "n": 20,
+     "violation": 20,
+     "detected": 20,
+     "timely": 0,
+     "deadline": 0,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": -80.0
+    },
+    "A5": {
+     "n": 60,
+     "violation": 60,
+     "detected": 60,
+     "timely": 60,
+     "deadline": 60,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 19.8
+    },
+    "A6": {
+     "n": 10,
+     "violation": 9,
+     "detected": 10,
+     "timely": 9,
+     "deadline": 10,
+     "before_bound": 0,
+     "before_bound_cf": 0,
+     "margin_min": 62.8
+    },
+    "A6s": {
+     "n": 10,
+     "violation": 0,
+     "detected": 1,
+     "timely": 0,
+     "deadline": 0,
+     "margin_min": null
+    }
+   }
+  },
+  "benign": {},
+  "normal": {
+   "full": null,
+   "full (dedicated)": null,
+   "full without D2": null,
+   "full without O-RACK": null,
+   "observer": null,
+   "T1": null,
+   "device": null,
+   "store": null
+  },
+  "shortest_deadline": 5.4
+ }
+}

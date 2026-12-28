@@ -1,0 +1,6 @@
+# Python 3.9.6 (tested); install with: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+CoolProp==8.0.0
+paho-mqtt==2.2.0

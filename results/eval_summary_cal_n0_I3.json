@@ -1,0 +1,60 @@
+{
+ "N0": {
+  "runs": 30,
+  "store_hours": 4320.0,
+  "alarms": 0,
+  "by_rule": {}
+ },
+ "_meta": {
+  "stores": 6,
+  "hours": 30,
+  "attack_start_h": 26.0,
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "warmup_h": 6.0,
+  "hb_timeout_s": 120,
+  "t1_delay_s": 1800,
+  "note": "detection stacks exclude evidence-loss alarms; 'evidence' reports them separately",
+  "options": {
+   "plant_kw": {},
+   "unit_cal": false,
+   "q_def_dc": 0.0,
+   "target_case": "dc1",
+   "k_r": 2.0,
+   "k_rr": 0.25,
+   "d2_key": "W10_d0.5",
+   "reach": "reach_tth_I3.json",
+   "k_unit": null
+  }
+ }
+}

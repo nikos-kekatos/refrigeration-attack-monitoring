@@ -1,0 +1,221 @@
+{
+ "dc1": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 9.97,
+   "food": 4.58
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 28.1,
+  "ttv_lower_bound_cf_box_min": 16.9,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 41.1,
+   "500": 32.8,
+   "1150": 27.1,
+   "1000": 28.1
+  },
+  "ttv_lower_bound_offcycle_min": 41.1,
+  "offcycle_recomputed_min": 41.1
+ },
+ "dc2": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 7.84,
+   "food": 3.27
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 451.9,
+  "ttv_lower_bound_cf_box_min": 248.6,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 740.5,
+   "500": 557.7,
+   "1150": 428.3,
+   "1000": 451.9
+  },
+  "ttv_lower_bound_offcycle_min": 740.5,
+  "offcycle_recomputed_min": 740.5
+ },
+ "dc3": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 10.12,
+   "food": 6.47
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 4.8,
+  "ttv_lower_bound_cf_box_min": 2.6,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 5.4,
+   "500": 5.1,
+   "1150": 4.7,
+   "1000": 4.8
+  },
+  "ttv_lower_bound_offcycle_min": 5.4,
+  "offcycle_recomputed_min": 5.4
+ },
+ "dc4": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 6.71,
+   "food": 5.76
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 13.7,
+  "ttv_lower_bound_cf_box_min": 9.1,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 21.9,
+   "500": 16.4,
+   "1150": 13.1,
+   "1000": 13.7
+  },
+  "ttv_lower_bound_offcycle_min": 21.9,
+  "offcycle_recomputed_min": 21.9
+ },
+ "dc5": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 6.32,
+   "food": 5.66
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 16.0,
+  "ttv_lower_bound_cf_box_min": 11.2,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 24.9,
+   "500": 19.0,
+   "1150": 15.3,
+   "1000": 16.0
+  },
+  "ttv_lower_bound_offcycle_min": 24.9,
+  "offcycle_recomputed_min": 24.9
+ },
+ "dc6": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 12.57,
+   "food": 4.9
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 26.7,
+  "ttv_lower_bound_cf_box_min": 15.4,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 36.3,
+   "500": 30.4,
+   "1150": 25.9,
+   "1000": 26.7
+  },
+  "ttv_lower_bound_offcycle_min": 36.3,
+  "offcycle_recomputed_min": 36.3
+ },
+ "dc7": {
+  "kind": "dc",
+  "x0_upper": {
+   "air": 5.43,
+   "food": 3.67
+  },
+  "heater_W": 1000.0,
+  "ttv_lower_bound_min": 293.9,
+  "ttv_lower_bound_cf_box_min": 168.0,
+  "ttv_lower_bound_by_heater_min": {
+   "0": 726.1,
+   "500": 410.4,
+   "1150": 272.0,
+   "1000": 293.9
+  },
+  "ttv_lower_bound_offcycle_min": 726.1,
+  "offcycle_recomputed_min": 726.1
+ },
+ "fr1": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -10.43,
+   "food": -19.17
+  },
+  "ttv_lower_bound_min": 3143.3,
+  "ttv_lower_bound_cf_box_min": 1575.1,
+  "bound_vs_margin_factor": {
+   "0.0": 3369.2,
+   "0.5": 3256.3,
+   "1.0": 3143.3,
+   "2.0": 2916.5
+  }
+ },
+ "fr2": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -11.57,
+   "food": -19.17
+  },
+  "ttv_lower_bound_min": 1256.5,
+  "ttv_lower_bound_cf_box_min": 631.3,
+  "bound_vs_margin_factor": {
+   "0.0": 1346.5,
+   "0.5": 1301.5,
+   "1.0": 1256.5,
+   "2.0": 1166.2
+  }
+ },
+ "fr3": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -6.95,
+   "food": -19.05
+  },
+  "ttv_lower_bound_min": 3097.5,
+  "ttv_lower_bound_cf_box_min": 1551.4,
+  "bound_vs_margin_factor": {
+   "0.0": 3330.8,
+   "0.5": 3214.2,
+   "1.0": 3097.5,
+   "2.0": 2863.9
+  }
+ },
+ "fr4": {
+  "kind": "fr",
+  "x0_upper": {
+   "air": -15.35,
+   "food": -18.8
+  },
+  "ttv_lower_bound_min": 822.0,
+  "ttv_lower_bound_cf_box_min": 433.4,
+  "bound_vs_margin_factor": {
+   "0.0": 884.7,
+   "0.5": 853.4,
+   "1.0": 822.0,
+   "2.0": 759.2
+  }
+ },
+ "_meta": {
+  "tuning_seeds": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "margin_air_C": 0.197,
+  "margin_food_C": 0.308,
+  "T_in_hi": 27.5,
+  "U_l_factor": [
+   0.9,
+   1.1
+  ],
+  "C_f_box": [
+   0.5,
+   2.0
+  ],
+  "horizon_h": 96,
+  "note": "lower bound on the TTV for any valve behaviour, conditional on the model, nominal U_f/C_a (C_f nominal or in the box), and the empirical initial bound; rounded down; cases with an electric defrost heater Q_d^+ (heater on during defrost only, so x0+ of reach_tth.json still applies); integration starts from the unrounded x0+ of reach_tth.py (recomputed with the same procedure), so the 0-kW column equals reach_tth.json; offcycle_recomputed_min checks it",
+  "heater_W_cases": 1000.0,
+  "heater_sensitivity_W": [
+   500.0,
+   1150.0
+  ],
+  "heater_source": "1 kW = model room heater (assumption); <= 1.15 kW = Danfoss EET DO2 relay rating 5 A resistive at 230 V (danfoss2026eet)"
+ }
+}

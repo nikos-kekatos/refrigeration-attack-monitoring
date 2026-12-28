@@ -1,0 +1,113 @@
+{
+ "calibrated, realistic meters": {
+  "0.05": {
+   "max_cusum": 7.117,
+   "alarm_blocks": 3227
+  },
+  "0.1": {
+   "max_cusum": 2.155,
+   "alarm_blocks": 117
+  },
+  "0.15": {
+   "max_cusum": 0.56,
+   "alarm_blocks": 0
+  },
+  "0.2": {
+   "max_cusum": 0.423,
+   "alarm_blocks": 0
+  },
+  "0.3": {
+   "max_cusum": 0.323,
+   "alarm_blocks": 0
+  },
+  "0.5": {
+   "max_cusum": 0.123,
+   "alarm_blocks": 0
+  },
+  "0.7": {
+   "max_cusum": 0.0,
+   "alarm_blocks": 0
+  },
+  "1.0": {
+   "max_cusum": 0.0,
+   "alarm_blocks": 0
+  },
+  "_rule_K": 0.7
+ },
+ "calibrated, ideal meters": {
+  "0.05": {
+   "max_cusum": 7.062,
+   "alarm_blocks": 3227
+  },
+  "0.1": {
+   "max_cusum": 2.135,
+   "alarm_blocks": 102
+  },
+  "0.15": {
+   "max_cusum": 0.526,
+   "alarm_blocks": 0
+  },
+  "0.2": {
+   "max_cusum": 0.431,
+   "alarm_blocks": 0
+  },
+  "0.3": {
+   "max_cusum": 0.331,
+   "alarm_blocks": 0
+  },
+  "0.5": {
+   "max_cusum": 0.131,
+   "alarm_blocks": 0
+  },
+  "0.7": {
+   "max_cusum": 0.0,
+   "alarm_blocks": 0
+  },
+  "1.0": {
+   "max_cusum": 0.0,
+   "alarm_blocks": 0
+  },
+  "_rule_K": 0.7
+ },
+ "deployed O2 (uncalibrated), ideal meters": {
+  "0.05": {
+   "max_cusum": 15.363,
+   "alarm_blocks": 8425
+  },
+  "0.1": {
+   "max_cusum": 5.494,
+   "alarm_blocks": 1673
+  },
+  "0.15": {
+   "max_cusum": 1.278,
+   "alarm_blocks": 7
+  },
+  "0.2": {
+   "max_cusum": 0.701,
+   "alarm_blocks": 0
+  },
+  "0.3": {
+   "max_cusum": 0.601,
+   "alarm_blocks": 0
+  },
+  "0.5": {
+   "max_cusum": 0.401,
+   "alarm_blocks": 0
+  },
+  "0.7": {
+   "max_cusum": 0.201,
+   "alarm_blocks": 0
+  },
+  "1.0": {
+   "max_cusum": 0.0,
+   "alarm_blocks": 0
+  },
+  "_rule_K": 1.0
+ },
+ "_fitted_gain_range_realistic": [
+  0.794,
+  1.131
+ ],
+ "_chosen_K_U": 0.7,
+ "_note": "H = 1.0; tuning seeds 11-13; 6 stores x 11 units x 30 h; residual blocks of 5 min after the 6-12 h calibration, scheduled-defrost blocks skipped; K = smallest grid value whose largest normal CUSUM stays below 0.1 (the K_RR rule of rack_tune.py). The deployed O2 uses K_R = 0.5 (not tuned by this rule); its row is for reference only."
+}
