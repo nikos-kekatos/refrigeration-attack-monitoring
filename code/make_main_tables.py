@@ -53,7 +53,7 @@ def outcome():
 
 
 def tiers():
-    names = [("device", "Device"), ("store", "Store"), ("fleet", "Fleet"), ("device + fleet", "Device and fleet"), ("full", "All three tiers"),
+    names = [("device", "Device"), ("store", "Store"), ("fleet", "Fleet"), ("device + store", "Device and store"), ("device + fleet", "Device and fleet"), ("full", "All three tiers"),
              ("T1", "High-temperature alarm"), ("TD", "Long-defrost alarm")]
     N, V, K = D["store_attacks"], D["with_violation"], D["stacks"]
     for a, b in (("store + fleet", "store"), ("device + store", "full")):  # the fleet tier adds no detection to these
